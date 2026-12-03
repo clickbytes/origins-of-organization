@@ -8,5 +8,5 @@ py="$out/venv/bin/python"
 "$py" -m pip install -r simulations/pulse-wash/requirements.txt
 export FIPY_SOLVERS=scipy OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MPLBACKEND=Agg
 "$py" -m unittest discover -s simulations -t .
-"$py" -m simulations.verify --out "$out/comparison"
+"$py" -m simulations.verify --out "$out/comparison" --against analysis/results/pulse-wash.csv
 "$py" -m simulations.snapshots "$out"/comparison/coupled-spatial-?d-n08-dt0p050-* --out "$out/images"

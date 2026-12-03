@@ -40,3 +40,13 @@ The [FiPy mapping](FIPY.md) describes the external discretization. Both engines 
 ## Development regression
 
 On 3 December 2026 the one-cell fixture with a 0.07 s feed switch exposed a FiPy adapter that booked outlet flux after suppressing exterior convection in its matrix, but omitted the corresponding cell debit. At 0.09 s, retained plus discharged fresh material exceeded the 0.0028 amol dose by 0.0000105 amol. The adapter now applies the measured outlet to both the boundary cell and its ledger. Reproduce the regression check with `python -m unittest simulations.test_scenario.ScenarioContract.test_flux_uses_pre_switch_feed_and_hits_each_event` in the replay environment.
+
+## Research replay on 3 December 2026
+
+At revision `3c67359`, the clean Linux replay on CPython 3.13.5 produced 30 runs, 308 passing checks and 12 refinement measurements. The [saved summary](../../analysis/results/pulse-wash.csv) gives units, thresholds and run directories for each measurement. The replay compares regenerated rows with this table, allowing 1e-12 absolute or 1e-9 relative floating-point differences in the recorded metrics. Each scientific gate is evaluated on the unrounded measurements.
+
+The largest stepwise relative label imbalance across the runs was 1.33e-14 or smaller. Maximum stirred-control error was 0.0003682 µM. Across six observation times on the 32-cell meshes, matching backend fields differed by at most 5.56e-16 µM and depth reduction differed by at most 1.00e-15 µM. Refinement changed the spatial prediction appreciably. Averaging the 32-cell field onto the 16-cell grid gave a maximum difference of 0.06422 µM at fixed dt. Halving dt on the 32-cell mesh changed the field by up to 0.00708 µM. Both adapters share the same upwind truncation error. These numbers characterize the prescribed open-chamber transport.
+
+![Coupled FiPy chamber at 10 s showing each label in substrate, product and uptake](../../analysis/results/pulse-wash-at-switch.png)
+
+The image uses the 8³ coupled run at the end of the pulse. Each row has a common scale across the four 2D and 3D coupled runs. Each run's ledger reports the fate of the two 1 amol doses. For example, after 60 s the reference 8² coupled chamber retained 0.435 amol of fresh material in the uptake pool and discharged 0.565 amol of fresh material, including 0.416 amol as product (rounded). The small mobile remainder is recorded in the ledger. For independent reproduction, the run directory is `comparison/coupled-spatial-2d-n08-dt0p050-reference`.

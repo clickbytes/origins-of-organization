@@ -521,13 +521,33 @@ def print_summary(rows, summary_path, stream=sys.stdout):
     print(f"{len(gates) - len(failures)}/{len(gates)} checks passed. Measurements: {summary_path}", file=stream)
 
 
+def compare_saved(rows, saved):
+    """Match regenerated measurements, allowing floating-point library roundoff."""
+    with Path(saved).open(newline="", encoding="utf-8") as stream:
+        expected = list(csv.DictReader(stream))
+    if len(expected) != len(rows):
+        raise ValueError(f"{saved}: expected {len(expected)} measurements, got {len(rows)}")
+    identifiers = ("suite", "backend", "geometry", "cells_per_axis", "max_dt_s",
+                   "check", "metric", "limit", "status", "run_path")
+    for record, actual in zip(expected, rows):
+        if any(record[key] != actual[key] for key in identifiers):
+            raise ValueError(f"{saved}: mismatched check {actual['metric']} in {actual['run_path']}")
+        if not math.isclose(float(record["value"]), float(actual["value"]),
+                            abs_tol=1e-12, rel_tol=1e-9):
+            raise ValueError(f"{actual['run_path']}: {actual['metric']} changed from "
+                             f"{record['value']} to {actual['value']}")
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", required=True, type=Path,
                         help="new or empty directory for run outputs and summary.csv")
+    parser.add_argument("--against", type=Path, help="compare regenerated measurements with a saved summary")
     args = parser.parse_args(argv)
     try:
         rows, passed, summary_path = run_verification(args.out)
+        if args.against and passed:
+            compare_saved(rows, args.against)
     except Exception as exc:
         print("verification could not complete: %s" % exc, file=sys.stderr)
         return 2
