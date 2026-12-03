@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, in progress, draft: this is not a release. No version has been released yet.
+**Version 0.1.0**, released 2026-12-03.
 
 ## What is happening now
 
@@ -41,11 +41,13 @@ No claim is derived yet.
 | Needs | Open |
 | --- | --- |
 | data (the project can do these unaided) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies<br>T-0003 Run a labelled pulse and wash through two interchangeable transport backends |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
+| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0004 Verify the first release workflow after the author merges 0.1 |
 
 ## Recent versions
 
-No version has been released yet.
+| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Which observables survive reduction of a reactive volume to a plane? | Retain the spatial direction that carries the reactant covariance when predicting mean product. | no | neutral | [v0.1.0](https://github.com/clickbytes/origins-of-organization/tree/v0.1.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.1.0) |
 
 ## What to read
 

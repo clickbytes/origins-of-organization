@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.1.0 (2026-12-03)
+
 - [neutral] I-0001 establishes the first dimensional-reduction benchmarks and compares a public four-fraction concentration dataset. D-0002 prioritizes the simulation framework.
 
 

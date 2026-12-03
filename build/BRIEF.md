@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 12: 5 abstract, 7 extract |
-| Open tasks | 3, of which 1 wait for a decision or for someone outside |
+| Open tasks | 4, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -39,7 +39,11 @@ None.
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
+- [T-0004](../tasks/T-0004.md) · blocked · needs author · Verify the first release workflow after the author merges 0.1
 
 ## Latest released changes
 
-Nothing released yet.
+**0.1.0 (2026-12-03)**
+
+- [neutral] I-0001 establishes the first dimensional-reduction benchmarks and compares a public four-fraction concentration dataset. D-0002 prioritizes the simulation framework.
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
