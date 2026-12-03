@@ -42,7 +42,7 @@ class Transport:
         if dt < 0:
             raise ValueError("dt must be nonnegative")
         dt = float(dt)
-        before = mobile.copy()
+        before = mobile  # all changes accumulate in delta until every face has been read
         delta = np.zeros_like(mobile)
 
         # Each internal diffusive face is counted once. The centered flux
@@ -58,51 +58,20 @@ class Transport:
             delta[left] -= transfer
             delta[right] += transfer
 
-        incoming = np.zeros((2, 2), dtype=np.float64)
-        outgoing = np.zeros((2, 2), dtype=np.float64)
-        face_count = self._face_cell_count()
-        feed_face = feed[(...,) + (None,) * (len(self.shape) - 1)]
-        speed = abs(self.velocity_um_s)
-        if speed and dt:
-            xaxis = mobile.ndim - 1
-            low = [slice(None)] * mobile.ndim
-            high = [slice(None)] * mobile.ndim
-            low[xaxis] = 0
-            high[xaxis] = -1
-            low, high = tuple(low), tuple(high)
-            if self.velocity_um_s > 0:
-                # Positive-x upwind fluxes between cells.
-                left = [slice(None)] * mobile.ndim
-                right = [slice(None)] * mobile.ndim
-                left[xaxis] = slice(None, -1)
-                right[xaxis] = slice(1, None)
-                left, right = tuple(left), tuple(right)
-                transfer = (speed * dt / self.dx_um * before[left])
-                delta[left] -= transfer
-                delta[right] += transfer
-                incoming[:, :] = feed * speed * dt / self.dx_um * face_count
-                outgoing[:, :] = before[high].sum(axis=tuple(range(2, before[high].ndim))) * speed * dt / self.dx_um
-                delta[low] += feed_face * speed * dt / self.dx_um
-                delta[high] -= before[high] * speed * dt / self.dx_um
-            else:
-                left = [slice(None)] * mobile.ndim
-                right = [slice(None)] * mobile.ndim
-                left[xaxis] = slice(None, -1)
-                right[xaxis] = slice(1, None)
-                left, right = tuple(left), tuple(right)
-                transfer = speed * dt / self.dx_um * before[right]
-                delta[left] += transfer
-                delta[right] -= transfer
-                incoming[:, :] = feed * speed * dt / self.dx_um * face_count
-                outgoing[:, :] = before[low].sum(axis=tuple(range(2, before[low].ndim))) * speed * dt / self.dx_um
-                delta[high] += feed_face * speed * dt / self.dx_um
-                delta[low] -= before[low] * speed * dt / self.dx_um
-
+        # Amount crossing one x-normal face, in concentration × cell-volume units.
+        # Apply these same transfers to the edge cells and to the external ledger.
+        low, high = (0, -1) if self.velocity_um_s >= 0 else (-1, 0)
+        courant = abs(self.velocity_um_s) * dt / self.dx_um
+        upstream = before[..., :-1] if self.velocity_um_s >= 0 else before[..., 1:]
+        internal = self.velocity_um_s * dt / self.dx_um * upstream
+        delta[..., :-1] -= internal
+        delta[..., 1:] += internal
+        feed_face = feed.reshape((2, 2) + (1,) * (len(self.shape) - 1))
+        entering = np.broadcast_to(feed_face, before[..., low].shape) * courant
+        leaving = before[..., high] * courant
+        delta[..., low] += entering
+        delta[..., high] -= leaving
         mobile += delta
-        # Convert the concentration-volume boundary transfer to amol.
+        axes = tuple(range(2, entering.ndim))
         factor = self.cell_volume_um3 * 1e-3
-        return incoming * factor, outgoing * factor
-
-    def _face_cell_count(self):
-        """Number of cells tiled across an x-normal boundary face."""
-        return int(np.prod(self.shape[:-1]))
+        return entering.sum(axis=axes) * factor, leaving.sum(axis=axes) * factor
