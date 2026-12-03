@@ -148,24 +148,9 @@ def max_field_difference(left, right):
 
 def reference_dose_amol(scenario):
     """Largest initial or scheduled inlet dose, in attomoles, from scenario units."""
-    geometry = scenario["geometry"]
-    side = float(geometry["side_um"])
-    if int(geometry["dimension"]) == 3:
-        volume_um3 = side ** 3
-    else:
-        volume_um3 = side ** 2 * float(geometry["depth_um"])
-    amount_scale = volume_um3 * 1e-3  # µM × µm³ -> amol
-    initial = max(float(value) for value in scenario["initial_uM"].values()) * amount_scale
-    flow = float(scenario["transport"]["flow_um3_s"])
-    previous_until = 0.0
-    inlet = {"old": 0.0, "fresh": 0.0}
-    for segment in scenario.get("inlet", []):
-        until = float(segment["until_s"])
-        duration = max(0.0, until - previous_until)
-        previous_until = until
-        for label in inlet:
-            inlet[label] += flow * duration * float(segment.get(label + "_uM", 0.0)) * 1e-3
-    return max([initial] + list(inlet.values()))
+    initial = max(scenario["initial_uM"].values()) * _chamber_volume_um3(scenario) * 1e-3
+    end = scenario["inlet"][-1]["until_s"]
+    return max(initial, _expected_inlet(scenario, end, "old"), _expected_inlet(scenario, end, "fresh"))
 
 
 def _scenario(base, mode, dimension, cells, max_dt, processes=None, flow_off=False):
@@ -224,27 +209,15 @@ def _load_run(run_dir, scenario):
     expected_labels = ("old", "fresh")
     if len(ledger) != len(expected_times) * len(expected_labels):
         raise ValueError("ledger needs one row per label at every observation")
-    observed_keys = set()
-    for row in ledger:
-        time_s = float(row["time_s"])
-        label = row["label"]
-        if label not in expected_labels:
-            raise ValueError("unknown ledger label %s" % label)
-        if not any(math.isclose(time_s, float(expected), abs_tol=1e-12)
-                   for expected in expected_times):
-            raise ValueError("ledger time_s differs from fields.npz times_s")
-        key = (time_s, label)
-        if key in observed_keys:
-            raise ValueError("duplicate ledger row for %s at %s s" % key)
-        observed_keys.add(key)
-    expected_keys = {(float(time_s), label)
-                     for time_s in expected_times for label in expected_labels}
+    observed_keys = {(float(row["time_s"]), row["label"]) for row in ledger}
+    expected_keys = {(t, label) for t in expected_times for label in expected_labels}
     if observed_keys != expected_keys:
         raise ValueError("ledger labels/times do not cover the observations")
-    expected_dimension = int(scenario["geometry"]["dimension"])
-    expected_spatial_shape = (1,) * expected_dimension if scenario["geometry"]["mode"] == "mixed" else (
-        int(scenario["geometry"]["cells_per_axis"]),
-    ) * expected_dimension
+    if any(not math.isfinite(float(value)) for row in ledger
+           for key, value in row.items() if key != "label"):
+        raise ValueError("ledger contains a nonfinite value")
+    geometry = scenario["geometry"]
+    expected_spatial_shape = (geometry["cells_per_axis"],) * geometry["dimension"]
     for name, array in fields.items():
         if array.shape[:2] != (len(expected_times), 2):
             raise ValueError("%s array needs time and two-label axes" % name)
@@ -273,13 +246,8 @@ def _expected_inlet(scenario, time_s, label):
 
 
 def _cell_volume_um3(scenario):
-    geometry = scenario["geometry"]
-    total = _chamber_volume_um3(scenario)
-    if geometry["mode"] == "mixed":
-        cells = 1
-    else:
-        cells = int(geometry["cells_per_axis"])
-    return total / cells ** int(geometry["dimension"])
+    g = scenario["geometry"]
+    return _chamber_volume_um3(scenario) / g["cells_per_axis"] ** g["dimension"]
 
 
 def _chamber_volume_um3(scenario):
@@ -430,11 +398,11 @@ def run_verification(out_dir, scenario_path=DEFAULT_SCENARIO):
         observed_error = mixed_observation_error(mixed["times"], mixed["fields"]["substrate"])
         _append(rows, "mixed", backend, "mixed", 1, 0.02, "analytic-observations",
                 "max_mixed_error_uM", observed_error, MIXED_ERROR_LIMIT_UM,
-                observed_error <= MIXED_ERROR_LIMIT_UM, str(mixed["path"].name))
+                observed_error < MIXED_ERROR_LIMIT_UM, str(mixed["path"].name))
         every_step = float(mixed["manifest"]["max_mixed_error_uM"])
         _append(rows, "mixed", backend, "mixed", 1, 0.02, "manifest-every-step",
                 "max_mixed_error_uM", every_step, MIXED_ERROR_LIMIT_UM,
-                every_step <= MIXED_ERROR_LIMIT_UM, str(mixed["path"].name))
+                every_step < MIXED_ERROR_LIMIT_UM, str(mixed["path"].name))
 
     base_dimension = int(base["geometry"]["dimension"])
     base_cells = int(base["geometry"]["cells_per_axis"])
@@ -496,7 +464,7 @@ def run_verification(out_dir, scenario_path=DEFAULT_SCENARIO):
                         "converted = retained product + discharged product, by label")
                 max_input = max(float(row["in_amol"]) for row in result["ledger"])
                 max_output = max(float(row["out_amol"]) for row in result["ledger"])
-                boundary_value = (max_input if closed else min(max_input, max_output))
+                boundary_value = (max(max_input, max_output) if closed else min(max_input, max_output))
                 boundary_pass = (boundary_value <= tolerance if closed
                                  else boundary_value > tolerance)
                 _append(rows, process_name, backend, "%dd" % dimension, base_cells, base_dt,
@@ -546,58 +514,20 @@ def run_verification(out_dir, scenario_path=DEFAULT_SCENARIO):
 
 
 def print_summary(rows, summary_path, stream=sys.stdout):
-    """Print one quantitative line per run or comparison; keep details in CSV."""
-    groups = {}
-    for row in rows:
-        key = (row["suite"], row["backend"], row["geometry"], row["cells_per_axis"],
-               row["max_dt_s"], row["run_path"])
-        group = groups.setdefault(key, {
-            "status": "INFO", "balance": "", "empty": "", "results": {},
-        })
-        if row["status"] == "FAIL":
-            group["status"] = "FAIL"
-        elif row["status"] == "PASS" and group["status"] != "FAIL":
-            group["status"] = "PASS"
-        value = row["value"]
-        if row["metric"] in ("max_balance_relative", "max_inventory_relative"):
-            group["balance"] = max(float(group["balance"] or 0), float(value))
-        if row["metric"] in ("max_empty_balance_amol", "max_empty_inventory_amol"):
-            group["empty"] = max(float(group["empty"] or 0), float(value))
-        if (row["check"] in ("field-comparison", "block-average", "analytic-observations")
-                or row["metric"] in ("max_product_amol", "max_uptake_amol",
-                                     "max_converted_inventory_error_amol",
-                                     "boundary_exchange_amol")):
-            group["results"][row["metric"]] = value
-    headers = ("suite", "backend", "geometry", "n", "max_dt_s", "max_balance_rel",
-               "max_empty_amol", "key_results", "status")
-    printable = []
-    for key, group in groups.items():
-        suite, backend, geometry, cells, max_dt, _run_path = key
-        def display(value):
-            return _format(value) if value != "" else "—"
-        results = ", ".join("%s=%s" % item for item in group["results"].items()) or "—"
-        printable.append((suite, backend, geometry, cells, max_dt,
-                          display(group["balance"]), display(group["empty"]),
-                          results, group["status"]))
-    widths = [max(len(headers[i]), max((len(item[i]) for item in printable), default=0))
-              for i in range(len(headers))]
-    fmt = "  ".join("{:<%d}" % width for width in widths)
-    print(fmt.format(*headers), file=stream)
-    print(fmt.format(*("-" * width for width in widths)), file=stream)
-    for item in printable:
-        print(fmt.format(*item), file=stream)
-    print("\nDetailed CSV: %s" % summary_path, file=stream)
+    gates = [row for row in rows if row["status"] != "INFO"]
+    failures = [row for row in gates if row["status"] == "FAIL"]
+    for row in failures:
+        print(f"FAIL {row['run_path']}: {row['metric']}={row['value']} (limit {row['limit']})", file=stream)
+    print(f"{len(gates) - len(failures)}/{len(gates)} checks passed. Measurements: {summary_path}", file=stream)
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", required=True, type=Path,
                         help="new or empty directory for run outputs and summary.csv")
-    parser.add_argument("--scenario", type=Path, default=DEFAULT_SCENARIO,
-                        help="shared scenario JSON (default: %(default)s)")
     args = parser.parse_args(argv)
     try:
-        rows, passed, summary_path = run_verification(args.out, args.scenario)
+        rows, passed, summary_path = run_verification(args.out)
     except Exception as exc:
         print("verification could not complete: %s" % exc, file=sys.stderr)
         return 2
