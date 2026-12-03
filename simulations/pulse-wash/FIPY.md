@@ -1,29 +1,40 @@
 # FiPy transport backend
 
 `simulations/fipy_backend.py` implements the pulse-wash `Transport` interface
-using FiPy's `Grid2D` and `Grid3D` mesh topology and geometry. Concentration
-arrays use `(species, label, y, x)` in 2D and `(species, label, z, y, x)` in
-3D. Species and labels each have size two; the caller can use those slots for
-A/P and old/fresh as appropriate.
+using FiPy `Grid2D` and `Grid3D` meshes and assembled PDE operators.
+Concentration arrays use `(species, label, y, x)` in 2D and
+`(species, label, z, y, x)` in 3D. Species and labels each have size two; the
+caller can use those slots for A/P and old/fresh as appropriate.
 
-The scalar velocity is along x. On every interior face the implementation
-uses the FiPy face normal to select the upwind cell, then adds a two-point
-central diffusive flux computed from the adjacent cell concentrations and
-FiPy's cell-centre distance. The integrated face flux is applied with opposite
-signs to its two cells. Exterior faces have no diffusive term. At an inflow
-face the flux uses the corresponding feed concentration; at an outflow face
-it uses the adjacent cell concentration. Reversing the velocity automatically
-reverses the inlet and outlet faces.
+The scalar velocity is along x. During construction, the backend assembles
+FiPy `DiffusionTerm` and `UpwindConvectionTerm` operators on a transient
+equation, then extracts their sparse CSR spatial matrices once. Those
+matrices provide the interior two-point central diffusion and upwind
+convection updates on every step. The convection `FaceVariable` is zero on
+exterior faces, so external transfers are kept out of the PDE matrices.
 
-FiPy geometry is in µm. For 2D, face areas and cell volumes are multiplied by
-`depth_um`, making the simulation a depth-uniform slab. 3D geometry uses the
-mesh's native volumes and areas. Boundary fluxes are accumulated from the same
-upwind numerical flux used in the cell update and converted to amol with
-`0.001 amol / (µM µm³)`. The `step()` method modifies the float64 mobile array
-in place and returns `(in_amol, out_amol)`, each indexed by species and label.
+At an inflow face, the step uses the matching feed concentration; at an
+outflow face, it uses the adjacent cell concentration. Each measured transfer
+both updates the field and contributes to the returned amol amount, so the
+ledger matches the numerical boundary flux. Diffusion is zero through all
+exterior faces. Reversing velocity swaps the inlet and outlet faces.
+
+FiPy geometry is in µm. For 2D, its integrated PDE operator, face areas and
+cell volumes are multiplied by `depth_um`, making the simulation a
+depth-uniform slab. 3D geometry uses the mesh's native volumes and areas. The
+`step()` method modifies the float64 mobile array in place and returns
+`(in_amol, out_amol)`, each indexed by species and label. Amounts use
+`0.001 amol / (µM µm³)`.
 
 The scheme is explicit. Choose `dt` to satisfy the combined advection and
 diffusion stability limits for the grid spacing. It does not impose a time
 step limit or clip negative concentrations, so the caller is responsible for
-stable inputs. The mesh and face stencils are built once and reused across
-steps.
+stable inputs. The mesh and sparse operators are built once and reused across
+steps. `simulations/test_fipy_backend.py` checks hand-calculated mixed-cell,
+multi-cell advection in both directions, and diffusion across y and z faces.
+
+The implementation currently reads FiPy's private `Mesh._faceAreas` geometry
+and uses `Term._prepareLinearSystem()` plus the solver's matrix wrapper to
+recover the sparse operator. It has been exercised with FiPy 4.0.3; changing
+FiPy versions should rerun the standalone checks because those internal
+interfaces may change.
