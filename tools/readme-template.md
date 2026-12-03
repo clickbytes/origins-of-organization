@@ -1,6 +1,6 @@
 # Origins of Organization
 
-How does the order in which materials meet change what happens to the next material that arrives? We study this question in polymers and microgels, on mineral surfaces, and in droplets containing RNA or DNA. The [research programme](docs/RESEARCH_PROGRAMME.md) describes the comparisons, the measurements they require and where to start contributing.
+We are building a [multiresolution simulation framework](docs/SIMULATION_FRAMEWORK.md) for physical transport, chemistry and biological processes, beginning with reproducible planar and volumetric comparisons. How does the order in which materials meet change what happens to the next material that arrives? We study this question in polymers and microgels, on mineral surfaces, and in droplets containing RNA or DNA. The [research programme](docs/RESEARCH_PROGRAMME.md) describes the comparisons, the measurements they require and where to start contributing.
 
 ## What the project proposes
 

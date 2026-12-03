@@ -10,12 +10,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
-## Q-0002 · Which observables survive reduction of a reactive volume to a plane?
+## Q-0003 · Can two transport backends conserve and recover the same labelled pulse after washout?
 
-**Status:** open · **Needs:** data · [record](questions/Q-0002.md)
+**Status:** open · **Needs:** data · [record](questions/Q-0003.md)
 
-**What would close it.** A positive control against a continuum solution and a counterexample with identical starting depth averages. Specify the geometry, flux boundary and quantity being compared.
+**What would close it.** Prespecify a balance tolerance for each label and an error tolerance on the washout curve. Compare the analytic well-mixed limit and a spatially resolved limit under two backends using a shared input. Record the first unsupported boundary condition or quantity if the same experiment cannot be expressed. The implementation is T-0003.
 
 ## Settled
 
-None yet.
+- [Q-0002](questions/Q-0002.md) · Which observables survive reduction of a reactive volume to a plane? · answered by I-0001, C-0001

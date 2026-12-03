@@ -6,4 +6,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0001](../claims/C-0001.md) | Depth alignment changes product yield at fixed depth-averaged inputs | computation | computed | reformulation | not compared |
+| [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |

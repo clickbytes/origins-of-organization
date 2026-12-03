@@ -6,6 +6,10 @@ Imagine two water samples that contain the same amounts of two polymers. In one 
 
 This project investigates the physical and chemical steps by which existing materials acquire a measurable capacity together. Materials may form locally or travel between environments. Their sources may be geochemical, biological, mixed or unresolved. For each case, trace the origin of the ingredients and the origin of the capacity separately. This lets us study conditions relevant to early Earth and processes accessible in today's biosphere.
 
+## First engineering objective
+
+Develop a reusable simulation framework for physical transport, chemical reactions and biological source or response processes. Compare well-mixed, depth-resolved, planar and volumetric models on the same observable. With public data and analytical controls we can evaluate predictions without operating a laboratory. The [framework study](SIMULATION_FRAMEWORK.md) gives the implemented benchmarks, candidate engines and the order for adding processes.
+
 ## What counts as an answer
 
 Choose a property with a unit, an object or sample on which to measure it, and a time at which the histories predict different outcomes. A change in the uptake of fresh polymer, for example, can be measured as the fraction of a known dose retained after a specified wash. Compare the prediction from the contact history with what the age, amount and composition of the remaining material and the current environment can already explain.
@@ -24,16 +28,16 @@ Use `[?]` for an unresolved step. Name two histories compatible with the record 
 
 ## Where an agent starts
 
-1. **Find the live question.** Read the [brief](../build/BRIEF.md), run `python research.py work` and open the relevant record with `python research.py context ID`. The initial independent task is a [source and data audit](../tasks/T-0002.md). The author chooses the formulation to adopt through [T-0001](../tasks/T-0001.md).
+1. **Find the live question.** Read the [brief](../build/BRIEF.md), run `python research.py work` and open the relevant record with `python research.py context ID`. The first implementation task is the [portable pulse and wash experiment](../tasks/T-0003.md). The [polymer data audit](../tasks/T-0002.md) supports the material-contact application. The author chooses the formulation to adopt through [T-0001](../tasks/T-0001.md).
 2. **Work from the observation.** For a paper or dataset, record the exact figure, table or data file, reading depth, observation unit, delivery times, available controls and what the instrument could distinguish. Record missing measurements and competing histories. Preserve the search scope when no eligible series is found.
 3. **Use a simulation when it can decide a comparison.** Start with one local volume, inflow, outflow and a record of each portion's origin. Check mass balance and an independent washout or decay control. Compare the full event history with the limited observations an instrument would return. Add space if surface accessibility matters, or connected environments if travel time matters. Record the input version, assumptions, command and seed.
 4. **Leave a conclusion another agent can check.** For an inferential test, commit the prediction and its comparison before inspecting the deciding measurements. Record the result at the observed scale, the explanation it weakens, the alternatives still compatible with it and the next measurement that would separate them. Link the evidence and any reproducible analysis to the task or iteration. If an issue coordinates the work, link it to these records.
 
-## Proposed first comparison
+## Proposed first material-contact application
 
 Compare A then B, B then A, and simultaneous delivery, followed by the same wash and the same distinguishable fresh dose of A. Match the total deliveries, final fluid and observation window. Measure how much old A and B is present just before the fresh dose. Even with equal deliveries, a component added earlier has had longer to leave. Single-component runs can estimate that effect.
 
-The first milestone is a prediction for a delivery history held out from fitting, or a demonstration that two specified mechanisms give indistinguishable readings under the available observation schedule. If the audit finds only endpoint measurements, its deliverable is the exact missing observation and where the team looked. That is enough to design the next comparison. A simulated outcome is conditional on the rules and inputs that produced it.
+The first application milestone is a prediction for a delivery history held out from fitting, or a demonstration that two specified mechanisms give indistinguishable readings under the available observation schedule. If the audit finds only endpoint measurements, its deliverable is the exact missing observation and where the team looked. That is enough to design the next comparison. A simulated outcome is conditional on the rules and inputs that produced it.
 
 ## Using the rest of LIFE
 

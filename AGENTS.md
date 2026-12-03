@@ -1,6 +1,6 @@
 # Working in this repository
 
-This project asks how earlier contact between materials changes the fate of a later input. Start with the [research programme](docs/RESEARCH_PROGRAMME.md) for the three material systems, the proposed first comparison and the evidence expected from a research task.
+The first engineering goal is a reusable simulation framework for material interactions at different resolutions in 2D and 3D. Read the [framework study](docs/SIMULATION_FRAMEWORK.md) for what has run, the validity limits and the next implementation task. The [research programme](docs/RESEARCH_PROGRAMME.md) gives the scientific questions for polymers, minerals and nucleic-acid droplets. Select the observable before choosing the geometry or solver.
 
 Whoever you are, a person or an agent, read this before changing anything. Why each rule exists is in [docs/FRAMEWORK.md](docs/FRAMEWORK.md); this file is how to work.
 

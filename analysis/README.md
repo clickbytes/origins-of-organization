@@ -19,3 +19,11 @@ One table row per calculation, with these columns: the claim, the script, its in
 ## Simulations
 
 A simulation lives in `simulations/<model>/` with a README that states the question it answers, its parameters, the command and the check. Report what the model shows and how sensitive that is to its parameters separately from empirical support: a simulation changes the status of no observation.
+
+| Claim | Script and inputs | Reproduce | Check |
+| --- | --- | --- | --- |
+| [C-0001](../claims/C-0001.md) | [Reference sweep](../simulations/reaction-diffusion/benchmark.py), deterministic synthetic inputs from I-0001 | `python3 simulations/reaction-diffusion/benchmark.py` | `python3 research.py check C-0001` regenerates the 15 rows, compares the saved CSV and tests refinement, conservation, projection and ordering. |
+| Independent solver check in I-0001 | [FiPy profile](../simulations/reaction-diffusion/depth_profile.py), same depth profiles, half-step and saved 3D means | [Environment and command](../simulations/reaction-diffusion/README.md) | Compare output with `analysis/results/depth-profile.csv`; tolerance for 32-cell product differences was 0.002 µM. |
+| [C-0002](../claims/C-0002.md) | [Chamber analysis](chamber_profiles.py), pinned [Matreux workbook](../data/matreux/README.md) | `python3 analysis/chamber_profiles.py` | `python3 research.py check C-0002` checks the input digest, reproduces the per-cell CSV and compares mean absolute errors. |
+
+[Depth comparison figure](results/depth-comparison.svg) uses the prescribed cosine profiles and the finest-grid rows from the reference and FiPy CSV files. Run `python3 analysis/plot_depth.py` with Matplotlib 3.10 and NumPy 2.2 to regenerate the SVG.

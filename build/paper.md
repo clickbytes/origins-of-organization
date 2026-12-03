@@ -19,6 +19,7 @@ Paweł Potępa
 | Id | Decision | Date |
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
+| [D-0002](../decisions/D-0002.md) | Prioritize a reusable multiresolution simulation framework | 2026-12-03 |
 
 ## 2. Claims and their evidence
 
@@ -26,7 +27,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0001](../claims/C-0001.md) | Depth alignment changes product yield at fixed depth-averaged inputs | computation | computed | reformulation | not compared |
+| [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -35,4 +37,4 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0002](../questions/Q-0002.md) | Which observables survive reduction of a reactive volume to a plane? | open | data | A positive control against a continuum solution and a counterexample with identical starting depth averages. Specify the geometry, flux boundary and quantity being compared. |
+| [Q-0003](../questions/Q-0003.md) | Can two transport backends conserve and recover the same labelled pulse after washout? | open | data | Prespecify a balance tolerance for each label and an error tolerance on the washout curve. Compare the analytic well-mixed limit and a spatially resolved limit under two backends using a shared input. Record the first u… |
