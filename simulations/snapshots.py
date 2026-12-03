@@ -38,26 +38,24 @@ def load_run(run_path):
         raise ValueError(f"{root}: substrate, product and uptake spatial shapes differ")
     if any(fields[key].shape != fields["substrate"].shape for key in QUANTITIES):
         raise ValueError(f"{root}: substrate, product and uptake shapes differ")
-    scenario_dx(scenario)
+    scenario_dx(scenario, manifest)
     return {"path": root, "scenario": scenario, "manifest": manifest, "fields": fields}
 
 
-def scenario_dx(scenario):
-    """Return the uniform cell width in µm from the scenario descriptor."""
-    value = scenario.get("dx_um")
-    if value is None and isinstance(scenario.get("geometry"), dict):
-        value = scenario["geometry"].get("dx_um")
+def scenario_dx(scenario, manifest=None):
+    """Return the uniform cell width in µm from the run manifest."""
+    value = manifest.get("dx_um") if manifest is not None else None
     if value is None:
-        raise ValueError("scenario.json must specify dx_um (at top level or geometry.dx_um)")
+        raise ValueError("manifest.json must specify dx_um")
     dx = float(value)
     if not np.isfinite(dx) or dx <= 0:
-        raise ValueError("scenario dx_um must be finite and positive")
+        raise ValueError("manifest dx_um must be finite and positive")
     return dx
 
 
-def physical_axes(spatial_shape, scenario):
+def physical_axes(spatial_shape, scenario, manifest=None):
     """Cell-center x/y coordinates in µm for arrays stored y,x or z,y,x."""
-    dx = scenario_dx(scenario)
+    dx = scenario_dx(scenario, manifest)
     ny, nx = spatial_shape[-2:]
     return (np.arange(nx, dtype=float) + 0.5) * dx, (np.arange(ny, dtype=float) + 0.5) * dx
 
@@ -106,7 +104,7 @@ def render_runs(run_paths, out_dir):
     for run in runs:
         fields = run["fields"]
         shape = fields["substrate"].shape[2:]
-        x, y = physical_axes(shape, run["scenario"])
+        x, y = physical_axes(shape, run["scenario"], run["manifest"])
         is_3d = len(shape) == 3
         nrows = len(QUANTITIES) * (2 if is_3d else 1)
         for ti, time_s in enumerate(fields["times_s"]):
@@ -123,8 +121,8 @@ def render_runs(run_paths, out_dir):
                             plane = views[label_index][vi][1]
                             ax = axes[row + vi, label_index]
                             image = ax.imshow(plane, origin="lower", interpolation="nearest",
-                                              extent=(0, len(x) * scenario_dx(run["scenario"]),
-                                                      0, len(y) * scenario_dx(run["scenario"])),
+                                              extent=(0, len(x) * scenario_dx(run["scenario"], run["manifest"]),
+                                                      0, len(y) * scenario_dx(run["scenario"], run["manifest"])),
                                               vmin=scales[quantity][0], vmax=scales[quantity][1],
                                               cmap="viridis", aspect="auto")
                             ax.set(xlabel="x (µm)", ylabel="y (µm)",
@@ -137,8 +135,8 @@ def render_runs(run_paths, out_dir):
                         plane = values[label_index]
                         ax = axes[row, label_index]
                         image = ax.imshow(plane, origin="lower", interpolation="nearest",
-                                          extent=(0, len(x) * scenario_dx(run["scenario"]),
-                                                  0, len(y) * scenario_dx(run["scenario"])),
+                                          extent=(0, len(x) * scenario_dx(run["scenario"], run["manifest"]),
+                                                  0, len(y) * scenario_dx(run["scenario"], run["manifest"])),
                                           vmin=scales[quantity][0], vmax=scales[quantity][1],
                                           cmap="viridis", aspect="auto")
                         ax.set(xlabel="x (µm)", ylabel="y (µm)",
