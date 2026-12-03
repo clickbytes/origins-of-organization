@@ -1,5 +1,7 @@
 # Working in this repository
 
+This project asks how earlier contact between materials changes the fate of a later input. Start with the [research programme](docs/RESEARCH_PROGRAMME.md) for the three material systems, the proposed first comparison and the evidence expected from a research task.
+
 Whoever you are, a person or an agent, read this before changing anything. Why each rule exists is in [docs/FRAMEWORK.md](docs/FRAMEWORK.md); this file is how to work.
 
 ## Start or resume a session

@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 1 in force, 0 superseded |
 | Iterations | 0: none |
 | Sources | 0: none |
-| Open tasks | 1, of which 1 wait for a decision or for someone outside |
+| Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
 
 ## What has been overturned

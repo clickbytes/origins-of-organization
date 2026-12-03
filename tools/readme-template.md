@@ -1,6 +1,6 @@
 # Origins of Organization
 
-This is a research compendium. What the project knows is held in records, one file each: claims with their evidence and status, open questions with what would close them, decisions, sources with how far each was read, and outstanding work. Evidence is append-only; a claim changes status and is never reworded to earn one; a wrong claim stays, marked as refuted. Every statement below the title is either a fixed description of this form or computed from those records.
+How does the order in which materials meet change what happens to the next material that arrives? We study this question in polymers and microgels, on mineral surfaces, and in droplets containing RNA or DNA. The [research programme](docs/RESEARCH_PROGRAMME.md) describes the comparisons, the measurements they require and where to start contributing.
 
 ## What the project proposes
 

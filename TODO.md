@@ -10,7 +10,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Work the project can do unaided
 
-Nothing.
+- [T-0002](tasks/T-0002.md) · Audit contact histories and fresh-material measurements in model polymer studies · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
