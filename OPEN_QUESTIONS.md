@@ -10,6 +10,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
+## Q-0002 · Which observables survive reduction of a reactive volume to a plane?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0002.md)
+
+**What would close it.** A positive control against a continuum solution and a counterexample with identical starting depth averages. Specify the geometry, flux boundary and quantity being compared.
+
 ## Settled
 
 None yet.

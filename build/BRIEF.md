@@ -9,9 +9,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 0: none |
-| Questions | 1 open or proposed, of 1 |
+| Questions | 2 open or proposed, of 2 |
 | Decisions | 1 in force, 0 superseded |
-| Iterations | 0: none |
+| Iterations | 1: 1 running |
 | Sources | 0: none |
 | Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
@@ -29,10 +29,11 @@ Nothing yet.
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Which observables survive reduction of a reactive volume to a plane? | open | data | A positive control against a continuum solution and a counterexample with identical starting depth averages. Specify the geometry, flux boundary and quantity being compared. |
 
 ## Iterations under way
 
-None.
+- [I-0001](../iterations/I-0001.md) · running · Test dimensional reduction before choosing the first simulation backend · on Q-0002
 
 ## What waits for a decision or for someone outside
 

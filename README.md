@@ -16,9 +16,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
+- Under way: [I-0001](iterations/I-0001.md) Test dimensional reduction before choosing the first simulation backend · running · on the branch `version/0.1`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.1`
+  - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 
@@ -32,7 +33,7 @@ No claim is recorded yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | T-0002 Audit contact histories and fresh-material measurements in model polymer studies |
+| data (the project can do these unaided) | Q-0002 Which observables survive reduction of a reactive volume to a plane?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
