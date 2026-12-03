@@ -517,12 +517,11 @@ def run_verification(out_dir, scenario_path=DEFAULT_SCENARIO):
                 "field=%s; both labels, all observations/cells" % field)
 
     for dimension in (2, 3):
-        for backend in BACKENDS:
-            _compare(rows, "backend-comparison",
-                     spatial["reference", dimension, 32, 0.05],
-                     spatial["fipy", dimension, 32, 0.05],
-                     limit=SPATIAL_ERROR_LIMIT_UM,
-                     label="reference_vs_fipy")
+        _compare(rows, "backend-comparison",
+                 spatial["reference", dimension, 32, 0.05],
+                 spatial["fipy", dimension, 32, 0.05],
+                 limit=SPATIAL_ERROR_LIMIT_UM,
+                 label="reference_vs_fipy")
 
     for dimension in (2, 3):
         for backend in BACKENDS:
