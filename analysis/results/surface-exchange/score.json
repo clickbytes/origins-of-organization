@@ -1,0 +1,19 @@
+{
+  "method": "Frantz Fig4 four-time ideal replacement v1",
+  "lock_sha256": "a633179540207b95326cd9e31194e3f25e216f3341ff2c280f8f8e739d36be91",
+  "test_sha256": "24f2a2b4ba0e886bf2e1f0bc4907faca935ee437bb19de6c884a00709c5f3b73",
+  "times_h": [
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "n_points": 4,
+  "model_mae_log": 0.36570175438596497,
+  "reference_12h_mae_log": 0.12999999999999998,
+  "threshold_log": 0.13505263157894737,
+  "points_in_calibration_envelope": 1,
+  "verdict": "visible curve-level miss",
+  "scientific_decision": "Unresolved under the prespecified inadequate-extraction clause: an independent post-lock source check found a calibration marker outside the claimed digitization bound. The numerical verdict and original lock remain unchanged.",
+  "limit": "One published preparation curve, four correlated times; experimental variability is unreported."
+}
