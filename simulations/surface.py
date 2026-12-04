@@ -57,8 +57,8 @@ def _rhs(y, feed, s):
     n = len(LABELS)
     bulk, wall = y[:n], y[n:2*n]
     free = max(0.0, s["capacity_uM"] - float(wall.sum()))
-    kon = np.array([s["kon_A_uM_inv_s"], s["kon_A_uM_inv_s"], s["kon_B_uM_inv_s"]])
-    koff = np.array([s["koff_A_s"], s["koff_A_s"], s["koff_B_s"]])
+    kon = np.array([s["kon_A_uM_inv_s"], s["kon_B_uM_inv_s"], s["kon_A_uM_inv_s"]])
+    koff = np.array([s["koff_A_s"], s["koff_B_s"], s["koff_A_s"]])
     bind = kon * bulk * free
     release = koff * wall
     dilution = s["flow_um3_s"] / s["volume_um3"]

@@ -42,6 +42,16 @@ class SurfaceModel(unittest.TestCase):
         r = simulate(case(capacity_uM=0.0))
         self.assertTrue(all(row["wall_amol"] == 0 for row in r["ledger"]))
 
+    def test_species_specific_rates_follow_old_b_and_fresh_a_labels(self):
+        s = case(flow_um3_s=0.0, kon_A_uM_inv_s=0.0, kon_B_uM_inv_s=1.0,
+                 koff_A_s=0.0, koff_B_s=0.0,
+                 initial_uM={"old_A": 0.0, "old_B": 1.0, "fresh_A": 1.0},
+                 inlet=[dict(until_s=1.0, old_A=0.0, old_B=0.0, fresh_A=0.0)],
+                 observations_s=[0.0, 1.0])
+        rows = by_label(simulate(s), 1.0)
+        self.assertGreater(rows["old_B"]["wall_amol"], 0.0)
+        self.assertEqual(rows["fresh_A"]["wall_amol"], 0.0)
+
     def test_closed_box_reaches_shared_site_equilibrium(self):
         s = case(flow_um3_s=0.0, initial_uM={"old_A": 1.0, "old_B": 0.0, "fresh_A": 0.0},
                  inlet=[dict(until_s=100.0, old_A=0.0, old_B=0.0, fresh_A=0.0)],
