@@ -10,12 +10,12 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Work the project can do unaided
 
-- [T-0005](tasks/T-0005.md) · Coordinate the blinded 0.3 exchange challenge and independent replay · needs data · raised in 0.3.0
 - [T-0006](tasks/T-0006.md) · Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
-Nothing.
+- [T-0007](tasks/T-0007.md) · Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation · needs laboratory · raised in 0.4.0
+- [T-0008](tasks/T-0008.md) · Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates · needs laboratory · raised in 0.4.0
 
 ## Blocked
 
@@ -23,4 +23,4 @@ Nothing.
 
 ## Closed
 
-3 done.
+4 done.

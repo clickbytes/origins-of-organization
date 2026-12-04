@@ -1,6 +1,12 @@
 """Numerical controls for the shared finite wall-site pool."""
 import copy
+import csv
 import math
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
 import unittest
 
 import numpy as np
@@ -25,6 +31,25 @@ def by_label(result, t):
 
 
 class SurfaceModel(unittest.TestCase):
+    def test_order_challenge_matches_recorded_fractions(self):
+        root = Path(__file__).resolve().parents[1]
+        script = root / "simulations/surface-exchange/order_challenge.py"
+        expected_path = root / "analysis/results/order-challenge-0.4/comparison.csv"
+        env = os.environ.copy()
+        env["OPENBLAS_NUM_THREADS"] = "1"
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary) / "challenge"
+            subprocess.run([sys.executable, str(script), str(output)], cwd=root, env=env,
+                           check=True, capture_output=True, text=True)
+            with (output / "comparison.csv").open() as stream:
+                observed = list(csv.DictReader(stream))
+        with expected_path.open() as stream:
+            expected = list(csv.DictReader(stream))
+        self.assertEqual(len(observed), len(expected))
+        for actual, recorded in zip(observed, expected):
+            for key, value in recorded.items():
+                self.assertEqual(actual[key], value, (actual["history"], key))
+
     def test_per_label_mass_balance_and_shared_capacity(self):
         r = simulate(case())
         for row in r["ledger"]:
