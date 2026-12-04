@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.3.1** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 6: 2 assumed, 4 computed |
+| Claims | 8: 2 assumed, 6 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
 | Iterations | 3: 3 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 3, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 4 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 5 neutral |
 
 ## What has been overturned
 
@@ -28,6 +28,8 @@ Nothing yet.
 - [C-0004](../claims/C-0004.md) · computation, computed · On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field comparisons across bac…
 - [C-0005](../claims/C-0005.md) · computation, computed · For the Frantz and Granick 1994 Figure 4 24-hour preparation, at the four preselected times 0.5, 1, 2 and 3 hours after PS-d replacement, the original 0.3 single-rate forecast has mean absolute error 0.36570 plotted log(Γ/Γ₀) units against the first extracted…
 - [C-0006](../claims/C-0006.md) · assumption, assumed · For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-hour preparations. In…
+- [C-0007](../claims/C-0007.md) · computation, computed · In the synthetic shared-site restart control replayed on 4 December 2026, restarting at 1 s from the liquid and wall inventories of old A, old B and fresh A reproduced the uninterrupted run at 3 s. For each of the three labels, the final liquid amount, wall a…
+- [C-0008](../claims/C-0008.md) · computation, computed · In the laterally uniform synthetic benchmark of 3 December 2026, resolving depth alone with FiPy reproduced the 3D mean product at 0.2 s for both reactant arrangements on a 32-cell depth grid. The absolute differences were 0.000373 µM for aligned layers and 0…
 
 ## Open questions
 

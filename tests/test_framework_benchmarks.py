@@ -39,3 +39,22 @@ class FrameworkBenchmarks(unittest.TestCase):
                               ("endpoint_linear", 0.4672), ("normalization_only", 0.1798)):
             mae = sum(abs(float(r[key]) - float(r["observed"])) for r in rows) / len(rows)
             self.assertAlmostEqual(mae, expected, places=4)
+
+        # Exploratory comparison: both interior fractions belong to the same solute.
+        by_solute = {}
+        for row in rows:
+            by_solute.setdefault(row["species"], []).append(row)
+        self.assertEqual(len(by_solute), 28)
+        exceptions = []
+        wins_over_normalization = 0
+        for species, fractions in by_solute.items():
+            self.assertEqual(len(fractions), 2)
+            errors = {method: sum(abs(float(row[method]) - float(row["observed"]))
+                                  for row in fractions) / 2
+                      for method in ("uniform", "normalization_only", "endpoint_log")}
+            if errors["endpoint_log"] >= errors["uniform"]:
+                exceptions.append(species)
+            if errors["endpoint_log"] < errors["normalization_only"]:
+                wins_over_normalization += 1
+        self.assertEqual(sorted(exceptions), ["A4: Adenine", "B2: Guanine", "B4: Uracil"])
+        self.assertEqual(wins_over_normalization, 20)

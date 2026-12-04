@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.3.1** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -29,11 +29,13 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
 | [C-0001](../claims/C-0001.md) | Depth alignment changes product yield at fixed depth-averaged inputs | computation | computed | reformulation | not compared |
-| [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |
+| [C-0002](../claims/C-0002.md) | Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison | computation | computed | unknown | not compared |
 | [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
-| [C-0004](../claims/C-0004.md) | The two implementations recover the prescribed labelled pulse within the protocol tolerances | computation | computed | unknown | not compared |
-| [C-0005](../claims/C-0005.md) | The locked exchange model misses the extracted curve but source precision does not support a settled physical decision | computation | computed | unknown | not compared |
+| [C-0004](../claims/C-0004.md) | Two tracer solvers agreed within 5.56e-16 µM on the finest grid while mesh refinement changed local concentrations by up to 0.06422 µM | computation | computed | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | computation | computed | unknown | not compared |
 | [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | Restarting the shared-site model from the same liquid and wall inventories preserves the response to the next feed | computation | computed | unknown | not compared |
+| [C-0008](../claims/C-0008.md) | Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
