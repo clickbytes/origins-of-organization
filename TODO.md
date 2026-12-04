@@ -18,8 +18,8 @@ Nothing.
 
 ## Blocked
 
-- [T-0004](tasks/T-0004.md) · Verify the first release workflow after the author merges 0.1 · needs author · raised in 0.1.0
+Nothing.
 
 ## Closed
 
-1 done.
+2 done.

@@ -5,9 +5,7 @@
 #   nothing          the reader's files are as they were at the tag (tooling takes no number)
 #   refuse           the reader's files changed under a number already tagged, or main holds a version still in progress: the job fails
 #
-# NOT YET EXERCISED ON A RUNNER. The decision is tested by `python tools/release.py
-# --self-test`; the steps below that tag and publish have not run anywhere. Watch
-# the first release, and remove this note when it has been seen to work.
+# First published tag and both assets verified in T-0004.
 name: release
 
 on:

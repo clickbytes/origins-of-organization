@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 12: 5 abstract, 7 extract |
-| Open tasks | 3, of which 2 wait for a decision or for someone outside |
+| Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 3 neutral |
 
 ## What has been overturned
@@ -41,7 +41,6 @@ None.
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
-- [T-0004](../tasks/T-0004.md) · blocked · needs author · Verify the first release workflow after the author merges 0.1
 
 ## Latest released changes
 
