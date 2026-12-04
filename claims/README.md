@@ -10,12 +10,12 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0002](../claims/C-0002.md) | Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison | computation | computed | unknown | not compared |
 | [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
 | [C-0004](../claims/C-0004.md) | Two tracer solvers agreed within 5.56e-16 µM on the finest grid while mesh refinement changed local concentrations by up to 0.06422 µM | computation | computed | unknown | not compared |
-| [C-0005](../claims/C-0005.md) | Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | computation | computed | unknown | not compared |
-| [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | computation | computed | new | not compared |
+| [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | known | not compared |
 | [C-0007](../claims/C-0007.md) | Restarting the shared-site model from the same liquid and wall inventories preserves the response to the next feed | computation | computed | unknown | not compared |
 | [C-0008](../claims/C-0008.md) | Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark | computation | computed | unknown | not compared |
 | [C-0009](../claims/C-0009.md) | Preparation order changes fresh-A wall retention in the specified synthetic shared-site scenario | computation | computed | unknown | not compared |
 | [C-0010](../claims/C-0010.md) | Directional pulse-wash mesh refinement preserves finite-bin tracer observables | computation | computed | unknown | not compared |
-| [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | unknown | not compared |
+| [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | new | not compared |
 | [C-0012](../claims/C-0012.md) | Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge | computation | computed | unknown | not compared |
-| [C-0013](../claims/C-0013.md) | Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid | computation | computed | unknown | not compared |
+| [C-0013](../claims/C-0013.md) | Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid | computation | computed | new | not compared |

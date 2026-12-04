@@ -75,3 +75,7 @@ The first failed sweep is retained in [its own package](results/fresh-challenge-
 The future-data interface also supports `validate --data DATA --protocol PROTOCOL`, `lock --calibration DATA --protocol PROTOCOL --out NEW_DIRECTORY`, and `score --locked LOCK_DIRECTORY/lock.json --test DATA --out NEW_DIRECTORY`, all under `python3 -m analysis.fresh_challenge`. Calibration/test independent groups cannot overlap, complete response-free covariates and input hashes are frozen, technical reads are averaged within preparations, and the baseline gives equal weights to histories and then preparations. No measurement threshold is inferred from synthetic numerical tolerances. Empirical eligibility, sourced parameter ranges and measured pre-challenge state are required before empirical calibration.
 
 The independent arithmetic tables and summary are reproduced from the archived raw ledgers with `python3 -m analysis.fresh_challenge_audit --results analysis/results/fresh-challenge-0.6 --out NEW_AUDIT`. The writer specifies LF CSV record separators; the replay test compares all three audit artifacts byte-for-byte without newline normalization. The initial ad hoc audit CSV writer emitted CRLF in the working tree; this permanent writer fixes that output path and reproduces the repository's LF artifacts.
+
+## Novelty consolidation (I-0007)
+
+No script and no number. The queries, hits and their reading levels are in [data/novelty_search/search-log.md](../data/novelty_search/search-log.md); the values follow the rule fixed in [I-0007](../iterations/I-0007.md).

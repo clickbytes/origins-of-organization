@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Consolidation: a logged novelty search set C-0006 `known` (single-rate exchange is Frantz and Granick's own description, and their aging result is against its age-independence), and C-0005, C-0011, C-0013 `new` within a bounded one-day search. Overturned: the prediction that most claims would be shown standard; eight stay `unknown` because their likely precedents were seen only as snippets (T-0011).
+
 ## 0.6.0 (2026-12-04)
 
 - [neutral] Complete the bounded Q-0004 source qualification without finding an eligible empirical test, preserve the search limits and historical artifacts, and add an independently replayed measured-state analysis interface and synthetic sensitivity design. Identical states erase history-label differences; capacity gives the largest retention change within the fixed local grid. Keep the physical questions open, specify the missing measurements, and leave the verified-recipient data requests unsent.

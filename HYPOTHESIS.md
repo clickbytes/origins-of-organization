@@ -26,5 +26,6 @@ Each term is defined once, where it is introduced. When a word has several meani
 
 The queue of the programme: the open questions in the order they should be taken, each with the first step that would decide it. The full list is generated in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md); this section holds only the order and the reason for it.
 
-1. Q-0004: test whether finite wall capacity makes fresh uptake depend on the order of earlier exposures. I-0002 provides the labelled transport controls.
-2. Q-0001: adopt the first scientific formulation with the author. The framework can be evaluated while this remains open.
+1. Q-0001: adopt the first scientific formulation with the author (T-0001). I-0007 found the computations so far to be controls and, where read, restatements of standard results; nothing can cut for or against until a formulation exists.
+2. Q-0004: test whether finite wall capacity makes fresh uptake depend on the order of earlier exposures. It waits on empirical data (T-0007, T-0010).
+3. Q-0007: finish the novelty consolidation by reading the snippet hits (T-0011).

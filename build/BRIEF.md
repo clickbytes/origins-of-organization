@@ -11,10 +11,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 13: 2 assumed, 11 computed |
 | Questions | 5 open or proposed, of 7 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 7: 1 running, 6 closed |
+| Iterations | 7: 7 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 5, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 8 neutral |
+| Open tasks | 6, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 9 neutral |
 
 ## What has been overturned
 
@@ -48,7 +48,7 @@ Nothing yet.
 
 ## Iterations under way
 
-- [I-0007](../iterations/I-0007.md) · running · Which computed claims of this repository restate published results, and which have no precedent in a recorded search? · on Q-0007
+None.
 
 ## What waits for a decision or for someone outside
 
