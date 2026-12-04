@@ -8,18 +8,18 @@
 
 Living organization could arise, and may still arise, where networks of many species (A₁ + A₂ + … + A_N) inside compartments go through changing conditions over time. It begins where the joining and dividing of compartments starts to pass on something beyond what passive transfer of material carries: first a composition, then a sequence.
 
-## What is held fixed
+## The core (held fixed)
 
 1. **The unit is a network, not a pair.** A + B → P, the only reaction model computed here so far (C-0001), is the special case of A₁ + … + A_N.
 2. **History, not a point.** The sequence of conditions is part of the system, not its background. Examples: wet and dry, temperature, light, flow, freezing.
 3. **The criterion is a null.** Something counts as organized only when it persists or is passed on better than the same material moved passively would be.
 4. **Non-observation counts neither way.** An absence means something only within a measured limit of detection and recovery.
 
-## What is proposed and not adopted
+## The scenario and its working conjectures (proposed, not adopted)
 
-The [compartmentalized-network proposal](COMPARTMENT_NETWORKS.md), in six sub-claims ordered from the most to the least testable:
+The [compartmentalized-network scenario](COMPARTMENT_NETWORKS.md), in six working conjectures ordered from the most to the least testable. The words are fixed by D-0004.
 
-| | Sub-claim | Present evidence |
+| | Working conjecture | Present evidence |
 | --- | --- | --- |
 | H1 | Autocatalytic networks arise in compartments | Theory and laboratory yes, nature none |
 | H2 | Fusion and division pass composition on beyond the passive null | Tests so far against |
@@ -74,4 +74,4 @@ This is recorded as orientation, not as a commitment.
 
 1. **The definition of origin.** Does a precursor taken from existing life count? The sibling repositories differ. *Recurrent Abiogenesis* counts a host precursor as an origin, and *Fate of Carbon* counts anything traced to biological material as not shown.
 2. **Whether H6 belongs to the formulation** or stays a later stage.
-3. **What I-0008 adopts:** the whole proposal, a part of it (the prediction there is H1, H2 and H5 as testable sub-claims), or nothing.
+3. **What I-0008 adopts:** the whole proposal, a part of it (the prediction there is H1, H2 and H5 as testable conjectures), or nothing.

@@ -21,6 +21,7 @@ Paweł Potępa
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | Prioritize a reusable multiresolution simulation framework | 2026-12-03 |
 | [D-0003](../decisions/D-0003.md) | Keep the exchange comparison unresolved after source-coordinate audit | 2026-12-04 |
+| [D-0004](../decisions/D-0004.md) | Name the levels of the programme: core, scenario, working conjectures | 2026-12-04 |
 
 ## 2. Claims and their evidence
 

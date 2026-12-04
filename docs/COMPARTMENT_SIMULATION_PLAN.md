@@ -15,7 +15,7 @@ The rate constants of thousands of real reactions are unknown, so the simulation
 
 ## Levels
 
-It adds two levels above the continuum chamber model of [SIMULATION_FRAMEWORK.md](SIMULATION_FRAMEWORK.md).
+It adds two levels above the continuum chamber model of [SIMULATION_FRAMEWORK.md](SIMULATION_FRAMEWORK.md), step 6. Its compartments are *lineage compartments*, not the *reactor compartment* of step 3 (D-0004).
 
 1. **Network.** An ensemble of random networks over A₁ … A_N, with N from 10 to 10⁴.
    - Ligation and cleavage reactions, with a stoichiometric matrix S.

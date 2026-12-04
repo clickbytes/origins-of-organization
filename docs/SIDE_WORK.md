@@ -34,7 +34,7 @@
 
 ## Papers that could be written on the way
 
-Each can stand on its own result, without the main hypothesis being true.
+Each can stand on its own result, without the scenario being true.
 
 1. **A benchmark for origin-of-life network models:** the four controls and how existing models fare on them.
 2. **Composition against sequence:** where in parameter space compositional heredity fails, and how much a single copied template recovers (H2 against H6).

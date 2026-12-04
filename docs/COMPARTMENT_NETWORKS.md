@@ -1,6 +1,6 @@
-# Compartmentalized networks: a proposed formulation
+# Compartmentalized networks: a proposed scenario
 
-**Status:** a proposal put to the author under Q-0001 and T-0001. It adopts nothing, changes nothing in [HYPOTHESIS.md](../HYPOTHESIS.md), and records no claim. Adoption is a decision with `formulation: changed`.
+**Status:** a scenario with six working conjectures, in the words of D-0004, put to the author under Q-0001 and T-0001. It adopts nothing, changes nothing in [HYPOTHESIS.md](../HYPOTHESIS.md), and records no claim. Adoption is a decision with `formulation: changed`.
 
 **Date:** 2026-12-04.
 
@@ -10,16 +10,16 @@
 
 ## Statement
 
-> **Compartmentalized-network hypothesis (working name).** In present-day natural settings, many compartments form: microgels, vesicles, coacervates and mineral pores. Some of them host multi-component reaction networks (A₁ + A₂ + … + A_N), and some of those networks are autocatalytic. Compartments fuse and divide, so a network's composition is passed on to the compartments that descend from it. Such a lineage can persist longer than passive carry-over of material would explain. Because it may resemble known aggregates, particles or host-dependent elements in form and chemistry, such lineages may already be catalogued under other names, without anyone having asked where they came from.
+> **Compartmentalized-network scenario (working name).** In present-day natural settings, many compartments form: microgels, vesicles, coacervates and mineral pores. Some of them host multi-component reaction networks (A₁ + A₂ + … + A_N), and some of those networks are autocatalytic. Compartments fuse and divide, so a network's composition is passed on to the compartments that descend from it. Such a lineage can persist longer than passive carry-over of material would explain. Because it may resemble known aggregates, particles or host-dependent elements in form and chemistry, such lineages may already be catalogued under other names, without anyone having asked where they came from.
 
 It widens the twelve points of T-0001 in two directions:
 
 - **The network:** the unit that meets is a set of reactions among N species A₁ … A_N, not a pair A + B. This repository's only reaction model is A + B → P (C-0001).
 - **The population:** many compartments, a wide range of conditions, and fusion and division over time.
 
-## Six separately testable sub-claims
+## Six working conjectures
 
-| # | Sub-claim | State of evidence |
+| # | Working conjecture | State of evidence |
 | --- | --- | --- |
 | H1 | Autocatalytic networks arise spontaneously in natural compartments. | **No evidence.** Networks work in the laboratory (Vaidya et al. 2012; Semenov et al. 2016; Lincoln and Joyce 2009), always from supplied, preformed inputs. *Fate of Carbon* C-0061 and C-0062 reach the same reading. |
 | H2 | Fusion and division pass composition on beyond passive transfer. | **The repository tests that exist came out negative.** In *Project LIFE*, well carry-over against the passive-transfer null gave −0.001 A400, and descendant trait retention gave 0 nN against a required 1 nN. Card OC-0002 does not distinguish the readings. In the literature, compositional heredity evolves poorly (Vasas, Szathmáry and Santos 2010), with a partial rescue when networks hold several viable cores and are compartmentalized (Vasas et al. 2012). |
@@ -30,7 +30,7 @@ It widens the twelve points of T-0001 in two directions:
 
 **Obelisks are not an example of independent origin.** They replicate in *Streptococcus sanguinis* SK36 and use its machinery (Zheludev et al. 2024, Cell 187:6101, doi:10.1016/j.cell.2024.09.008; Maddamsetti and You 2025, J Mol Evol, doi:10.1007/s00239-025-10250-y). They show only that whole classes of replicators can stay uncatalogued.
 
-## What would end each sub-claim
+## What would end each working conjecture
 
 To be dated and fixed before any result they concern.
 
@@ -51,6 +51,23 @@ The sibling repositories follow single objects: whether one microgel passes on a
 This is recorded as Q-0008. The plan is [COMPARTMENT_SIMULATION_PLAN.md](COMPARTMENT_SIMULATION_PLAN.md), and the line of thinking it belongs to is [DIRECTION.md](DIRECTION.md).
 
 A first model would generate many compartments, each with a random or chemically motivated network of N species (stoichiometric matrix S, mass-action rates with catalysis). It would integrate dx/dt = S·v(x) + inflow − outflow under sampled conditions, and apply fusion and division events in time. It would detect RAF sets (Hordijk and Steel 2004), and compare descendant composition against a passive-carry-over null.
+
+## How the conjectures stand to the twelve points
+
+The twelve points in T-0001 are the skeleton; the conjectures make some of them concrete for networks in lineage compartments. The loose model in [LOOSE_MODEL.md](LOOSE_MODEL.md) remains the way the catalogue of interactions is kept.
+
+| Twelve points (T-0001) | Conjecture | Relation |
+| --- | --- | --- |
+| 1 the meeting, 2 more than the parts | H1 | A network of N species is the meeting; autocatalysis is one way of being more than the parts |
+| 6 the effect, 7 the history | (core) | Held as the core: the history of conditions is part of the system |
+| 8 the keeping | H2 | Composition kept beyond the passive-transfer null |
+| 9 the passing on | H2, H6 | First by composition, then by sequence |
+| 10 the local start | H3 | A start today, beside existing life |
+| 11 the levels | (none) | Directs the search; no conjecture |
+| 12 still | H3, H4 | Going on now, perhaps already catalogued |
+| the two rules (named unit, what an observation could have seen) | H5 | Whether such a lineage can be told apart |
+
+Points 3 to 5 have no conjecture here; they stay as written in T-0001.
 
 ## Tensions to resolve before adoption
 
