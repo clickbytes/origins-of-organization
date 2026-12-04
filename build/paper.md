@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -40,3 +40,4 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
+| [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | proposed | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |

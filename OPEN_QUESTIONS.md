@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, closed-system equilibrium and the surface plus fluid mass balance. Compare the order effect with numerical sensitivity.
 
+## Q-0005 · Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
+
+**What would close it.** Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budget, predictive curve and a simple reference curve. Compare the entire 24-hour series with these locked predictions using mean absolute error in the reported normalized surface-excess units. A clear fit or miss answers this model-specific question; unresolved extraction or observation uncertainty limits the answer.
+
 ## Settled
 
 - [Q-0002](questions/Q-0002.md) · Which observables survive reduction of a reactive volume to a plane? · answered by I-0001, C-0001

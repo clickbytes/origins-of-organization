@@ -10,5 +10,4 @@ authors:
   - name: "Paweł Potępa"
 repository-code: "https://github.com/clickbytes/origins-of-organization"
 license: CC-BY-4.0
-version: "0.2.0"
-date-released: "2026-12-04"
+version: "0.3.0"

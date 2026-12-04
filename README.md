@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, released 2026-12-04.
+**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-04.
 
 ## What is happening now
 
@@ -19,9 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0003](questions/Q-0003.md) Can two transport backends conserve and recover the same labelled pulse after washout?
   - Decision: Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003.
   - Direction of its changes: neutral
+- Under way: [I-0003](iterations/I-0003.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? · running · on the branch `version/0.3`
 - Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Needs: data
-  - To be worked on the branch `version/0.3`
+  - To be worked on the branch `version/0.4`
 
 ## What has been overturned
 
@@ -42,7 +43,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies |
+| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies<br>T-0005 Coordinate the blinded 0.3 exchange challenge and independent replay |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

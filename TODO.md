@@ -11,6 +11,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0002](tasks/T-0002.md) · Audit contact histories and fresh-material measurements in model polymer studies · needs data · raised in 0.1.0
+- [T-0005](tasks/T-0005.md) · Coordinate the blinded 0.3 exchange challenge and independent replay · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
