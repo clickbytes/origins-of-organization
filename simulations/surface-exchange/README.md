@@ -1,5 +1,13 @@
 # Finite shared-site surface model
 
+For the empirical 0.3 old-label exchange comparison, run from a clean checkout with Python 3, venv and package-index access into a **new** directory:
+
+```sh
+bash simulations/surface-exchange/replay.sh /tmp/surface-exchange-replay
+```
+
+This installs pinned NumPy in an isolated temporary environment, runs the surface controls, verifies the calibration bytes against the committed numerical lock, and reproduces the conditional old-label ledger, forecast, held-out comparison, score and [scale-labelled SVG](../../analysis/results/surface-exchange/comparison.svg). The original numerical score and the scientific extraction qualification appear together in `score.json`. The original lock is [here](../../analysis/results/surface-forecast/forecast.json), and [I-0003](../../iterations/I-0003.md) explains the access chronology and limits.
+
 Run the illustrative synthetic scenario from the repository root:
 
 ```sh

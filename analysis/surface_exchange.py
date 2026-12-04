@@ -152,6 +152,8 @@ def replay(locked, calibration, test, out):
                "visible curve-level miss" if model_mae > threshold else "unresolved at extraction precision")
     out.mkdir(parents=True, exist_ok=False)
     write_csv(out / "comparison.csv", rows)
+    shutil.copyfile(locked, out / "forecast.json")
+    write_csv(out / "forecast.csv", forecast["predictions"])
     shutil.copyfile(locked.parent / "conditional_ledger.csv", out / "conditional_ledger.csv")
     svg_plot(out / "comparison.svg", rows)
     score = dict(method=METHOD, lock_sha256=sha(locked), test_sha256=sha(test),
