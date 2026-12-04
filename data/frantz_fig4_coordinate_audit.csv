@@ -1,0 +1,10 @@
+age_h,time_h,x_px,y_px,marker
+6,1,466,165,circle
+6,2,546,267,circle
+6,3,625,311,circle
+12,1,466,137,triangle
+12,2,546,191,triangle
+12,3,625,241,triangle
+24,1,466,124,diamond
+24,2,546,157,diamond
+24,3,625,196,diamond

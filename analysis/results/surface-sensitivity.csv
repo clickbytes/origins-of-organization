@@ -1,0 +1,5 @@
+case,beta_log_units_h,model_mae_log,reference_mae_log,note
+original_locked_inputs,0.3435087719298246,0.36570175438596497,0.12999999999999998,"Original score, not refitted"
+only_12h_1h_marker_corrected,0.34152276115124414,0.3624744868707717,0.10877450980392156,Post-lock one-marker coordinate substitution
+raw_6h_12h_centers_1to3h,0.23445378151260504,0.18848739495798317,,"Post-lock alternate calibration, excludes square and overlapping 0.5 h traces"
+raw_centers_plus_minus_3px_best_possible,0.218453744..0.251267434,0.16248733336649787,,Conservative coordinate interval within restricted alternate calibration
