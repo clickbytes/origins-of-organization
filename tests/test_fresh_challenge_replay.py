@@ -19,6 +19,17 @@ def rows(path):
 
 
 class FreshChallengeReplay(unittest.TestCase):
+    def test_independent_audit_bytes_are_reproduced_with_lf(self):
+        from analysis.fresh_challenge_audit import audit
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp) / "audit"
+            audit(EXPECTED, out)
+            for name in ("independent-retention.csv", "independent-contrasts.csv", "independent-audit.json"):
+                self.assertEqual((out / name).read_bytes(), (EXPECTED / name).read_bytes())
+                self.assertNotIn(b"\r", (out / name).read_bytes())
+            with self.assertRaises(ValueError):
+                audit(EXPECTED, out)
+
     def test_replay_conditional_sensitivity(self):
         with tempfile.TemporaryDirectory() as temp:
             out = Path(temp)
