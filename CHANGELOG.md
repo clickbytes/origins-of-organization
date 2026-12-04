@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.1 (2026-12-04)
+
 - [neutral] Complete the findings for the shared-site restart and depth-only controls. Report solute-level exceptions, mesh sensitivity, the extraction-limited exchange result and the missing fresh-dose measurement. The project export now carries full statements and their supporting records.
 
 ## 0.3.0 (2026-12-04)
