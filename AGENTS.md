@@ -98,9 +98,10 @@ python build.py --test      # before a version: every suite, each seen to pass o
 
 ## The clickbytes index
 
-This project is one of several compiled into the README of [clickbytes/clickbytes](https://github.com/clickbytes/clickbytes). The index runs `python tools/findings.py` on a clone of `main` and ranks what it prints; it reads nothing else. So what reaches the index is what the records say: a claim's title, type, status, novelty and the start of its *Statement*.
+This project is one of several compiled into the README of [clickbytes/clickbytes](https://github.com/clickbytes/clickbytes). The index runs `python tools/findings.py` on a clone of `main` and ranks what it prints; it reads nothing else. So what reaches the index is what the records say: each claim's title, type, status, novelty, short and full statements, assumptions, sources, evidence and competing explanation. Links in exported Markdown sections resolve relative to the record's path. An open question can carry a dated *Measurement gap* with the scope and search log.
 
 - **Write a claim's title so that it stands alone**, outside this repository: it is what the index shows.
+- At close, compare the iteration results, controls, sensitivity checks and missing observations with the exported records. Link each result that changes the interpretation to a claim or open question. Identify post hoc comparisons and retain the original scores.
 - **Keep `tools/findings.py` when updating the tooling.** Its shape, `clickbytes-findings/1`, is a contract with the index: a key is never removed or renamed under that number. `tests/test_findings.py` holds it.
 - On a push to `main`, `.github/workflows/findings.yml` tells the index to compile again. Without the secret `CLICKBYTES_DISPATCH_TOKEN` it does nothing, and the index picks the change up on its daily run.
 

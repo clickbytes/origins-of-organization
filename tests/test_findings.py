@@ -28,6 +28,24 @@ class Findings(unittest.TestCase):
         self.assertEqual(sorted(reported), recorded)
         self.assertEqual(len(reported), len(set(reported)), "a claim is reported twice")
 
+    def test_full_claim_context_survives_summary_truncation(self):
+        for rec, claim in zip(sorted(R.load("claim"), key=lambda r: r["id"]),
+                              sorted(self.data["claims"], key=lambda c: c["id"])):
+            self.assertEqual(rec["id"], claim["id"])
+            for key, section in (("statement_full", "Statement"), ("evidence_text", "Evidence"),
+                                 ("alternative_explanation", "Alternative explanation")):
+                self.assertEqual(claim[key], R.section(rec["body"], section) or "")
+            for key in ("assumes", "sources", "evidence"):
+                self.assertEqual(claim[key], R.aslist(rec, key))
+            self.assertLessEqual(len(claim["statement"]), F.STATEMENT_LIMIT)
+
+    def test_open_question_preserves_scoped_measurement_gap(self):
+        questions = {q["id"]: q for q in R.load("question")}
+        for entry in self.data["open_questions"]:
+            record = questions[entry["id"]]
+            self.assertEqual(entry["path"], record["path"])
+            self.assertEqual(entry["measurement_gap"], R.section(record["body"], "Measurement gap") or None)
+
     def test_counts_agree_with_the_claims(self):
         self.assertEqual(sum(self.data["counts"]["claims"].values()), len(self.data["claims"]))
         for c in self.data["claims"]:

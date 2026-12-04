@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, released 2026-12-04.
+**Version 0.3.1**, released 2026-12-04.
 
 ## What is happening now
 
@@ -29,7 +29,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-6 claims stand: 2 assumed, 4 computed.
+8 claims stand: 2 assumed, 6 computed.
 
 No claim is derived yet.
 
@@ -39,6 +39,8 @@ No claim is derived yet.
 - [C-0004](claims/C-0004.md) · computation, computed · On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field co…
 - [C-0005](claims/C-0005.md) · computation, computed · For the Frantz and Granick 1994 Figure 4 24-hour preparation, at the four preselected times 0.5, 1, 2 and 3 hours after PS-d replacement, the original 0.3 single-rate forecast has mean absolute error 0.36570 plotted log(Γ/Γ₀) units against…
 - [C-0006](claims/C-0006.md) · assumption, assumed · For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-ho…
+- [C-0007](claims/C-0007.md) · computation, computed · In the synthetic shared-site restart control replayed on 4 December 2026, restarting at 1 s from the liquid and wall inventories of old A, old B and fresh A reproduced the uninterrupted run at 3 s.
+- [C-0008](claims/C-0008.md) · computation, computed · In the laterally uniform synthetic benchmark of 3 December 2026, resolving depth alone with FiPy reproduced the 3D mean product at 0.2 s for both reactant arrangements on a 32-cell depth grid.
 
 ## What is open, and who has to move it
 
@@ -51,6 +53,7 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.3.1 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.1](https://github.com/clickbytes/origins-of-organization/tree/v0.3.1) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.1) |
 | 0.3.0 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.0](https://github.com/clickbytes/origins-of-organization/tree/v0.3.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-04 | [I-0002](iterations/I-0002.md) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout? | Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003. | no | neutral | [v0.2.0](https://github.com/clickbytes/origins-of-organization/tree/v0.2.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Which observables survive reduction of a reactive volume to a plane? | Retain the spatial direction that carries the reactant covariance when predicting mean product. | no | neutral | [v0.1.0](https://github.com/clickbytes/origins-of-organization/tree/v0.1.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.1.0) |
