@@ -696,7 +696,7 @@ def design(protocol_path: Path, out: Path, pilot_path: Path | None = None) -> No
                 threshold = protocol["numerical"]["contrast_factor"] * largest_change
                 contrasts.append({"parameter": parameter, "multiplier": multiplier, "history_a": a, "history_b": b,
                                   "fractional_contrast": delta, "largest_step_halving_change": largest_change,
-                                  "resolution_threshold": threshold, "resolved": delta > threshold})
+                                  "resolution_threshold": threshold, "resolved": bool(delta > threshold)})
             completed_vectors += 1
             checkpoint()
         if incomplete:

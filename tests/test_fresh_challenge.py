@@ -106,10 +106,23 @@ class FreshChallengeControls(unittest.TestCase):
             self.assertFalse(limited["complete"])
             self.assertEqual(limited["completed_parameter_vectors"], 0)
             self.assertFalse((Path(temp) / "limited/ranking.csv").exists())
+            # Regression for the first real sweep failure: numpy.bool_ in a
+            # completed contrast checkpoint must become a JSON Boolean.
+            result = fresh.simulate(fresh._scenario("A_then_B", self_protocol(), .005))
+            with patch.object(fresh, "simulate", return_value=result):
+                fresh.design(DATA / "synthetic-protocol.json", Path(temp) / "serialization", pilot_path=out)
+            checkpoint = json.loads((Path(temp) / "serialization/ofat-progress.json").read_text())
+            self.assertEqual(checkpoint["completed_vectors"], 15)
+            self.assertEqual(len(checkpoint["contrasts"]), 45)
+            self.assertTrue(all(type(r["resolved"]) is bool for r in checkpoint["contrasts"]))
             # Reusing a tampered pilot must fail before any exploration.
             (out / "pilot.csv").write_bytes((out / "pilot.csv").read_bytes() + b"\n")
             with self.assertRaisesRegex(ValueError, "hash/size"):
                 fresh.design(DATA / "synthetic-protocol.json", Path(temp) / "tampered", pilot_path=out)
+
+
+def self_protocol():
+    return json.loads((DATA / "synthetic-protocol.json").read_text(encoding="utf-8"))
 
 
 def csv_rows(path):

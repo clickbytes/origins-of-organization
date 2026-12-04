@@ -1,0 +1,52 @@
+{
+  "completed_vectors": 0,
+  "contrasts": [],
+  "incomplete": false,
+  "rows": [
+    {
+      "coarse_actual_max_dt_s": 0.01,
+      "coarse_steps": 3000,
+      "cpu_seconds": 1.4330920980000001,
+      "elapsed_seconds": 0.39751537691336125,
+      "fine_actual_max_dt_s": 0.005,
+      "fine_steps": 6000,
+      "history": "A_then_B",
+      "max_balance_amol": 1.124100812432971e-15,
+      "multiplier": 0.5,
+      "parameter": "capacity_uM",
+      "retention_coarse": 0.3982739927499896,
+      "retention_fine": 0.39827399274994657,
+      "step_halving_change": 4.3021142204224816e-14
+    },
+    {
+      "coarse_actual_max_dt_s": 0.01,
+      "coarse_steps": 3000,
+      "cpu_seconds": 0.36503997900000007,
+      "elapsed_seconds": 0.36692865600343794,
+      "fine_actual_max_dt_s": 0.005,
+      "fine_steps": 6000,
+      "history": "B_then_A",
+      "max_balance_amol": 9.332812300755222e-16,
+      "multiplier": 0.5,
+      "parameter": "capacity_uM",
+      "retention_coarse": 0.4037784471881696,
+      "retention_fine": 0.40377844718810696,
+      "step_halving_change": 6.261657858885883e-14
+    },
+    {
+      "coarse_actual_max_dt_s": 0.01,
+      "coarse_steps": 3000,
+      "cpu_seconds": 0.36724016299999995,
+      "elapsed_seconds": 0.3689816399710253,
+      "fine_actual_max_dt_s": 0.005,
+      "fine_steps": 6000,
+      "history": "simultaneous",
+      "max_balance_amol": 1.6028844918025698e-15,
+      "multiplier": 0.5,
+      "parameter": "capacity_uM",
+      "retention_coarse": 0.40088905244310385,
+      "retention_fine": 0.4008890524430429,
+      "step_halving_change": 6.09512440519211e-14
+    }
+  ]
+}
