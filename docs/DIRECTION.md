@@ -14,7 +14,7 @@ Living organization could arise, and may still arise, where networks of many spe
 2. **History, not a point.** The sequence of conditions is part of the system, not its background. Examples: wet and dry, temperature, light, flow, freezing.
 3. **The criterion is a null.** Something counts as organized only when it persists or is passed on better than the same material moved passively would be.
 4. **Non-observation counts neither way.** An absence means something only within a measured limit of detection and recovery.
-5. **Refutable beyond a lifetime.** Many of the events in question may be rarer or slower than a human window of observation. Every working conjecture must therefore name a route by which it could be refuted beyond that window: space for time, archives dated by geology, acceleration by simulation or cycled reactors, or accumulated traces. A conjecture with no such route is to be treated as barren.
+5. **Refutable beyond a lifetime** (D-0005). Many of the events in question may be rarer or slower than a human window of observation. Every working conjecture must therefore name a route by which it could be refuted beyond that window: space for time, archives dated by geology, acceleration by simulation or cycled reactors, or accumulated traces. A conjecture with no such route is to be treated as barren.
 
 ## The scenario and its working conjectures (proposed, not adopted)
 

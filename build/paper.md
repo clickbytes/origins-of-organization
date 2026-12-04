@@ -22,6 +22,7 @@ Paweł Potępa
 | [D-0002](../decisions/D-0002.md) | Prioritize a reusable multiresolution simulation framework | 2026-12-03 |
 | [D-0003](../decisions/D-0003.md) | Keep the exchange comparison unresolved after source-coordinate audit | 2026-12-04 |
 | [D-0004](../decisions/D-0004.md) | Name the levels of the programme: core, scenario, working conjectures | 2026-12-04 |
+| [D-0005](../decisions/D-0005.md) | Require every working conjecture to name a refutation route beyond a human window of observation | 2026-12-04 |
 
 ## 2. Claims and their evidence
 

@@ -41,9 +41,10 @@ The observables are:
 2. Weak compositional heredity, as in Vasas, Szathmáry and Santos (2010), and its partial rescue with several viable cores in compartments (Vasas et al. 2012).
 3. No persistence above the null when there are no reactions.
 4. Agreement with the A + B → P continuum result (C-0001) in the large-number limit of one reaction. This is the bridge between levels.
-5. Independent lineages under similar conditions: do they converge in function while drifting apart in contingent composition? This tests, without the disputed Qβ data, the limit that recurrent-abiogenesis Supplement E.3 places on the neutral-site test. Unlike controls 1–4 it is a result, not a gate.
 
-If any control fails, the implementation is rejected for Q-0008. T-0012 owes the readings that the first two controls rest on.
+If any control fails, the implementation is rejected for Q-0008.
+
+**A first result, not a control.** Independent lineages under similar conditions: do they converge in function while drifting apart in contingent composition? It bears, independently of the Qβ experiments on which that limit partly rests, on the limit that recurrent-abiogenesis Supplement E.3 places on the neutral-site test. T-0012 owes the readings that the first two controls rest on.
 
 ## Search
 
