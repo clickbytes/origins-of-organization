@@ -83,6 +83,7 @@ def run_case(dimension: int, nx: int, scheme: str, backend: str,
             "scenario_sha256": hashlib.sha256(scenario_bytes).hexdigest(),
             "max_dt_s": max(interval["dt_s"] for interval in manifest["intervals"]),
             "max_error_uM": error,
+            "max_backend_difference_uM": None,
             "max_difference_to_dt005_uM": None,
             "max_difference_to_dt0025_uM": None,
             "max_difference_to_coarser_nx_uM": None,
@@ -113,10 +114,15 @@ for row in rows:
 for key, errors in paired.items():
     assert len(errors) == 2 and abs(errors[0] - errors[1]) < 1e-10, (key, errors)
     dimension, nx, scheme, requested_dt = key
+    reference = solutions[(dimension, nx, scheme, "reference", requested_dt)]
+    fipy = solutions[(dimension, nx, scheme, "fipy", requested_dt)]
+    backend_difference = float(np.abs(reference - fipy).max())
+    assert backend_difference < 1e-10, (key, backend_difference)
     for row in rows:
         if (row["dimension"], row["axial_cells"], row["scheme"], row["requested_dt_s"]) != key:
             continue
         backend = row["backend"]
+        row["max_backend_difference_uM"] = backend_difference
         current = solutions[(dimension, nx, scheme, backend, requested_dt)]
         for dt, column in ((0.005, "max_difference_to_dt005_uM"),
                             (0.0025, "max_difference_to_dt0025_uM")):
