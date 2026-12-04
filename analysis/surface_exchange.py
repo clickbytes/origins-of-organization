@@ -13,6 +13,7 @@ import json
 import math
 import shutil
 import subprocess
+import tempfile
 from pathlib import Path
 
 from simulations.surface import ideal_replacement
@@ -57,7 +58,7 @@ def write_csv(path, rows):
         writer.writerows(rows)
 
 
-def lock(calibration, out):
+def lock(calibration, out, *, quiet=False):
     curves = read_curve(calibration, AGES)
     beta = fit_beta(curves)
     by_age = {str(age): fit_beta({age: curves[age]}) for age in AGES}
@@ -93,7 +94,8 @@ def lock(calibration, out):
                     heldout="complete 24-hour Fig. 4 preparation, not read by this command",
                     revision=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip())
     (out / "forecast.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    print(f"locked beta={beta:.9f} plotted log units/h; forecast={out / 'forecast.json'}")
+    if not quiet:
+        print(f"locked beta={beta:.9f} plotted log units/h; forecast={out / 'forecast.json'}")
 
 
 def svg_plot(path, rows):
@@ -139,6 +141,18 @@ def replay(locked, calibration, test, out):
     forecast = json.loads(locked.read_text())
     if forecast["method"] != METHOD or forecast["calibration_sha256"] != sha(calibration):
         raise ValueError("forecast method or calibration bytes differ from locked input")
+    # Reconstruct the calibration-only lock before opening the test extraction.
+    with tempfile.TemporaryDirectory() as scratch:
+        regenerated_dir = Path(scratch) / "lock"
+        lock(calibration, regenerated_dir, quiet=True)
+        regenerated = json.loads((regenerated_dir / "forecast.json").read_text())
+        for key in forecast:
+            if key not in ("revision", "calibration_file") and regenerated[key] != forecast[key]:
+                raise ValueError(f"committed forecast differs from calibration replay: {key}")
+        for name in ("forecast.csv", "conditional_ledger.csv"):
+            with (regenerated_dir / name).open(newline="") as generated_stream, (locked.parent / name).open(newline="") as committed_stream:
+                if list(csv.DictReader(generated_stream)) != list(csv.DictReader(committed_stream)):
+                    raise ValueError(f"committed {name} differs from calibration replay")
     curves = read_curve(calibration, AGES)
     if not math.isclose(fit_beta(curves), forecast["beta_log_units_h"], rel_tol=0, abs_tol=1e-14):
         raise ValueError("locked parameter does not match calibration")
