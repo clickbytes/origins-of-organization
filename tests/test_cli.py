@@ -33,7 +33,8 @@ class CommandLine(unittest.TestCase):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def run_py(self, *args):
-        return subprocess.run([sys.executable] + list(args), cwd=self.copy, capture_output=True, text=True)
+        return subprocess.run([sys.executable] + list(args), cwd=self.copy, capture_output=True,
+                              text=True, encoding="utf-8")
 
     def read(self, rel):
         with open(os.path.join(self.copy, rel), encoding="utf-8") as f:
