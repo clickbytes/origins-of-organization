@@ -11,3 +11,7 @@ Source: Frantz and Granick, *Macromolecules* 27(9), 2553–2558 (1994), Fig. 4, 
 - The 30 min trace is only plotted to about 3 h; hence 0.5–3 h is the common support.
 - `Γ0` is the run-specific pre-exchange surface excess used to normalize each series. The paper does not report it separately for each run. Table 1's 3.8 mg m⁻² for the PS-h 575,000 sample is not a per-run Fig. 4 measurement.
 - **Blinding provenance:** the 24 h trace shares the combined raster panel. The auditor visually saw the panel during axis inspection but did not digitize its points. No numerical or qualitative heldout result is recorded in this package before forecast lock.
+
+## Heldout release after forecast lock
+
+The coordinator committed the pre-result forecast as `e0e93f4` before this file was created. The heldout values are now released in `data/frantz_fig4_heldout_24h.csv`, read only from the Fig. 4 diamond series (24 h age) at the same four fixed times. Values are approximate linear interpolation from the 300-dpi scan in source log units, with ±0.04 log units and ±0.05 h digitization bounds. These are not source-provided experimental errors; the paper reports no error bars or replicate count. The auditor had visually seen the combined figure during axis inspection before forecast lock, but did not digitize or communicate the heldout points or trend before the lock. A fresh replay should use the released file and preserve the original forecast unchanged.
