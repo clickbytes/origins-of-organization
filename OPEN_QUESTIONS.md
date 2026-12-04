@@ -28,6 +28,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a fit/calibration series and an unused whole test preparation. A flow-dependent old-wall loss with comparable desorption properties supports transport/rebinding; persistence under changed flow with an age-dependent rate and measured coverage supports a changed surface process. If both fit within error, record the remaining non-identifiability.
 
+## Q-0007 · Which computed claims of this repository restate published results, and which have no precedent in a recorded search?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0007.md)
+
+**What would close it.** For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`, `new` (nothing found within the recorded search) or `unknown` with the reason the search could not be done. Closed when every such claim has a value and its search is cited.
+
 ## Settled
 
 - [Q-0002](questions/Q-0002.md) · Which observables survive reduction of a reactive volume to a plane? · answered by I-0001, C-0001

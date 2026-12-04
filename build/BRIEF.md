@@ -2,16 +2,16 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 13: 2 assumed, 11 computed |
-| Questions | 4 open or proposed, of 6 |
+| Questions | 5 open or proposed, of 7 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 6: 6 closed |
+| Iterations | 7: 1 running, 6 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 5, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 8 neutral |
@@ -44,10 +44,11 @@ Nothing yet.
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
+| [Q-0007](../questions/Q-0007.md) | Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | open | data | For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`,… |
 
 ## Iterations under way
 
-None.
+- [I-0007](../iterations/I-0007.md) · running · Which computed claims of this repository restate published results, and which have no precedent in a recorded search? · on Q-0007
 
 ## What waits for a decision or for someone outside
 
