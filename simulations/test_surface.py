@@ -1,0 +1,104 @@
+"""Numerical controls for the shared finite wall-site pool."""
+import copy
+import math
+import unittest
+
+import numpy as np
+
+from .surface import ideal_replacement_retention, simulate
+
+
+def case(**changes):
+    s = dict(volume_um3=1000.0, flow_um3_s=10.0, capacity_uM=1.0,
+             kon_A_uM_inv_s=0.8, kon_B_uM_inv_s=0.8, koff_A_s=0.2, koff_B_s=0.2,
+             initial_uM={"old_A": 1.0, "old_B": 0.0, "fresh_A": 0.0},
+             initial_wall_uM={"old_A": 0.0, "old_B": 0.0, "fresh_A": 0.0},
+             inlet=[dict(until_s=2.0, old_A=0.0, old_B=0.0, fresh_A=1.0),
+                    dict(until_s=10.0, old_A=0.0, old_B=0.0, fresh_A=0.0)],
+             observations_s=[0.0, 2.0, 5.0, 10.0], max_dt_s=0.05)
+    s.update(changes)
+    return s
+
+
+def by_label(result, t):
+    return {r["label"]: r for r in result["ledger"] if r["time_s"] == t}
+
+
+class SurfaceModel(unittest.TestCase):
+    def test_per_label_mass_balance_and_shared_capacity(self):
+        r = simulate(case())
+        for row in r["ledger"]:
+            self.assertAlmostEqual(row["balance_amol"], 0.0, delta=2e-10)
+        fresh = by_label(r, 10.0)["fresh_A"]
+        self.assertAlmostEqual(fresh["delivered_dose_amol"], 0.02)
+        self.assertAlmostEqual(fresh["wall_fraction_of_dose"], fresh["wall_amol"] / 0.02)
+        for t in r["times_s"]:
+            rows = by_label(r, t)
+            occupancy = sum(x["wall_amol"] for x in rows.values())
+            self.assertGreaterEqual(occupancy, 0)
+            self.assertLessEqual(occupancy, 1.0 * 1000 * .001 + 1e-10)
+
+    def test_zero_capacity_prevents_binding(self):
+        r = simulate(case(capacity_uM=0.0))
+        self.assertTrue(all(row["wall_amol"] == 0 for row in r["ledger"]))
+
+    def test_closed_box_reaches_shared_site_equilibrium(self):
+        s = case(flow_um3_s=0.0, initial_uM={"old_A": 1.0, "old_B": 0.0, "fresh_A": 0.0},
+                 inlet=[dict(until_s=100.0, old_A=0.0, old_B=0.0, fresh_A=0.0)],
+                 observations_s=[0.0, 100.0], max_dt_s=.01)
+        row = by_label(simulate(s), 100.0)["old_A"]
+        bulk, wall = row["bulk_amol"], row["wall_amol"]
+        free = 1.0 - wall / (1000 * .001)
+        c_bulk = bulk / (1000 * .001)
+        c_wall = wall / (1000 * .001)
+        self.assertAlmostEqual(s["kon_A_uM_inv_s"]*c_bulk*free, s["koff_A_s"]*c_wall, delta=1e-8)
+        self.assertAlmostEqual(bulk + wall, 1.0, delta=1e-9)
+
+    def test_desorption_wash_releases_loaded_wall(self):
+        s = case(flow_um3_s=0.0, kon_A_uM_inv_s=0.0, kon_B_uM_inv_s=0.0,
+                 initial_uM={"old_A": 0.0, "old_B": 0.0, "fresh_A": 0.0},
+                 initial_wall_uM={"old_A": 0.0, "old_B": 0.0, "fresh_A": .4},
+                 inlet=[dict(until_s=6.0, old_A=0.0, old_B=0.0, fresh_A=0.0)],
+                 observations_s=[0.0, 1.0, 6.0])
+        r = simulate(s)
+        a, b = by_label(r, 1.0)["fresh_A"], by_label(r, 6.0)["fresh_A"]
+        self.assertGreater(a["wall_amol"], b["wall_amol"])
+        self.assertAlmostEqual(b["wall_amol"], a["wall_amol"]*math.exp(-s["koff_A_s"]*5), delta=2e-8)
+        self.assertAlmostEqual(ideal_replacement_retention(5, s["koff_A_s"]), math.exp(-1))
+        self.assertAlmostEqual(b["wall_fraction_of_initial"], math.exp(-1.2), delta=2e-8)
+
+    def test_ideal_replacement_normalized_signal_is_exponential_in_hours(self):
+        beta_per_hour = 0.2  # synthetic value for the analytic control, not a fit
+        hours = np.array([0.5, 1.0, 2.0, 3.0])
+        signal = np.array([ideal_replacement_retention(t*3600, beta_per_hour/3600) for t in hours])
+        np.testing.assert_allclose(np.log(signal), -beta_per_hour*hours, rtol=0, atol=1e-14)
+
+    def test_old_a_b_exchange_symmetry(self):
+        s = case(initial_uM={"old_A": .4, "old_B": .2, "fresh_A": 0.0},
+                 inlet=[dict(until_s=2., old_A=.1, old_B=.3, fresh_A=.4),
+                        dict(until_s=10., old_A=0., old_B=0., fresh_A=0.)])
+        swapped = copy.deepcopy(s)
+        for obj in [swapped["initial_uM"], *swapped["inlet"]]:
+            obj["old_A"], obj["old_B"] = obj["old_B"], obj["old_A"]
+        a, b = simulate(s), simulate(swapped)
+        for t in s["observations_s"]:
+            x, y = by_label(a, t), by_label(b, t)
+            for name in ("old_A", "old_B"):
+                counterpart = "old_B" if name == "old_A" else "old_A"
+                self.assertAlmostEqual(x[name]["wall_amol"], y[counterpart]["wall_amol"], delta=1e-10)
+            self.assertAlmostEqual(x["fresh_A"]["wall_amol"], y["fresh_A"]["wall_amol"], delta=1e-10)
+
+    def test_step_halving_converges_on_retention(self):
+        s = case(max_dt_s=.1, flow_um3_s=0.0, kon_A_uM_inv_s=.01,
+                 kon_B_uM_inv_s=.01, koff_A_s=.01, koff_B_s=.01)
+        coarse = simulate(s)
+        s["max_dt_s"] = .05
+        fine = simulate(s)
+        a = by_label(coarse, 10.)["fresh_A"]["wall_amol"]
+        b = by_label(fine, 10.)["fresh_A"]["wall_amol"]
+        self.assertNotEqual(coarse["manifest"]["intervals"][0]["steps"], fine["manifest"]["intervals"][0]["steps"])
+        self.assertLess(abs(a-b), 1e-8)
+
+
+if __name__ == "__main__":
+    unittest.main()
