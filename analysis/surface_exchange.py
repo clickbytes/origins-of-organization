@@ -111,6 +111,12 @@ def svg_plot(path, rows):
              '<rect width="100%" height="100%" fill="white"/>',
              f'<path d="M {left} {top} V {bottom} H {right}" fill="none" stroke="#333"/>',
              f'<polygon points="{poly}" fill="#cfe2e6" opacity="0.75"/>']
+    tick = math.ceil(ymin*2)/2
+    while tick <= ymax + 1e-9:
+        yy = y(tick)
+        lines.append(f'<path d="M {left-5} {yy:.1f} H {right}" stroke="#d6d6d6" stroke-width="0.7"/>')
+        lines.append(f'<text x="{left-10}" y="{yy+4:.1f}" text-anchor="end" font-size="12">{tick:.1f}</text>')
+        tick += 0.5
     for field, color, dash in (("model_log", "#0a7187", ""),
                                ("reference_12h_log", "#9b6824", ' stroke-dasharray="6 4"'),
                                ("heldout_log", "#be3c40", "")):
@@ -153,6 +159,7 @@ def replay(locked, calibration, test, out):
                  reference_12h_mae_log=reference_mae, threshold_log=threshold,
                  points_in_calibration_envelope=sum(r["envelope_low"] <= r["heldout_log"] <= r["envelope_high"] for r in rows),
                  verdict=verdict,
+                 scientific_decision="Unresolved under the prespecified inadequate-extraction clause: an independent post-lock source check found a calibration marker outside the claimed digitization bound. The numerical verdict and original lock remain unchanged.",
                  limit="One published preparation curve, four correlated times; experimental variability is unreported.")
     (out / "score.json").write_text(json.dumps(score, indent=2) + "\n")
     print(json.dumps(score, indent=2))
