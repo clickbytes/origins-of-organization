@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.4.0 (2026-12-04)
+
+- [neutral] Add anisotropic meshes and a low-Péclet centered advection option, with mesh and time refinement against an independently computed continuum reference. Record the synthetic shared-site order response and the laboratory measurements still missing for Q-0004 and Q-0006. The physical questions remain open.
+
 ## 0.3.1 (2026-12-04)
 
 - [neutral] Complete the findings for the shared-site restart and depth-only controls. Report solute-level exceptions, mesh sensitivity, the extraction-limited exchange result and the missing fresh-dose measurement. The project export now carries full statements and their supporting records.

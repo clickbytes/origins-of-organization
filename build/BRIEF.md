@@ -14,7 +14,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Iterations | 4: 4 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 4, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 5 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 6 neutral |
 
 ## What has been overturned
 
@@ -54,6 +54,6 @@ None.
 
 ## Latest released changes
 
-**0.3.1 (2026-12-04)**
+**0.4.0 (2026-12-04)**
 
-- [neutral] Complete the findings for the shared-site restart and depth-only controls. Report solute-level exceptions, mesh sensitivity, the extraction-limited exchange result and the missing fresh-dose measurement. The project export now carries full statements and their supporting records.
+- [neutral] Add anisotropic meshes and a low-Péclet centered advection option, with mesh and time refinement against an independently computed continuum reference. Record the synthetic shared-site order response and the laboratory measurements still missing for Q-0004 and Q-0006. The physical questions remain open.

@@ -11,14 +11,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.4.0**, in progress, draft: this is not a release. The last released version is 0.3.1, on 2026-12-04.
+**Version 0.4.0**, released 2026-12-04.
 
 ## What is happening now
 
 - Last closed iteration: [I-0004](iterations/I-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Question: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Decision: Record the conditional result as C-0009.
-  - No changelog entry says which way it cut.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Needs: data
   - To be worked on the branch `version/0.5`
@@ -56,6 +56,7 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.4.0 | 2026-12-04 | [I-0004](iterations/I-0004.md) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface? | Record the conditional result as C-0009. | no | neutral | [v0.4.0](https://github.com/clickbytes/origins-of-organization/tree/v0.4.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.4.0) |
 | 0.3.1 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.1](https://github.com/clickbytes/origins-of-organization/tree/v0.3.1) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.1) |
 | 0.3.0 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.0](https://github.com/clickbytes/origins-of-organization/tree/v0.3.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-04 | [I-0002](iterations/I-0002.md) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout? | Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003. | no | neutral | [v0.2.0](https://github.com/clickbytes/origins-of-organization/tree/v0.2.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.2.0) |
