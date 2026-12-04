@@ -15,11 +15,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0002](iterations/I-0002.md) Can two transport backends conserve and recover the same labelled pulse after washout?
-  - Question: [Q-0003](questions/Q-0003.md) Can two transport backends conserve and recover the same labelled pulse after washout?
-  - Decision: Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003.
+- Last closed iteration: [I-0003](iterations/I-0003.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
+  - Question: [Q-0005](questions/Q-0005.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
+  - Decision: Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound.
   - Direction of its changes: neutral
-- Under way: [I-0003](iterations/I-0003.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? · running · on the branch `version/0.3`
 - Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Needs: data
   - To be worked on the branch `version/0.4`
@@ -30,7 +29,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-4 claims stand: 1 assumed, 3 computed.
+6 claims stand: 2 assumed, 4 computed.
 
 No claim is derived yet.
 
@@ -38,12 +37,14 @@ No claim is derived yet.
 - [C-0002](claims/C-0002.md) · computation, computed · On 3 December 2026, across 56 interior fraction means from 28 solutes in the Matreux chamber workbook (Extended Data Figure 8), endpoint log-linear interpolation had a mean absolute error of 0.1445 in normalized concentration, against 0.24…
 - [C-0003](claims/C-0003.md) · assumption, assumed · In the synthetic I-0002 spatial transport runs, the initial substrate, inlet composition, imposed velocity and diffusivity are uniform along the depth axis of the chamber.
 - [C-0004](claims/C-0004.md) · computation, computed · On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field co…
+- [C-0005](claims/C-0005.md) · computation, computed · For the Frantz and Granick 1994 Figure 4 24-hour preparation, at the four preselected times 0.5, 1, 2 and 3 hours after PS-d replacement, the original 0.3 single-rate forecast has mean absolute error 0.36570 plotted log(Γ/Γ₀) units against…
+- [C-0006](claims/C-0006.md) · assumption, assumed · For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-ho…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>T-0005 Coordinate the blinded 0.3 exchange challenge and independent replay |
+| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>T-0005 Coordinate the blinded 0.3 exchange challenge and independent replay<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

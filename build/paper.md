@@ -20,6 +20,7 @@ Paweł Potępa
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | Prioritize a reusable multiresolution simulation framework | 2026-12-03 |
+| [D-0003](../decisions/D-0003.md) | Keep the exchange comparison unresolved after source-coordinate audit | 2026-12-04 |
 
 ## 2. Claims and their evidence
 
@@ -31,6 +32,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |
 | [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
 | [C-0004](../claims/C-0004.md) | The two implementations recover the prescribed labelled pulse within the protocol tolerances | computation | computed | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | The locked exchange model misses the extracted curve but source precision does not support a settled physical decision | computation | computed | unknown | not compared |
+| [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | unknown | not compared |
 
 ## 3. What is open
 
@@ -41,3 +44,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
+| [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |

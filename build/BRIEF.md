@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 4: 1 assumed, 3 computed |
-| Questions | 3 open or proposed, of 5 |
-| Decisions | 2 in force, 0 superseded |
-| Iterations | 3: 1 running, 2 closed |
+| Claims | 6: 2 assumed, 4 computed |
+| Questions | 4 open or proposed, of 6 |
+| Decisions | 3 in force, 0 superseded |
+| Iterations | 3: 3 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 2, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 3 neutral |
+| Open tasks | 3, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 4 neutral |
 
 ## What has been overturned
 
@@ -26,6 +26,8 @@ Nothing yet.
 - [C-0002](../claims/C-0002.md) · computation, computed · On 3 December 2026, across 56 interior fraction means from 28 solutes in the Matreux chamber workbook (Extended Data Figure 8), endpoint log-linear interpolation had a mean absolute error of 0.1445 in normalized concentration, against 0.2499 for the uniform r…
 - [C-0003](../claims/C-0003.md) · assumption, assumed · In the synthetic I-0002 spatial transport runs, the initial substrate, inlet composition, imposed velocity and diffusivity are uniform along the depth axis of the chamber.
 - [C-0004](../claims/C-0004.md) · computation, computed · On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field comparisons across bac…
+- [C-0005](../claims/C-0005.md) · computation, computed · For the Frantz and Granick 1994 Figure 4 24-hour preparation, at the four preselected times 0.5, 1, 2 and 3 hours after PS-d replacement, the original 0.3 single-rate forecast has mean absolute error 0.36570 plotted log(Γ/Γ₀) units against the first extracted…
+- [C-0006](../claims/C-0006.md) · assumption, assumed · For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-hour preparations. In…
 
 ## Open questions
 
@@ -34,10 +36,11 @@ Nothing yet.
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
+| [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
 
 ## Iterations under way
 
-- [I-0003](../iterations/I-0003.md) · running · Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? · on Q-0005
+None.
 
 ## What waits for a decision or for someone outside
 
