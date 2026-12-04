@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] I-0002 establishes portable labelled pulse-and-wash measurements across two backends. Depth reduction passed for a uniform chamber, while mesh refinement changed local concentrations at matching times. The next test asks whether finite wall capacity makes uptake depend on exposure order.
+
 ## 0.1.0 (2026-12-03)
 
 - [neutral] I-0001 establishes the first dimensional-reduction benchmarks and compares a public four-fraction concentration dataset. D-0002 prioritizes the simulation framework.

@@ -29,6 +29,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | --- | --- | --- | --- | --- | --- |
 | [C-0001](../claims/C-0001.md) | Depth alignment changes product yield at fixed depth-averaged inputs | computation | computed | reformulation | not compared |
 | [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |
+| [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
+| [C-0004](../claims/C-0004.md) | The two implementations recover the prescribed labelled pulse within the protocol tolerances | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -37,4 +39,4 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0003](../questions/Q-0003.md) | Can two transport backends conserve and recover the same labelled pulse after washout? | open | data | Prespecify a balance tolerance for each label and an error tolerance on the washout curve. Compare the analytic well-mixed limit and a spatially resolved limit under two backends using a shared input. Record the first u… |
+| [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |

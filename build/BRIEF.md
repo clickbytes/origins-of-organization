@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 2: 2 computed |
-| Questions | 2 open or proposed, of 3 |
+| Claims | 4: 1 assumed, 3 computed |
+| Questions | 2 open or proposed, of 4 |
 | Decisions | 2 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
+| Iterations | 2: 2 closed |
 | Sources | 12: 5 abstract, 7 extract |
 | Open tasks | 3, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 3 neutral |
 
 ## What has been overturned
 
@@ -24,17 +24,19 @@ Nothing yet.
 
 - [C-0001](../claims/C-0001.md) · computation, computed · In the I-0001 synthetic periodic domain at 0.2 s, co-located reactants produced more P than the homogeneous reference and opposed layers produced less, at each of three mesh spacings. The linear control agreed between 2D and depth-averaged 3D within 1e-10 µM.
 - [C-0002](../claims/C-0002.md) · computation, computed · On 3 December 2026, across 56 interior fraction means from 28 solutes in the Matreux chamber workbook (Extended Data Figure 8), endpoint log-linear interpolation had a mean absolute error of 0.1445 in normalized concentration, against 0.2499 for the uniform r…
+- [C-0003](../claims/C-0003.md) · assumption, assumed · In the synthetic I-0002 spatial transport runs, the initial substrate, inlet composition, imposed velocity and diffusivity are uniform along the depth axis of the chamber.
+- [C-0004](../claims/C-0004.md) · computation, computed · On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field comparisons across bac…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
-| [Q-0003](../questions/Q-0003.md) | Can two transport backends conserve and recover the same labelled pulse after washout? | open | data | Prespecify a balance tolerance for each label and an error tolerance on the washout curve. Compare the analytic well-mixed limit and a spatially resolved limit under two backends using a shared input. Record the first u… |
+| [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 
 ## Iterations under way
 
-- [I-0002](../iterations/I-0002.md) · running · Can two transport backends conserve and recover the same labelled pulse after washout? · on Q-0003
+None.
 
 ## What waits for a decision or for someone outside
 

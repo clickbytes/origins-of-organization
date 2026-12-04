@@ -8,3 +8,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | --- | --- | --- | --- | --- | --- |
 | [C-0001](../claims/C-0001.md) | Depth alignment changes product yield at fixed depth-averaged inputs | computation | computed | reformulation | not compared |
 | [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |
+| [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
+| [C-0004](../claims/C-0004.md) | The two implementations recover the prescribed labelled pulse within the protocol tolerances | computation | computed | unknown | not compared |

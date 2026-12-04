@@ -15,13 +15,12 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0001](iterations/I-0001.md) Test dimensional reduction before choosing the first simulation backend
-  - Question: [Q-0002](questions/Q-0002.md) Which observables survive reduction of a reactive volume to a plane?
-  - Decision: Retain the spatial direction that carries the reactant covariance when predicting mean product.
+- Last closed iteration: [I-0002](iterations/I-0002.md) Can two transport backends conserve and recover the same labelled pulse after washout?
+  - Question: [Q-0003](questions/Q-0003.md) Can two transport backends conserve and recover the same labelled pulse after washout?
+  - Decision: Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003.
   - Direction of its changes: neutral
-- Under way: [I-0002](iterations/I-0002.md) Can two transport backends conserve and recover the same labelled pulse after washout? · running · on the branch `version/0.2`
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
+- Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Needs: data
   - To be worked on the branch `version/0.3`
 
 ## What has been overturned
@@ -30,18 +29,20 @@ Nothing has been refuted yet.
 
 ## What stands
 
-2 claims stand: 2 computed.
+4 claims stand: 1 assumed, 3 computed.
 
 No claim is derived yet.
 
 - [C-0001](claims/C-0001.md) · computation, computed · In the I-0001 synthetic periodic domain at 0.2 s, co-located reactants produced more P than the homogeneous reference and opposed layers produced less, at each of three mesh spacings.
 - [C-0002](claims/C-0002.md) · computation, computed · On 3 December 2026, across 56 interior fraction means from 28 solutes in the Matreux chamber workbook (Extended Data Figure 8), endpoint log-linear interpolation had a mean absolute error of 0.1445 in normalized concentration, against 0.24…
+- [C-0003](claims/C-0003.md) · assumption, assumed · In the synthetic I-0002 spatial transport runs, the initial substrate, inlet composition, imposed velocity and diffusivity are uniform along the depth axis of the chamber.
+- [C-0004](claims/C-0004.md) · computation, computed · On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field co…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies |
+| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0004 Verify the first release workflow after the author merges 0.1 |
 
 ## Recent versions
