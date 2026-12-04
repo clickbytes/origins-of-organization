@@ -143,10 +143,16 @@ def in_progress(root):
     write(root, "CITATION.cff", re.sub(r"^date-released:.*\n?", "", read(root, "CITATION.cff"), flags=re.M))
 
 
+def release_without_citation_date(root):
+    in_progress(root)
+    version = check.R.version()
+    heading = f"## Unreleased\n\n## {version} (2026-12-03)\n"
+    sub(root, "CHANGELOG.md", "## Unreleased\n", heading)
+
+
 def released(root):
     """Put the copy in the state 'released'."""
-    in_progress(root)
-    write(root, "CHANGELOG.md", read(root, "CHANGELOG.md").replace("## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n", 1))
+    release_without_citation_date(root)
     write(root, "CITATION.cff", read(root, "CITATION.cff").rstrip("\n") + '\ndate-released: "2026-12-03"\n')
 
 
@@ -167,7 +173,7 @@ CASES = {
     "manuscript": (lambda r: write(r, "manuscript/99-stray.md", "## A section nobody listed\n"),
                    "manuscript/99-stray.md"),
     "generated": (lambda r: write(r, "TODO.md", read(r, "TODO.md") + "\n- a line typed by hand\n"), "TODO.md"),
-    # the repository is in progress at 0.1.0; a branch that is another version must refuse it
+    # a released fixture on a mismatched version branch must produce a branch warning
     "branch": (released, "pyproject.toml", {"RESEARCH_BRANCH": "version/0.9"}),
     "readme": (lambda r: write(r, "tools/readme-template.md", read(r, "tools/readme-template.md") + "\nIt has 37 claims.\n"),
                "tools/readme-template.md"),
@@ -179,8 +185,7 @@ MORE = [
     ("branch", released, "pyproject.toml", {"RESEARCH_BRANCH": "version/zero"}),
     ("version", lambda r: (in_progress(r), write(r, "CITATION.cff", read(r, "CITATION.cff") + 'date-released: "2026-12-03"\n')),
      "CITATION.cff"),
-    ("version", lambda r: (in_progress(r), sub(r, "CHANGELOG.md", "## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n")),
-     "CITATION.cff"),
+    ("version", release_without_citation_date, "CITATION.cff"),
     ("fields", lambda r: add(r, "iterations/I-9001.md", ITERATION.replace("version: 0.1", "version: one"), "I-9001"),
      "iterations/I-9001.md"),
     ("version", lambda r: add(r, "iterations/I-9001.md", ITERATION.replace("version: 0.1", "version: 0.9"), "I-9001"),
