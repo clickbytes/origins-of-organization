@@ -1,0 +1,75 @@
+# Compartmentalized networks: a proposed formulation
+
+**Status:** a proposal put to the author under Q-0001 and T-0001. It adopts nothing, changes nothing in [HYPOTHESIS.md](../HYPOTHESIS.md), and records no claim. Adoption is a decision with `formulation: changed`.
+
+**Date:** 2026-12-04.
+
+**Origin:** the author asked whether what meets may be a network of N species rather than a pair, whether compartments across a wide range of conditions could fuse over time, and whether the result may already be catalogued under another name. The proposal was drafted after a survey of this repository, *Project LIFE*, *Recurrent Abiogenesis on Earth* with its supplement, and *Fate of Carbon*, and after a literature pass.
+
+**Literature:** only the obelisk papers were checked against a live source. Every other citation below was given from background knowledge and has reading level `not read`. None is to be cited from a claim until a source record reads it.
+
+## Statement
+
+> **Compartmentalized-network hypothesis (working name).** In present-day natural settings, many compartments form: microgels, vesicles, coacervates and mineral pores. Some of them host multi-component reaction networks (A + B + … + N), and some of those networks are autocatalytic. Compartments fuse and divide, so a network's composition is passed on to the compartments that descend from it. Such a lineage can persist longer than passive carry-over of material would explain. Because it may resemble known aggregates, particles or host-dependent elements in form and chemistry, such lineages may already be catalogued under other names, without anyone having asked where they came from.
+
+It widens the twelve points of T-0001 in two directions:
+
+- **The network:** the unit that meets is a set of reactions among N species, not a pair. This repository's only reaction model is A + B → P (C-0001).
+- **The population:** many compartments, a wide range of conditions, and fusion and division over time.
+
+## Five separately testable sub-claims
+
+| # | Sub-claim | State of evidence |
+| --- | --- | --- |
+| H1 | Autocatalytic networks arise spontaneously in natural compartments. | **No evidence.** Networks work in the laboratory (Vaidya et al. 2012; Semenov et al. 2016; Lincoln and Joyce 2009), always from supplied, preformed inputs. *Fate of Carbon* C-0061 and C-0062 reach the same reading. |
+| H2 | Fusion and division pass composition on beyond passive transfer. | **The repository tests that exist came out negative.** In *Project LIFE*, well carry-over against the passive-transfer null gave −0.001 A400, and descendant trait retention gave 0 nN against a required 1 nN. Card OC-0002 does not distinguish the readings. In the literature, compositional heredity evolves poorly (Vasas, Szathmáry and Santos 2010), with a partial rescue when networks hold several viable cores and are compartmentalized (Vasas et al. 2012). |
+| H3 | Such a lineage persists beside existing life. | **Strongly constrained.** Existing life would consume it (Darwin's 1871 argument). The surface is oxidizing, and microbes scavenge feedstock. Abiotic organic synthesis at vents is chemistry, not networks. No evidence of present-day abiogenesis is known. |
+| H4 | Such lineages are already catalogued under other names. | **Precedents exist, but only for known life.** Mimivirus, CPR bacteria and obelisks were overlooked, and each proved to be ordinary life. Nanobacteria proved to be mineral–protein complexes. *Recurrent Abiogenesis* (case line 13) states this as an argument, not as evidence. |
+| H5 | We have the means to tell such a lineage apart. | **Not yet.** In *Project LIFE*, the camera saw 50% of arrivals against a required 80%, tracking identified 36% of events against a required 50%, and the mineral-inclusion false-call rate was 7% against a 5% limit. Assembly theory as a biosignature is disputed. |
+
+**Obelisks are not an example of independent origin.** They replicate in *Streptococcus sanguinis* SK36 and use its machinery (Zheludev et al. 2024, Cell 187:6101, doi:10.1016/j.cell.2024.09.008; Maddamsetti and You 2025, J Mol Evol, doi:10.1007/s00239-025-10250-y). They show only that whole classes of replicators can stay uncatalogued.
+
+## What would end each sub-claim
+
+To be dated and fixed before any result they concern.
+
+1. **H1 ends** if every autocatalytic network found in a natural compartment traces its inputs to something a living thing made. This is the step rule of *Fate of Carbon*.
+2. **H2 ends** if, after optical error and transfer variability are calibrated, descendant compartments in an independent series do not exceed the passive-transfer and site null.
+3. **H3 ends** if replicated closed microcosms run for a year yield no replicon without a precursor, while a positive control shows the method would have found one. This is S2 of *Recurrent Abiogenesis*.
+4. **H4 ends** if every object examined has an ancestor that was already a replicator on the tree of life. This is H0a of *Recurrent Abiogenesis*.
+
+Non-observation counts neither for nor against, as *Fate of Carbon* already holds.
+
+## What is new beside the sibling repositories
+
+The sibling repositories follow single objects: whether one microgel passes on a trait. This proposal asks a population-level question that can be answered by computation before any field search:
+
+> **In what region of parameter space does a network in a compartment exceed the passive-transfer null, and what signature would it leave there?**
+
+A first model would generate many compartments, each with a random or chemically motivated network of N species (stoichiometric matrix S, mass-action rates with catalysis). It would integrate dx/dt = S·v(x) + inflow − outflow under sampled conditions, and apply fusion and division events in time. It would detect RAF sets (Hordijk and Steel 2004), and compare descendant composition against a passive-carry-over null.
+
+## Tensions to resolve before adoption
+
+- **What counts as an origin:** *Recurrent Abiogenesis* counts a non-replicating host precursor as an origin. *Fate of Carbon* counts anything traced to biological material as not shown. The proposal needs one definition, which is a decision.
+- **Persistence after exchange:** in *Project LIFE* it passes only in simulation with illustrative parameters, and *Recurrent Abiogenesis* Q-032 records that no particle has been observed doing it.
+
+## Honest assessment
+
+Coherent and testable, presently weakly supported.
+
+**For:**
+- Autocatalytic sets are generic in theory.
+- Overlooked classes of life have a real history.
+
+**Against:**
+- The negative heredity tests in *Project LIFE*.
+- The critique of compositional heredity.
+- Consumption by existing life.
+
+The weakest points are H2 and H3: content exchange by fusion erodes lineage identity, and existing life eats competitors.
+
+## Choices put to the author
+
+1. Whether this statement, or a version of it, is adopted as the answer to Q-0001. That needs a decision with `formulation: changed` and the author's approval of the pull request.
+2. Whether the next iteration builds the parameter-space simulation for H1 and H2 before any formulation is adopted.
+3. Which definition of *origin* the proposal uses.
