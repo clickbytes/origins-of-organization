@@ -1,0 +1,12 @@
+{
+  "identical_inputs": {
+    "figure4-crop.png": "03d531d931229638002fdb15cb4f8b69b820d4471a15f0397a7b886eaf3de5e1",
+    "page3-300dpi.png": "e3218eb3ceaf0f6855f10b9d8b5451a1abb5b3f294e13070d6c2984c354dfeb5",
+    "README.md": "7dacc190c4055a5fc627d6044853b8fb5d6e1b94455123e46a661e6d8131e2e6"
+  },
+  "readers": [
+    "R1",
+    "R2"
+  ],
+  "shared_history": false
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "frantz-annotations/1",
+  "reader": "R2",
+  "sources": [
+    {
+      "path": "page3-300dpi.png",
+      "sha256": "e3218eb3ceaf0f6855f10b9d8b5451a1abb5b3f294e13070d6c2984c354dfeb5"
+    },
+    {
+      "path": "figure4-crop.png",
+      "sha256": "03d531d931229638002fdb15cb4f8b69b820d4471a15f0397a7b886eaf3de5e1"
+    }
+  ],
+  "coordinate_system": "figure4-crop.png pixels, origin top left, x right y down",
+  "series": {
+    "0.5": "caption symbol",
+    "6": "caption symbol",
+    "12": "caption symbol",
+    "24": "caption symbol"
+  },
+  "axes": {
+    "x": [
+      {
+        "value": "0",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      },
+      {
+        "value": "6",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      }
+    ],
+    "y": [
+      {
+        "value": "0",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      },
+      {
+        "value": "-1.0",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "READER-001",
+      "series": [
+        "0.5"
+      ],
+      "x_low": "PIXEL",
+      "x_high": "PIXEL",
+      "y_low": "PIXEL",
+      "y_high": "PIXEL",
+      "status": "visible",
+      "notes": "All candidates listed for overlap; no curve-based guessing.",
+      "patch": "patches/READER-001.png"
+    }
+  ]
+}
