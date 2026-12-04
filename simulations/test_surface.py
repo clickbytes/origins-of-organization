@@ -102,6 +102,29 @@ class SurfaceModel(unittest.TestCase):
                 self.assertAlmostEqual(x[name]["wall_amol"], y[counterpart]["wall_amol"], delta=1e-10)
             self.assertAlmostEqual(x["fresh_A"]["wall_amol"], y["fresh_A"]["wall_amol"], delta=1e-10)
 
+    def test_matched_state_restart_preserves_future_by_label(self):
+        s = case(kon_A_uM_inv_s=.6, kon_B_uM_inv_s=.3,
+                 koff_A_s=.1, koff_B_s=.2,
+                 inlet=[dict(until_s=1., old_A=1., old_B=0., fresh_A=0.),
+                        dict(until_s=3., old_A=0., old_B=1., fresh_A=1.)],
+                 observations_s=[0., 1., 3.])
+        full = simulate(s)
+        at_switch = by_label(full, 1.)
+        scale = s["volume_um3"] * .001
+        restart = case(kon_A_uM_inv_s=.6, kon_B_uM_inv_s=.3,
+                       koff_A_s=.1, koff_B_s=.2,
+                       initial_uM={k: at_switch[k]["bulk_amol"]/scale for k in at_switch},
+                       initial_wall_uM={k: at_switch[k]["wall_amol"]/scale for k in at_switch},
+                       inlet=[dict(until_s=2., old_A=0., old_B=1., fresh_A=1.)],
+                       observations_s=[0., 2.])
+        suffix = by_label(simulate(restart), 2.)
+        final = by_label(full, 3.)
+        for label in at_switch:
+            self.assertAlmostEqual(final[label]["bulk_amol"], suffix[label]["bulk_amol"], delta=1e-10)
+            self.assertAlmostEqual(final[label]["wall_amol"], suffix[label]["wall_amol"], delta=1e-10)
+            self.assertAlmostEqual(final[label]["effluent_amol"]-at_switch[label]["effluent_amol"],
+                                   suffix[label]["effluent_amol"], delta=1e-10)
+
     def test_step_halving_converges_on_retention(self):
         s = case(max_dt_s=.1, flow_um3_s=1.0, kon_A_uM_inv_s=.01,
                  kon_B_uM_inv_s=.01, koff_A_s=.01, koff_B_s=.01,
