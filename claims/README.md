@@ -10,3 +10,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0002](../claims/C-0002.md) | Endpoint interpolation improves on a uniform profile for the published chamber means | computation | computed | unknown | not compared |
 | [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
 | [C-0004](../claims/C-0004.md) | The two implementations recover the prescribed labelled pulse within the protocol tolerances | computation | computed | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | The locked exchange model misses the extracted curve but source precision does not support a settled physical decision | computation | computed | unknown | not compared |
+| [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | unknown | not compared |

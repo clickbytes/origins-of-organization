@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="430" viewBox="0 0 700 430">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 85 30 V 375 H 680" fill="none" stroke="#333"/>
+<polygon points="178.0,106.4 270.9,153.9 456.9,248.8 642.8,343.8 642.8,135.1 456.9,101.9 270.9,68.8 178.0,52.2" fill="#cfe2e6" opacity="0.75"/>
+<path d="M 80 306.0 H 680" stroke="#d6d6d6" stroke-width="0.7"/>
+<text x="75" y="310.0" text-anchor="end" font-size="12">-1.5</text>
+<path d="M 80 219.7 H 680" stroke="#d6d6d6" stroke-width="0.7"/>
+<text x="75" y="223.7" text-anchor="end" font-size="12">-1.0</text>
+<path d="M 80 133.5 H 680" stroke="#d6d6d6" stroke-width="0.7"/>
+<text x="75" y="137.5" text-anchor="end" font-size="12">-0.5</text>
+<path d="M 80 47.2 H 680" stroke="#d6d6d6" stroke-width="0.7"/>
+<text x="75" y="51.2" text-anchor="end" font-size="12">0.0</text>
+<polyline points="178.0,76.9 270.9,106.5 456.9,165.8 642.8,225.0" fill="none" stroke="#0a7187" stroke-width="2.5"/>
+<circle cx="178.0" cy="76.9" r="3" fill="#0a7187"/>
+<circle cx="270.9" cy="106.5" r="3" fill="#0a7187"/>
+<circle cx="456.9" cy="165.8" r="3" fill="#0a7187"/>
+<circle cx="642.8" cy="225.0" r="3" fill="#0a7187"/>
+<polyline points="178.0,67.9 270.9,86.9 456.9,111.1 642.8,145.6" fill="none" stroke="#9b6824" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="178.0" cy="67.9" r="3" fill="#9b6824"/>
+<circle cx="270.9" cy="86.9" r="3" fill="#9b6824"/>
+<circle cx="456.9" cy="111.1" r="3" fill="#9b6824"/>
+<circle cx="642.8" cy="145.6" r="3" fill="#9b6824"/>
+<polyline points="178.0,57.6 270.9,64.5 456.9,86.9 642.8,112.8" fill="none" stroke="#be3c40" stroke-width="2.5"/>
+<circle cx="178.0" cy="57.6" r="3" fill="#be3c40"/>
+<circle cx="270.9" cy="64.5" r="3" fill="#be3c40"/>
+<circle cx="456.9" cy="86.9" r="3" fill="#be3c40"/>
+<circle cx="642.8" cy="112.8" r="3" fill="#be3c40"/>
+<text x="85.0" y="398" text-anchor="middle" font-size="13">0</text>
+<text x="270.9" y="398" text-anchor="middle" font-size="13">1</text>
+<text x="456.9" y="398" text-anchor="middle" font-size="13">2</text>
+<text x="642.8" y="398" text-anchor="middle" font-size="13">3</text>
+<text x="350" y="424" text-anchor="middle" font-size="14">Time after exchange (h)</text>
+<text x="14" y="20" font-size="13">log(Γ/Γ₀), plotted units</text>
+<text x="102" y="48" fill="#0a7187" font-size="13">one-rate model</text>
+<text x="260" y="48" fill="#9b6824" font-size="13">12 h reference</text>
+<text x="400" y="48" fill="#be3c40" font-size="13">held-out 24 h</text>
+<text x="535" y="48" fill="#6b8085" font-size="13">calibration envelope</text>
+</svg>

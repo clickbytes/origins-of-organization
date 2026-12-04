@@ -1,0 +1,72 @@
+{
+  "method": "Frantz Fig4 four-time ideal replacement v1",
+  "calibration_file": "data/frantz_fig4_calibration.csv",
+  "calibration_sha256": "54957a6aea2ddbe7de2e38ab3c883cde0a48a7f514f65f586962768bfd9d72d7",
+  "ages_h": [
+    0.5,
+    6.0,
+    12.0
+  ],
+  "times_h": [
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "beta_log_units_h": 0.3435087719298246,
+  "beta_by_age_log_units_h": {
+    "0.5": 0.5505263157894736,
+    "6.0": 0.287719298245614,
+    "12.0": 0.19228070175438594
+  },
+  "digitization_log_bound": 0.04,
+  "digitization_time_bound_h": 0.05,
+  "effective_log_digitization_bound": 0.06752631578947368,
+  "envelope_extra_log": 0.06752631578947368,
+  "numerical_error_log": 0.0,
+  "score_threshold_log": 0.13505263157894737,
+  "source_pdf_sha256": "ff0217183b5c7bb21aa446b2e80914ef9e57afc236d9b734fd7ebfdf7059a6c8",
+  "source_doi": "10.1021/ma00087a025",
+  "log_base": "unspecified in source; base 10 assumed only for conditional ledger",
+  "conditional_koff_s": 0.00021971060487730712,
+  "baseline": "12-hour calibration trace at the same four times",
+  "reference_curve": [
+    -0.12,
+    -0.23,
+    -0.37,
+    -0.57
+  ],
+  "predictions": [
+    {
+      "time_h": 0.5,
+      "model_log": -0.1717543859649123,
+      "envelope_low": -0.34278947368421053,
+      "envelope_high": -0.028614035087719286,
+      "reference_12h_log": -0.12
+    },
+    {
+      "time_h": 1.0,
+      "model_log": -0.3435087719298246,
+      "envelope_low": -0.6180526315789473,
+      "envelope_high": -0.12475438596491226,
+      "reference_12h_log": -0.23
+    },
+    {
+      "time_h": 2.0,
+      "model_log": -0.6870175438596492,
+      "envelope_low": -1.168578947368421,
+      "envelope_high": -0.3170350877192982,
+      "reference_12h_log": -0.37
+    },
+    {
+      "time_h": 3.0,
+      "model_log": -1.0305263157894737,
+      "envelope_low": -1.7191052631578945,
+      "envelope_high": -0.5093157894736842,
+      "reference_12h_log": -0.57
+    }
+  ],
+  "initial_old_wall_amol_for_ledger": 1.0,
+  "heldout": "complete 24-hour Fig. 4 preparation, not read by this command",
+  "revision": "9873999d256374b23c6e384c75186b3e65fb05ae"
+}
