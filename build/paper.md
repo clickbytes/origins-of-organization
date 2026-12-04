@@ -24,6 +24,7 @@ Paweł Potępa
 | [D-0004](../decisions/D-0004.md) | Name the levels of the programme: core, scenario, working conjectures | 2026-12-04 |
 | [D-0005](../decisions/D-0005.md) | Require every working conjecture to name a refutation route beyond a human window of observation | 2026-12-04 |
 | [D-0006](../decisions/D-0006.md) | Adopt the shared vocabulary of likeness as this repository's definitions of the words of likeness and of the senses of general words | 2026-12-04 |
+| [D-0007](../decisions/D-0007.md) | Adopt a first formulation in part: the compartmentalized-network scenario with H1, H2 and H5 as working conjectures | 2026-12-04 |
 
 ## 2. Claims and their evidence
 
@@ -44,6 +45,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | new | not compared |
 | [C-0012](../claims/C-0012.md) | Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge | computation | computed | unknown | not compared |
 | [C-0013](../claims/C-0013.md) | Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid | computation | computed | new | not compared |
+| [C-0014](../claims/C-0014.md) | The unit that meets is a network of many species, of which a pair is a special case | assumption | assumed | unknown | not compared |
+| [C-0015](../claims/C-0015.md) | The history of conditions is part of the system, not its background | assumption | assumed | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | Organization is judged against a passive-transfer null | assumption | assumed | unknown | not compared |
 
 ## 3. What is open
 
@@ -51,7 +55,6 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |

@@ -5,7 +5,15 @@ We are building a [multiresolution simulation framework](docs/SIMULATION_FRAMEWO
 
 ## What the project proposes
 
-The statement of the hypothesis is not written yet.
+Adopted by D-0007 (4 December 2026), in part.
+
+In present-day natural settings, compartments such as microgels, vesicles, coacervates and mineral pores host networks of many interacting species. The programme proposes two working conjectures and one of method:
+
+- **H1.** In some natural compartments, such networks become autocatalytic.
+- **H2.** When compartments fuse and divide, the composition of such a network is passed on to descendant compartments better than the same material moved passively would be.
+- **H5.** A lineage of this kind can be told apart from a lineage of living cells, from abiotic look-alikes and from passive carry-over, by a stated twin vector and its rivals.
+
+Each conjecture names the sense of *origin* it reaches: `origin:chemical`, with no material made by living things, or `new:unit-from-existing`, a new unit from pre-existing and possibly biological material. A result in the second sense does not count for the first. The wider [compartmentalized-network scenario](docs/COMPARTMENT_NETWORKS.md) keeps H3, H4 and H6 as directions of search, outside this formulation.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
@@ -15,12 +23,11 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0007](iterations/I-0007.md) Which computed claims of this repository restate published results, and which have no precedent in a recorded search?
-  - Question: [Q-0007](questions/Q-0007.md) Which computed claims of this repository restate published results, and which have no precedent in a recorded search?
-  - Decision: No claim's statement or status changes; four novelty values change and C-0006 cites S-0013.
+- Last closed iteration: [I-0008](iterations/I-0008.md) What is the hypothesis, stated so that an observation could refute it?
+  - Question: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
+  - Decision: D-0007, `formulation: changed`.
   - Direction of its changes: neutral
-- Under way: [I-0008](iterations/I-0008.md) What is the hypothesis, stated so that an observation could refute it? · running · on the branch `version/0.8`
-- Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+- Recommended next: [Q-0008](questions/Q-0008.md) In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer?
   - Needs: data
   - To be worked on the branch `version/0.9`
 
@@ -30,7 +37,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-13 claims stand: 2 assumed, 11 computed.
+16 claims stand: 5 assumed, 11 computed.
 
 No claim is derived yet.
 
@@ -47,6 +54,9 @@ No claim is derived yet.
 - [C-0011](claims/C-0011.md) · computation, computed · On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparat…
 - [C-0012](claims/C-0012.md) · computation, computed · On 4 December 2026, restarting the C-0009 synthetic chamber at 15 s from the same complete A→B bulk and wall inventories, with the same fresh challenge and wash, gave the same fresh-A wall amount under all three history labels: 0.012692169…
 - [C-0013](claims/C-0013.md) · computation, computed · On 4 December 2026, the fixed C-0009 synthetic shared-site scenario varied capacity and four kinetic constants one at a time by 0.5, 1 and 2, across three preparation histories.
+- [C-0014](claims/C-0014.md) · assumption, assumed · Whatever meets in a compartment is treated as a network of N interacting species (A₁ + … + A_N), of which a reaction between two species, A + B → P, is the special case N = 2.
+- [C-0015](claims/C-0015.md) · assumption, assumed · The sequence of conditions a compartment goes through (wetting and drying, temperature, light, flow, freezing) is part of the system studied, so two systems with the same final conditions but different histories are different systems.
+- [C-0016](claims/C-0016.md) · assumption, assumed · A compartment lineage counts as organized only if it keeps or passes on a property better than the same material moved passively, without reactions, would.
 
 ## What is open, and who has to move it
 
@@ -54,7 +64,7 @@ No claim is derived yet.
 | --- | --- |
 | data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>Q-0007 Which computed claims of this repository restate published results, and which have no precedent in a recorded search?<br>Q-0008 In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer?<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data<br>T-0011 Read at abstract level the snippet hits of the I-0007 search and set novelty for the eight claims left unknown<br>T-0012 Read the sources the compartment-network proposal cites from memory and record their reading levels<br>T-0013 Build the compartment and population levels of the simulation framework with their four controls<br>T-0014 Screen the parameter and history space of compartment networks for persistence above the passive null<br>T-0015 Annotate general words in this repository with senses from the shared vocabulary of likeness |
 | laboratory | T-0007 Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation<br>T-0008 Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0010 Decide whether to send the prepared adsorption-data availability requests |
+| author | T-0010 Decide whether to send the prepared adsorption-data availability requests |
 
 ## Recent versions
 

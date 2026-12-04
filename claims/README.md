@@ -19,3 +19,6 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | new | not compared |
 | [C-0012](../claims/C-0012.md) | Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge | computation | computed | unknown | not compared |
 | [C-0013](../claims/C-0013.md) | Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid | computation | computed | new | not compared |
+| [C-0014](../claims/C-0014.md) | The unit that meets is a network of many species, of which a pair is a special case | assumption | assumed | unknown | not compared |
+| [C-0015](../claims/C-0015.md) | The history of conditions is part of the system, not its background | assumption | assumed | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | Organization is judged against a passive-transfer null | assumption | assumed | unknown | not compared |

@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] First formulation, adopted in part (D-0007): H1 (autocatalytic networks in natural compartments), H2 (composition passed on beyond the passive null) and H5 (such a lineage can be told apart) become working conjectures, each stating which sense of origin it reaches; H3, H4 and H6 stay directions. Overturned: nothing; the prediction of I-0008 held. Also in this version: the vocabulary of likeness adopted (D-0006), the criterion of refutation beyond a lifetime (D-0005), the programme's levels named (D-0004), and H3 narrowed to isolated niches.
+
 ## 0.7.0 (2026-12-04)
 
 - [neutral] Consolidation: a logged novelty search set C-0006 `known` (single-rate exchange is Frantz and Granick's own description, and their aging result is against its age-independence), and C-0005, C-0011, C-0013 `new` within a bounded one-day search. Overturned: the prediction that most claims would be shown standard; eight stay `unknown` because their likely precedents were seen only as snippets (T-0011).

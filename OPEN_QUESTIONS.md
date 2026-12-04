@@ -4,12 +4,6 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0001 · What is the hypothesis, stated so that an observation could refute it?
-
-**Status:** proposed · **Needs:** author · [record](questions/Q-0001.md)
-
-**What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
-
 ## Q-0004 · Does exposure order change fresh uptake on a finite-capacity surface?
 
 **Status:** open · **Needs:** data · [record](questions/Q-0004.md)
@@ -42,5 +36,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Settled
 
+- [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0007
 - [Q-0002](questions/Q-0002.md) · Which observables survive reduction of a reactive volume to a plane? · answered by I-0001, C-0001
 - [Q-0003](questions/Q-0003.md) · Can two transport backends conserve and recover the same labelled pulse after washout? · answered by I-0002, C-0004
