@@ -96,6 +96,14 @@ python build.py --test      # before a version: every suite, each seen to pass o
 - **The project's part**: analysis, verification, drafting, keeping the record consistent, and proposing criteria and falsifiers.
 - Treat a suggestion as a hypothesis to examine. If the evidence points elsewhere, say why. When two explanations fit one observation, name the measurement that would tell them apart.
 
+## The clickbytes index
+
+This project is one of several compiled into the README of [clickbytes/clickbytes](https://github.com/clickbytes/clickbytes). The index runs `python tools/findings.py` on a clone of `main` and ranks what it prints; it reads nothing else. So what reaches the index is what the records say: a claim's title, type, status, novelty and the start of its *Statement*.
+
+- **Write a claim's title so that it stands alone**, outside this repository: it is what the index shows.
+- **Keep `tools/findings.py` when updating the tooling.** Its shape, `clickbytes-findings/1`, is a contract with the index: a key is never removed or renamed under that number. `tests/test_findings.py` holds it.
+- On a push to `main`, `.github/workflows/findings.yml` tells the index to compile again. Without the secret `CLICKBYTES_DISPATCH_TOKEN` it does nothing, and the index picks the change up on its daily run.
+
 ## Language
 
 The repository is written in English. Working conversation may be in another language; sources in their original language stay as they are, with an English version beside them where one is needed.
