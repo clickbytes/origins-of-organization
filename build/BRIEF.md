@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 12: 2 assumed, 10 computed |
+| Claims | 13: 2 assumed, 11 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 6: 1 running, 5 closed |
+| Iterations | 6: 6 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 6, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 7 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 8 neutral |
 
 ## What has been overturned
 
@@ -34,6 +34,7 @@ Nothing yet.
 - [C-0010](../claims/C-0010.md) · computation, computed · For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, and 0.006129 µM at 12…
 - [C-0011](../claims/C-0011.md) · computation, computed · On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combination…
 - [C-0012](../claims/C-0012.md) · computation, computed · On 4 December 2026, restarting the C-0009 synthetic chamber at 15 s from the same complete A→B bulk and wall inventories, with the same fresh challenge and wash, gave the same fresh-A wall amount under all three history labels: 0.01269216923449924 amol, or 0.…
+- [C-0013](../claims/C-0013.md) · computation, computed · On 4 December 2026, the fixed C-0009 synthetic shared-site scenario varied capacity and four kinetic constants one at a time by 0.5, 1 and 2, across three preparation histories. At 30 s, maximum absolute changes from each history’s baseline in fresh wall amou…
 
 ## Open questions
 
@@ -46,7 +47,7 @@ Nothing yet.
 
 ## Iterations under way
 
-- [I-0006](../iterations/I-0006.md) · running · Does exposure order change fresh uptake on a finite-capacity surface? · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -57,6 +58,6 @@ Nothing yet.
 
 ## Latest released changes
 
-**0.5.0 (2026-12-04)**
+**0.6.0 (2026-12-04)**
 
-- [neutral] Audit the Frantz–Granick Figure 4 raster without refitting the historical forecast. Preserve two independent reading procedures, source-coordinate uncertainty and immutable historical inputs. Seven of sixteen required intervals are finite; missing early-time intervals force `incomplete_source` rather than a reduced-denominator MAE. Retain the marker-level extraction discrepancy and keep T-0006/Q-0005 open.
+- [neutral] Complete the bounded Q-0004 source qualification without finding an eligible empirical test, preserve the search limits and historical artifacts, and add an independently replayed measured-state analysis interface and synthetic sensitivity design. Identical states erase history-label differences; capacity gives the largest retention change within the fixed local grid. Keep the physical questions open, specify the missing measurements, and leave the verified-recipient data requests unsent.

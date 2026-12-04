@@ -11,17 +11,16 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, in progress, draft: this is not a release. The last released version is 0.5.0, on 2026-12-04.
+**Version 0.6.0**, released 2026-12-04.
 
 ## What is happening now
 
-- Last closed iteration: [I-0005](iterations/I-0005.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
-  - Question: [Q-0005](questions/Q-0005.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
-  - Decision: Record C-0011; keep T-0006 open because nine required intervals remain missing.
+- Last closed iteration: [I-0006](iterations/I-0006.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Question: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Decision: Record only the synthetic computations as C-0012 and C-0013.
   - Direction of its changes: neutral
-- Under way: [I-0006](iterations/I-0006.md) Does exposure order change fresh uptake on a finite-capacity surface? · running · on the branch `version/0.6`
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
+- Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Needs: data
   - To be worked on the branch `version/0.7`
 
 ## What has been overturned
@@ -30,7 +29,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-12 claims stand: 2 assumed, 10 computed.
+13 claims stand: 2 assumed, 11 computed.
 
 No claim is derived yet.
 
@@ -46,6 +45,7 @@ No claim is derived yet.
 - [C-0010](claims/C-0010.md) · computation, computed · For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, a…
 - [C-0011](claims/C-0011.md) · computation, computed · On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparat…
 - [C-0012](claims/C-0012.md) · computation, computed · On 4 December 2026, restarting the C-0009 synthetic chamber at 15 s from the same complete A→B bulk and wall inventories, with the same fresh challenge and wash, gave the same fresh-A wall amount under all three history labels: 0.012692169…
+- [C-0013](claims/C-0013.md) · computation, computed · On 4 December 2026, the fixed C-0009 synthetic shared-site scenario varied capacity and four kinetic constants one at a time by 0.5, 1 and 2, across three preparation histories.
 
 ## What is open, and who has to move it
 
@@ -59,13 +59,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.6.0 | 2026-12-04 | [I-0006](iterations/I-0006.md) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface? | Record only the synthetic computations as C-0012 and C-0013. | no | neutral | [v0.6.0](https://github.com/clickbytes/origins-of-organization/tree/v0.6.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-04 | [I-0005](iterations/I-0005.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Record C-0011; keep T-0006 open because nine required intervals remain missing. | no | neutral | [v0.5.0](https://github.com/clickbytes/origins-of-organization/tree/v0.5.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-04 | [I-0004](iterations/I-0004.md) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface? | Record the conditional result as C-0009. | no | neutral | [v0.4.0](https://github.com/clickbytes/origins-of-organization/tree/v0.4.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.4.0) |
 | 0.3.1 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.1](https://github.com/clickbytes/origins-of-organization/tree/v0.3.1) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.1) |
 | 0.3.0 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.0](https://github.com/clickbytes/origins-of-organization/tree/v0.3.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.0) |
-| 0.2.0 | 2026-12-04 | [I-0002](iterations/I-0002.md) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout? | Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003. | no | neutral | [v0.2.0](https://github.com/clickbytes/origins-of-organization/tree/v0.2.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.2.0) |
 
-The 5 newest of 6. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 7. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
