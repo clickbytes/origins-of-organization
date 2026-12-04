@@ -34,3 +34,16 @@ A simulation lives in `simulations/<model>/` with a README that states the quest
 | [C-0010](../claims/C-0010.md), pulse-wash mesh and advection resolution | [Anisotropic solver](../simulations/run.py), [sweep driver](../simulations/pulse-wash/resolution.py), and [continuum reference](../analysis/results/continuum-pulse-wash.csv) | In the [pinned pulse-wash environment](../simulations/pulse-wash/README.md), run `python3 research.py check C-0010` | Reproduce all 22 configurations and compare them with the committed table. Regenerate the reference with `python3 simulations/pulse-wash/resolution-reference/continuum.py NEW_CSV`, using the pinned `mpmath` dependency in `simulations/pulse-wash/resolution-reference/requirements.txt`. |
 
 [Depth comparison figure](results/depth-comparison.svg) uses the prescribed cosine profiles and the finest-grid rows from the reference and FiPy CSV files. Run `python3 analysis/plot_depth.py` with Matplotlib 3.10 and NumPy 2.2 to regenerate the SVG.
+
+## Retrospective Figure 4 source audit (I-0005)
+
+[C-0011](../claims/C-0011.md) is reproduced from the pinned [source/annotation package](../data/frantz_fig4_audit/protocol.md). Each output directory must be new:
+
+```sh
+python3 -m analysis.frantz_fig4_audit map --reading data/frantz_fig4_audit/reconciliation/accepted-annotations.json --out NEW_MAPPING
+python3 -m analysis.frantz_fig4_audit score --curves NEW_MAPPING/accepted.csv --locked analysis/results/surface-forecast/forecast.json --out NEW_SCORE
+python3 -m analysis.frantz_fig4_report --mapping NEW_MAPPING --locked analysis/results/surface-forecast/forecast.json --out NEW_DIAGNOSTICS
+python3 -m unittest tests.test_frantz_fig4_audit tests.test_frantz_fig4_replay -v
+```
+
+The replay compares accepted and mapped CSVs, score CSV and semantic JSON fields, historical comparison, SVG and limits; it verifies every protected historical SHA-256. Synthetic tests exercise inverted axes, uncertain coordinates, missing endpoints, prohibited extrapolation, mandatory adjacency and threshold strictness. The original `lock/replay` interface is unchanged. Seven finite intervals and nine explicit gaps produce `incomplete_source`, not a changed four-time denominator. The old-reading diagnostic checks both ±0.05 h and ±0.04 plotted log units; direct marker-region comparisons are separate from interpolation comparisons. No random seed is used. Reading uncertainty is not experimental variability, and no logarithm base is inferred.

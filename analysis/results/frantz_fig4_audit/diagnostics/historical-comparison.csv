@@ -1,0 +1,17 @@
+source_marker_ids,source_marker_comparison,age_h,time_h,historical_log,historical_time_low,historical_time_high,historical_log_low,historical_log_high,new_log_low_over_time_window,new_log_high_over_time_window,comparison
+V-001;V-006;V-007;V-012;V-013,unresolved_source,0.5,0.5,-0.91,0.45,0.55,-0.95,-0.87,,,unresolved_source
+,unresolved_source,0.5,1.0,-1.05,0.95,1.05,-1.09,-1.01,,,unresolved_source
+,unresolved_source,0.5,2.0,-1.13,1.95,2.05,-1.17,-1.09,-1.164705204217,-1.078427847490,possible_overlap
+V-011,possible_marker_overlap,0.5,3.0,-1.36,2.95,3.05,-1.4,-1.32,,,unresolved_source
+V-001,unresolved_source,6.0,0.5,-0.14,0.45,0.55,-0.18,-0.1,,,unresolved_source
+V-015,possible_marker_overlap,6.0,1.0,-0.25,0.95,1.05,-0.29,-0.21,,,unresolved_source
+V-019,possible_marker_overlap,6.0,2.0,-0.66,1.95,2.05,-0.7,-0.62,-0.742470703126,-0.486569010416,possible_overlap
+V-021,possible_marker_overlap,6.0,3.0,-0.82,2.95,3.05,-0.86,-0.78,-0.874682825855,-0.760293970352,possible_overlap
+V-001,unresolved_source,12.0,0.5,-0.12,0.45,0.55,-0.16,-0.08,,,unresolved_source
+V-039,disjoint_marker_regions,12.0,1.0,-0.23,0.95,1.05,-0.27,-0.19,,,unresolved_source
+V-030,possible_marker_overlap,12.0,2.0,-0.37,1.95,2.05,-0.41,-0.33,-0.421158854167,-0.269002904647,possible_overlap
+V-032,possible_marker_overlap,12.0,3.0,-0.57,2.95,3.05,-0.61,-0.53,-0.606025390626,-0.466774338942,possible_overlap
+V-001,unresolved_source,24.0,0.5,-0.06,0.45,0.55,-0.1,-0.02,,,unresolved_source
+V-039,possible_marker_overlap,24.0,1.0,-0.1,0.95,1.05,-0.14,-0.06,,,unresolved_source
+V-044,possible_marker_overlap,24.0,2.0,-0.23,1.95,2.05,-0.27,-0.19,-0.291009114584,-0.136777343749,possible_overlap
+V-046,possible_marker_overlap,24.0,3.0,-0.38,2.95,3.05,-0.42,-0.34,-0.422246093751,-0.307384314903,possible_overlap

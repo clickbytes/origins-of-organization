@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 10: 2 assumed, 8 computed |
+| Claims | 11: 2 assumed, 9 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 5 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 4, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 6 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 7 neutral |
 
 ## What has been overturned
 
@@ -32,6 +32,7 @@ Nothing yet.
 - [C-0008](../claims/C-0008.md) · computation, computed · In the laterally uniform synthetic benchmark of 3 December 2026, resolving depth alone with FiPy reproduced the 3D mean product at 0.2 s for both reactant arrangements on a 32-cell depth grid. The absolute differences were 0.000373 µM for aligned layers and 0…
 - [C-0009](../claims/C-0009.md) · computation, computed · In the synthetic shared-site scenario fixed in I-0004, the fresh-A wall fraction at 30 s was 0.634608 for A→B, 0.639175 for B→A, and 0.636901 for simultaneous preparation. Each preparation delivered 0.05 amol of old A and old B, then the same 0.02 amol fresh-…
 - [C-0010](../claims/C-0010.md) · computation, computed · For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, and 0.006129 µM at 12…
+- [C-0011](../claims/C-0011.md) · computation, computed · On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combination…
 
 ## Open questions
 
@@ -54,6 +55,6 @@ None.
 
 ## Latest released changes
 
-**0.4.0 (2026-12-04)**
+**0.5.0 (2026-12-04)**
 
-- [neutral] Add anisotropic meshes and a low-Péclet centered advection option, with mesh and time refinement against an independently computed continuum reference. Record the synthetic shared-site order response and the laboratory measurements still missing for Q-0004 and Q-0006. The physical questions remain open.
+- [neutral] Audit the Frantz–Granick Figure 4 raster without refitting the historical forecast. Preserve two independent reading procedures, source-coordinate uncertainty and immutable historical inputs. Seven of sixteen required intervals are finite; missing early-time intervals force `incomplete_source` rather than a reduced-denominator MAE. Retain the marker-level extraction discrepancy and keep T-0006/Q-0005 open.

@@ -1,0 +1,44 @@
+{
+  "annotations_sha256": "120fd2cd6bee5440f9b09cfec4cf812587d4c6edbf63cbac9e725ae902a50789",
+  "finite_count": 7,
+  "missing": [
+    {
+      "age_h": "0.5",
+      "time_h": "0.5"
+    },
+    {
+      "age_h": "0.5",
+      "time_h": "1"
+    },
+    {
+      "age_h": "0.5",
+      "time_h": "3"
+    },
+    {
+      "age_h": "6",
+      "time_h": "0.5"
+    },
+    {
+      "age_h": "6",
+      "time_h": "1"
+    },
+    {
+      "age_h": "12",
+      "time_h": "0.5"
+    },
+    {
+      "age_h": "12",
+      "time_h": "1"
+    },
+    {
+      "age_h": "24",
+      "time_h": "0.5"
+    },
+    {
+      "age_h": "24",
+      "time_h": "1"
+    }
+  ],
+  "command": "python3 -m analysis.frantz_fig4_audit map --reading data/frantz_fig4_audit/reconciliation/accepted-annotations.json --out NEW_DIRECTORY",
+  "scored": false
+}

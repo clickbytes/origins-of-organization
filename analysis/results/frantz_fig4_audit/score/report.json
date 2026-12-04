@@ -1,0 +1,14 @@
+{
+  "schema": "frantz-fig4-score/1",
+  "forecast_file": "analysis/results/surface-forecast/forecast.json",
+  "curve_file": "data/frantz_fig4_audit/accepted/accepted.csv",
+  "threshold_log": "13505263157894737/100000000000000000",
+  "verdict": "incomplete_source",
+  "missing_24h_times": [
+    "1/2",
+    "1"
+  ],
+  "model_mae_bounds": null,
+  "reference_12h_mae_bounds": null,
+  "criterion": "lower > 0.13505263157894737 => persistent_discrepancy; upper <= 0.05 => accurate; otherwise inconclusive; missing 24 h interval => incomplete_source"
+}
