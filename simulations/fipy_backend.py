@@ -9,6 +9,7 @@ from __future__ import annotations
 import numpy as np
 from fipy import (
     CellVariable,
+    CentralDifferenceConvectionTerm,
     DiffusionTerm,
     FaceVariable,
     Grid2D,
@@ -23,42 +24,62 @@ class Transport:
     """Explicit upwind advection and two-point central diffusion on a FiPy grid.
 
     ``shape`` is ``(y, x)`` or ``(z, y, x)``.  The scalar velocity acts along
-    x, with positive values flowing toward increasing x.  A 2D grid is given
-    the requested physical thickness when converting face fluxes and cell
-    contents to amounts.
+    x, with positive values flowing toward increasing x. Cell sizes may vary
+    by axis. A 2D grid is given the requested physical thickness when
+    converting face fluxes and cell contents to amounts.
     """
 
     def __init__(
         self,
         shape: tuple[int, ...],
-        dx_um: float,
+        dx_um: float | tuple[float, ...],
         depth_um: float,
         velocity_um_s: float,
         diffusion_um2_s: float,
+        advection_scheme: str = "upwind",
     ) -> None:
         self.shape = tuple(int(n) for n in shape)
         if len(self.shape) not in (2, 3) or any(n < 1 for n in self.shape):
             raise ValueError("shape must be (y, x) or (z, y, x), with positive sizes")
-        if dx_um <= 0 or depth_um <= 0 or diffusion_um2_s < 0:
+        if np.isscalar(dx_um):
+            cell_sizes = (float(dx_um),) * len(self.shape)
+        else:
+            cell_sizes = tuple(float(size) for size in dx_um)
+        if (len(cell_sizes) != len(self.shape)
+                or any(not np.isfinite(size) or size <= 0 for size in cell_sizes)
+                or not np.isfinite(depth_um) or depth_um <= 0
+                or not np.isfinite(diffusion_um2_s) or diffusion_um2_s < 0):
             raise ValueError("dx and depth must be positive; diffusion must be nonnegative")
 
-        self.dx_um = float(dx_um)
+        self.cell_sizes_um = cell_sizes
+        self.dx_um = cell_sizes[-1]
         self.depth_um = float(depth_um)
         self.velocity_um_s = float(velocity_um_s)
         self.diffusion_um2_s = float(diffusion_um2_s)
+        if advection_scheme not in ("upwind", "centered"):
+            raise ValueError("advection_scheme must be upwind or centered")
+        if self.diffusion_um2_s:
+            peclet = abs(self.velocity_um_s) * self.dx_um / self.diffusion_um2_s
+        else:
+            peclet = 0.0 if self.velocity_um_s == 0 else np.inf
+        if advection_scheme == "centered" and peclet >= 2:
+            raise ValueError("centered advection requires cell Peclet number below 2")
+        self.advection_scheme = advection_scheme
         if len(self.shape) == 2:
             ny, nx = self.shape
-            self.mesh = Grid2D(nx=nx, ny=ny, dx=self.dx_um, dy=self.dx_um)
+            dy, dx = self.cell_sizes_um
+            self.mesh = Grid2D(nx=nx, ny=ny, dx=dx, dy=dy)
             thickness = self.depth_um
         else:
             nz, ny, nx = self.shape
+            dz, dy, dx = self.cell_sizes_um
             self.mesh = Grid3D(
                 nx=nx,
                 ny=ny,
                 nz=nz,
-                dx=self.dx_um,
-                dy=self.dx_um,
-                dz=self.dx_um,
+                dx=dx,
+                dy=dy,
+                dz=dz,
             )
             thickness = 1.0
 
@@ -111,9 +132,9 @@ class Transport:
             velocity = (self.velocity_um_s,) + (0.0,) * (len(self.shape) - 1)
             face_velocity = FaceVariable(mesh=self.mesh, rank=1, value=velocity)
             face_velocity.setValue(0.0, where=self.mesh.exteriorFaces)
-            equation = TransientTerm(var=var) == -UpwindConvectionTerm(
-                coeff=face_velocity, var=var
-            )
+            convection_term = (CentralDifferenceConvectionTerm if self.advection_scheme == "centered"
+                               else UpwindConvectionTerm)
+            equation = TransientTerm(var=var) == -convection_term(coeff=face_velocity, var=var)
             boundary_conditions = ()
 
         solver = equation._prepareLinearSystem(

@@ -59,18 +59,27 @@ def simulate(scenario, backend, out, *, source_bytes=None):
 
 def integrate(s, backend, transport_class, out):
     g, tr = s["geometry"], s["transport"]
-    n, dim = g["cells_per_axis"], g["dimension"]
-    shape = (n,) * dim
-    dx = g["side_um"] / n
+    dim = g["dimension"]
+    counts_xyz = ([g["cells_per_axis"]] * dim if "cells_per_axis" in g
+                  else g["cells_xyz"])
+    shape = tuple(reversed(counts_xyz))
+    lengths_xyz = ([g["side_um"]] * dim if dim == 2
+                   else [g["side_um"], g["side_um"], g["depth_um"]])
+    cell_sizes = tuple(length / count for length, count in
+                       zip(reversed(lengths_xyz), reversed(counts_xyz)))
+    dx = cell_sizes[-1]
     volume = g["side_um"] ** 2 * g["depth_um"]
-    cell_amount = volume / n**dim * AMOL_PER_UM3_UM
+    cell_volume = volume / math.prod(counts_xyz)
+    cell_amount = cell_volume * AMOL_PER_UM3_UM
     velocity = tr["flow_um3_s"] / (g["side_um"] * g["depth_um"])
     diffusion = tr["diffusion_um2_s"]
-    engine = transport_class(shape, dx, g["depth_um"], velocity, diffusion)
+    scheme = tr.get("advection_scheme", "upwind")
+    engine = transport_class(shape, cell_sizes, g["depth_um"], velocity, diffusion, scheme)
     dt_limit = s["numerics"]["max_dt_s"]
-    rate = velocity / dx
-    if n > 1:
-        rate += 2 * dim * diffusion / dx**2
+    rate = abs(velocity) / dx
+    for cell_count, cell_size in zip(shape, cell_sizes):
+        if cell_count > 1:
+            rate += 2 * diffusion / cell_size**2
     if rate:
         dt_limit = min(dt_limit, 0.95 / rate)
     if "uptake" in s["processes"]:
@@ -159,8 +168,10 @@ def integrate(s, backend, transport_class, out):
     if backend == "fipy":
         deps.extend(("FiPy", "scipy"))
     return dict(format_version=1, backend=backend, python=platform.python_version(),
-                dependencies={p: version(p) for p in deps}, shape=shape, dx_um=dx,
-                depth_um=g["depth_um"], volume_um3=volume, cell_volume_um3=volume/n**dim,
+                dependencies={p: version(p) for p in deps}, shape=shape,
+                advection_scheme=scheme,
+                cells_xyz=counts_xyz, cell_sizes_um=cell_sizes, dx_um=dx,
+                depth_um=g["depth_um"], volume_um3=volume, cell_volume_um3=cell_volume,
                 reference_dose_amol=reference_dose, axes=("z,y,x" if dim == 3 else "y,x"),
                 labels=LABELS, intervals=intervals, seed=None,
                 update_order=["transport", "conversion", "uptake"],
