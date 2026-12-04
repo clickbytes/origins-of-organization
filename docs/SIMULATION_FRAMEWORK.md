@@ -2,6 +2,8 @@
 
 **First engineering objective:** run a material-contact experiment at several physical resolutions and determine the least expensive representation that preserves the observable of interest. A scenario should travel between solvers with its units, exposure history, uncertainties and observation schedule intact. The pilot below supports that design for diffusion and two simple reaction laws. Chemistry in a flowing fracture, evolving polymer networks and biochemical feedback each need additional models and evidence.
 
+The open-chamber implementation has a [pulse-and-wash replay guide](../simulations/pulse-wash/README.md), a [versioned scenario](../simulations/pulse-wash/scenario.json) and a [protocol for Q-0003](../simulations/pulse-wash/PROTOCOL.md). The earlier depth experiment below supplies its counterexample to dimensional reduction.
+
 ## Pass 1 · What to reuse
 
 We reviewed primary methods papers, official solver documentation, the local LIFE engines and a downloadable measurement series on 3 December 2026. Searches combined “multiscale reaction diffusion 2D 3D surfaces volume”, “convergent reaction diffusion master equation mesh refinement”, “Vivarium ports stores timescales”, “PhreeqcRM reaction module transport”, “ReaDDy interacting particle topology”, “FiPy diffusion phase field” and “Matreux source data concentrations”. For biological kinetics we checked transfer of rates between environments in the original yeast glycolysis study. Sources were selected for a usable method, explicit failure mode or observable relevant to this project. This is a targeted engineering review. Coverage of tools below means documented capability except where a local run is identified.

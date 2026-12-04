@@ -41,7 +41,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies<br>T-0003 Run a labelled pulse and wash through two interchangeable transport backends |
+| data (the project can do these unaided) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout?<br>T-0002 Audit contact histories and fresh-material measurements in model polymer studies |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0004 Verify the first release workflow after the author merges 0.1 |
 
 ## Recent versions

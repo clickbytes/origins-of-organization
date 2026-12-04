@@ -1,0 +1,321 @@
+suite,backend,geometry,cells_per_axis,max_dt_s,check,metric,value,limit,status,run_path,details
+spatial,reference,spatial,8,0.05,ledger,max_balance_relative,1.11022302463e-15,1e-08,PASS,spatial-spatial-2d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+spatial,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-2d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+spatial,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-reference,empty-label absolute tolerance
+spatial,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.99840144433e-15,1e-08,PASS,spatial-spatial-2d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-reference,
+spatial,fipy,spatial,8,0.05,ledger,max_balance_relative,1.99840144433e-15,1e-08,PASS,spatial-spatial-2d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+spatial,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-2d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+spatial,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-fipy,empty-label absolute tolerance
+spatial,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,2.77555756156e-15,1e-08,PASS,spatial-spatial-2d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n08-dt0p050-fipy,
+spatial,reference,spatial,16,0.05,ledger,max_balance_relative,6.66133814775e-16,1e-08,PASS,spatial-spatial-2d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-reference,initial amount and cumulative inflow from scenario
+spatial,reference,spatial,16,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-2d-n16-dt0p050-reference,sum substrate/product/uptake concentrations by label
+spatial,reference,spatial,16,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-reference,empty-label absolute tolerance
+spatial,reference,spatial,16,0.05,manifest-every-step,max_balance_relative,1.22124532709e-15,1e-08,PASS,spatial-spatial-2d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-reference,
+spatial,fipy,spatial,16,0.05,ledger,max_balance_relative,6.66133814775e-16,1e-08,PASS,spatial-spatial-2d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-fipy,initial amount and cumulative inflow from scenario
+spatial,fipy,spatial,16,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-2d-n16-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+spatial,fipy,spatial,16,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-fipy,empty-label absolute tolerance
+spatial,fipy,spatial,16,0.05,manifest-every-step,max_balance_relative,1.11022302463e-15,1e-08,PASS,spatial-spatial-2d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n16-dt0p050-fipy,
+spatial,reference,spatial,32,0.05,ledger,max_balance_relative,2.10942374679e-15,1e-08,PASS,spatial-spatial-2d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-reference,initial amount and cumulative inflow from scenario
+spatial,reference,spatial,32,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-2d-n32-dt0p050-reference,sum substrate/product/uptake concentrations by label
+spatial,reference,spatial,32,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-reference,empty-label absolute tolerance
+spatial,reference,spatial,32,0.05,manifest-every-step,max_balance_relative,2.10942374679e-15,1e-08,PASS,spatial-spatial-2d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-reference,
+spatial,fipy,spatial,32,0.05,ledger,max_balance_relative,2.10942374679e-15,1e-08,PASS,spatial-spatial-2d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-fipy,initial amount and cumulative inflow from scenario
+spatial,fipy,spatial,32,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-2d-n32-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+spatial,fipy,spatial,32,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-fipy,empty-label absolute tolerance
+spatial,fipy,spatial,32,0.05,manifest-every-step,max_balance_relative,2.10942374679e-15,1e-08,PASS,spatial-spatial-2d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-2d-n32-dt0p050-fipy,
+spatial,reference,spatial,8,0.05,ledger,max_balance_relative,1.11022302463e-15,1e-08,PASS,spatial-spatial-3d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+spatial,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-3d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+spatial,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-reference,empty-label absolute tolerance
+spatial,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.99840144433e-15,1e-08,PASS,spatial-spatial-3d-n08-dt0p050-reference,
+spatial,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-reference,
+spatial,fipy,spatial,8,0.05,ledger,max_balance_relative,1.55431223448e-15,1e-08,PASS,spatial-spatial-3d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+spatial,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-3d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+spatial,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-fipy,empty-label absolute tolerance
+spatial,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,2.33146835171e-15,1e-08,PASS,spatial-spatial-3d-n08-dt0p050-fipy,
+spatial,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n08-dt0p050-fipy,
+spatial,reference,spatial,16,0.05,ledger,max_balance_relative,6.66133814775e-16,1e-08,PASS,spatial-spatial-3d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-reference,initial amount and cumulative inflow from scenario
+spatial,reference,spatial,16,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-3d-n16-dt0p050-reference,sum substrate/product/uptake concentrations by label
+spatial,reference,spatial,16,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-reference,empty-label absolute tolerance
+spatial,reference,spatial,16,0.05,manifest-every-step,max_balance_relative,1.22124532709e-15,1e-08,PASS,spatial-spatial-3d-n16-dt0p050-reference,
+spatial,reference,spatial,16,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-reference,
+spatial,fipy,spatial,16,0.05,ledger,max_balance_relative,1.33226762955e-15,1e-08,PASS,spatial-spatial-3d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-fipy,initial amount and cumulative inflow from scenario
+spatial,fipy,spatial,16,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-3d-n16-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+spatial,fipy,spatial,16,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-fipy,empty-label absolute tolerance
+spatial,fipy,spatial,16,0.05,manifest-every-step,max_balance_relative,1.66533453694e-15,1e-08,PASS,spatial-spatial-3d-n16-dt0p050-fipy,
+spatial,fipy,spatial,16,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n16-dt0p050-fipy,
+spatial,reference,spatial,32,0.05,ledger,max_balance_relative,2.10942374679e-15,1e-08,PASS,spatial-spatial-3d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-reference,initial amount and cumulative inflow from scenario
+spatial,reference,spatial,32,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-3d-n32-dt0p050-reference,sum substrate/product/uptake concentrations by label
+spatial,reference,spatial,32,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-reference,empty-label absolute tolerance
+spatial,reference,spatial,32,0.05,manifest-every-step,max_balance_relative,2.10942374679e-15,1e-08,PASS,spatial-spatial-3d-n32-dt0p050-reference,
+spatial,reference,spatial,32,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-reference,
+spatial,fipy,spatial,32,0.05,ledger,max_balance_relative,2.6645352591e-15,1e-08,PASS,spatial-spatial-3d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-fipy,initial amount and cumulative inflow from scenario
+spatial,fipy,spatial,32,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,spatial-spatial-3d-n32-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+spatial,fipy,spatial,32,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-fipy,empty-label absolute tolerance
+spatial,fipy,spatial,32,0.05,manifest-every-step,max_balance_relative,2.6645352591e-15,1e-08,PASS,spatial-spatial-3d-n32-dt0p050-fipy,
+spatial,fipy,spatial,32,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,spatial-spatial-3d-n32-dt0p050-fipy,
+timestep,reference,spatial,32,0.025,ledger,max_balance_relative,1.0325074129e-14,1e-08,PASS,timestep-spatial-2d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,ledger,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,schedule,max_dose_error_amol,1.0325074129e-14,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-reference,initial amount and cumulative inflow from scenario
+timestep,reference,spatial,32,0.025,saved-fields,max_inventory_relative,0,1e-08,PASS,timestep-spatial-2d-n32-dt0p025-reference,sum substrate/product/uptake concentrations by label
+timestep,reference,spatial,32,0.025,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-reference,empty-label absolute tolerance
+timestep,reference,spatial,32,0.025,manifest-every-step,max_balance_relative,1.24344978758e-14,1e-08,PASS,timestep-spatial-2d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-reference,
+timestep-sensitivity,reference,spatial,32,0.05,field-comparison,max_abs_dt_sensitivity_uM,0.00707536346409,,INFO,spatial-spatial-2d-n32-dt0p050-reference vs timestep-spatial-2d-n32-dt0p025-reference,field=substrate
+timestep,fipy,spatial,32,0.025,ledger,max_balance_relative,1.0325074129e-14,1e-08,PASS,timestep-spatial-2d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,ledger,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,schedule,max_dose_error_amol,1.0325074129e-14,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-fipy,initial amount and cumulative inflow from scenario
+timestep,fipy,spatial,32,0.025,saved-fields,max_inventory_relative,0,1e-08,PASS,timestep-spatial-2d-n32-dt0p025-fipy,sum substrate/product/uptake concentrations by label
+timestep,fipy,spatial,32,0.025,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-fipy,empty-label absolute tolerance
+timestep,fipy,spatial,32,0.025,manifest-every-step,max_balance_relative,1.23234755733e-14,1e-08,PASS,timestep-spatial-2d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-2d-n32-dt0p025-fipy,
+timestep-sensitivity,fipy,spatial,32,0.05,field-comparison,max_abs_dt_sensitivity_uM,0.00707536346409,,INFO,spatial-spatial-2d-n32-dt0p050-fipy vs timestep-spatial-2d-n32-dt0p025-fipy,field=substrate
+timestep,reference,spatial,32,0.025,ledger,max_balance_relative,1.0325074129e-14,1e-08,PASS,timestep-spatial-3d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,ledger,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,schedule,max_dose_error_amol,1.0325074129e-14,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-reference,initial amount and cumulative inflow from scenario
+timestep,reference,spatial,32,0.025,saved-fields,max_inventory_relative,0,1e-08,PASS,timestep-spatial-3d-n32-dt0p025-reference,sum substrate/product/uptake concentrations by label
+timestep,reference,spatial,32,0.025,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-reference,empty-label absolute tolerance
+timestep,reference,spatial,32,0.025,manifest-every-step,max_balance_relative,1.24344978758e-14,1e-08,PASS,timestep-spatial-3d-n32-dt0p025-reference,
+timestep,reference,spatial,32,0.025,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-reference,
+timestep-sensitivity,reference,spatial,32,0.05,field-comparison,max_abs_dt_sensitivity_uM,0.00707536346409,,INFO,spatial-spatial-3d-n32-dt0p050-reference vs timestep-spatial-3d-n32-dt0p025-reference,field=substrate
+timestep,fipy,spatial,32,0.025,ledger,max_balance_relative,1.12132525487e-14,1e-08,PASS,timestep-spatial-3d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,ledger,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,schedule,max_dose_error_amol,1.0325074129e-14,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-fipy,initial amount and cumulative inflow from scenario
+timestep,fipy,spatial,32,0.025,saved-fields,max_inventory_relative,0,1e-08,PASS,timestep-spatial-3d-n32-dt0p025-fipy,sum substrate/product/uptake concentrations by label
+timestep,fipy,spatial,32,0.025,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-fipy,empty-label absolute tolerance
+timestep,fipy,spatial,32,0.025,manifest-every-step,max_balance_relative,1.3211653993e-14,1e-08,PASS,timestep-spatial-3d-n32-dt0p025-fipy,
+timestep,fipy,spatial,32,0.025,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,timestep-spatial-3d-n32-dt0p025-fipy,
+timestep-sensitivity,fipy,spatial,32,0.05,field-comparison,max_abs_dt_sensitivity_uM,0.00707536346409,,INFO,spatial-spatial-3d-n32-dt0p050-fipy vs timestep-spatial-3d-n32-dt0p025-fipy,field=substrate
+mixed,reference,mixed,1,0.02,ledger,max_balance_relative,2.10942374679e-15,1e-08,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,reference,mixed,1,0.02,ledger,max_empty_balance_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,reference,mixed,1,0.02,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,reference,mixed,1,0.02,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-reference,initial amount and cumulative inflow from scenario
+mixed,reference,mixed,1,0.02,saved-fields,max_inventory_relative,0,1e-08,PASS,mixed-mixed-2d-n01-dt0p020-reference,sum substrate/product/uptake concentrations by label
+mixed,reference,mixed,1,0.02,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-reference,empty-label absolute tolerance
+mixed,reference,mixed,1,0.02,manifest-every-step,max_balance_relative,2.55351295664e-15,1e-08,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,reference,mixed,1,0.02,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,reference,mixed,1,0.02,analytic-observations,max_mixed_error_uM,0.000368186314283,0.001,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,reference,mixed,1,0.02,manifest-every-step,max_mixed_error_uM,0.000368186314283,0.001,PASS,mixed-mixed-2d-n01-dt0p020-reference,
+mixed,fipy,mixed,1,0.02,ledger,max_balance_relative,1.99840144433e-15,1e-08,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+mixed,fipy,mixed,1,0.02,ledger,max_empty_balance_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+mixed,fipy,mixed,1,0.02,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+mixed,fipy,mixed,1,0.02,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-fipy,initial amount and cumulative inflow from scenario
+mixed,fipy,mixed,1,0.02,saved-fields,max_inventory_relative,0,1e-08,PASS,mixed-mixed-2d-n01-dt0p020-fipy,sum substrate/product/uptake concentrations by label
+mixed,fipy,mixed,1,0.02,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-fipy,empty-label absolute tolerance
+mixed,fipy,mixed,1,0.02,manifest-every-step,max_balance_relative,2.44249065418e-15,1e-08,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+mixed,fipy,mixed,1,0.02,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+mixed,fipy,mixed,1,0.02,analytic-observations,max_mixed_error_uM,0.000368186314283,0.001,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+mixed,fipy,mixed,1,0.02,manifest-every-step,max_mixed_error_uM,0.000368186314283,0.001,PASS,mixed-mixed-2d-n01-dt0p020-fipy,
+chemistry-only,reference,spatial,8,0.05,ledger,max_balance_relative,9.99200722163e-16,1e-08,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+chemistry-only,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+chemistry-only,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,empty-label absolute tolerance
+chemistry-only,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.33226762955e-15,1e-08,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,
+chemistry-only,reference,2d,8,0.05,process-attribution,max_product_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,conversion enabled=True
+chemistry-only,reference,2d,8,0.05,process-attribution,max_uptake_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,uptake enabled=False
+chemistry-only,reference,2d,8,0.05,process-attribution,max_converted_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,conversion enabled=True
+chemistry-only,reference,2d,8,0.05,process-attribution,max_converted_inventory_error_amol,2.22044604925e-16,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,"converted = retained product + discharged product, by label"
+chemistry-only,reference,2d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-reference,closed box
+chemistry-only,fipy,spatial,8,0.05,ledger,max_balance_relative,9.99200722163e-16,1e-08,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+chemistry-only,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+chemistry-only,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,empty-label absolute tolerance
+chemistry-only,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,1.33226762955e-15,1e-08,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,
+chemistry-only,fipy,2d,8,0.05,process-attribution,max_product_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,conversion enabled=True
+chemistry-only,fipy,2d,8,0.05,process-attribution,max_uptake_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,uptake enabled=False
+chemistry-only,fipy,2d,8,0.05,process-attribution,max_converted_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,conversion enabled=True
+chemistry-only,fipy,2d,8,0.05,process-attribution,max_converted_inventory_error_amol,2.22044604925e-16,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,"converted = retained product + discharged product, by label"
+chemistry-only,fipy,2d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,chemistry-only-spatial-2d-n08-dt0p050-fipy,closed box
+chemistry-only,reference,spatial,8,0.05,ledger,max_balance_relative,1.11022302463e-15,1e-08,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+chemistry-only,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+chemistry-only,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,empty-label absolute tolerance
+chemistry-only,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.44328993201e-15,1e-08,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,
+chemistry-only,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,
+chemistry-only,reference,3d,8,0.05,process-attribution,max_product_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,conversion enabled=True
+chemistry-only,reference,3d,8,0.05,process-attribution,max_uptake_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,uptake enabled=False
+chemistry-only,reference,3d,8,0.05,process-attribution,max_converted_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,conversion enabled=True
+chemistry-only,reference,3d,8,0.05,process-attribution,max_converted_inventory_error_amol,3.33066907388e-16,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,"converted = retained product + discharged product, by label"
+chemistry-only,reference,3d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-reference,closed box
+chemistry-only,fipy,spatial,8,0.05,ledger,max_balance_relative,1.11022302463e-15,1e-08,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+chemistry-only,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+chemistry-only,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,empty-label absolute tolerance
+chemistry-only,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,1.44328993201e-15,1e-08,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,
+chemistry-only,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,
+chemistry-only,fipy,3d,8,0.05,process-attribution,max_product_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,conversion enabled=True
+chemistry-only,fipy,3d,8,0.05,process-attribution,max_uptake_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,uptake enabled=False
+chemistry-only,fipy,3d,8,0.05,process-attribution,max_converted_amol,0.997521247823,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,conversion enabled=True
+chemistry-only,fipy,3d,8,0.05,process-attribution,max_converted_inventory_error_amol,3.33066907388e-16,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,"converted = retained product + discharged product, by label"
+chemistry-only,fipy,3d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,chemistry-only-spatial-3d-n08-dt0p050-fipy,closed box
+uptake-only,reference,spatial,8,0.05,ledger,max_balance_relative,1.11022302463e-15,1e-08,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+uptake-only,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+uptake-only,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,empty-label absolute tolerance
+uptake-only,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.44328993201e-15,1e-08,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,
+uptake-only,reference,2d,8,0.05,process-attribution,max_product_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,conversion enabled=False
+uptake-only,reference,2d,8,0.05,process-attribution,max_uptake_amol,0.999956592431,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,uptake enabled=True
+uptake-only,reference,2d,8,0.05,process-attribution,max_converted_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,conversion enabled=False
+uptake-only,reference,2d,8,0.05,process-attribution,max_converted_inventory_error_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,"converted = retained product + discharged product, by label"
+uptake-only,reference,2d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-reference,closed box
+uptake-only,fipy,spatial,8,0.05,ledger,max_balance_relative,1.11022302463e-15,1e-08,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+uptake-only,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+uptake-only,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,empty-label absolute tolerance
+uptake-only,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,1.44328993201e-15,1e-08,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,
+uptake-only,fipy,2d,8,0.05,process-attribution,max_product_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,conversion enabled=False
+uptake-only,fipy,2d,8,0.05,process-attribution,max_uptake_amol,0.999956592431,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,uptake enabled=True
+uptake-only,fipy,2d,8,0.05,process-attribution,max_converted_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,conversion enabled=False
+uptake-only,fipy,2d,8,0.05,process-attribution,max_converted_inventory_error_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,"converted = retained product + discharged product, by label"
+uptake-only,fipy,2d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,uptake-only-spatial-2d-n08-dt0p050-fipy,closed box
+uptake-only,reference,spatial,8,0.05,ledger,max_balance_relative,1.55431223448e-15,1e-08,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+uptake-only,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+uptake-only,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,empty-label absolute tolerance
+uptake-only,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.66533453694e-15,1e-08,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,
+uptake-only,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,
+uptake-only,reference,3d,8,0.05,process-attribution,max_product_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,conversion enabled=False
+uptake-only,reference,3d,8,0.05,process-attribution,max_uptake_amol,0.999956592431,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,uptake enabled=True
+uptake-only,reference,3d,8,0.05,process-attribution,max_converted_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,conversion enabled=False
+uptake-only,reference,3d,8,0.05,process-attribution,max_converted_inventory_error_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,"converted = retained product + discharged product, by label"
+uptake-only,reference,3d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-reference,closed box
+uptake-only,fipy,spatial,8,0.05,ledger,max_balance_relative,1.55431223448e-15,1e-08,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,schedule,max_dose_error_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+uptake-only,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+uptake-only,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,empty-label absolute tolerance
+uptake-only,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,1.66533453694e-15,1e-08,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,
+uptake-only,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,
+uptake-only,fipy,3d,8,0.05,process-attribution,max_product_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,conversion enabled=False
+uptake-only,fipy,3d,8,0.05,process-attribution,max_uptake_amol,0.999956592431,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,uptake enabled=True
+uptake-only,fipy,3d,8,0.05,process-attribution,max_converted_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,conversion enabled=False
+uptake-only,fipy,3d,8,0.05,process-attribution,max_converted_inventory_error_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,"converted = retained product + discharged product, by label"
+uptake-only,fipy,3d,8,0.05,process-attribution,boundary_exchange_amol,0,1e-12,PASS,uptake-only-spatial-3d-n08-dt0p050-fipy,closed box
+coupled,reference,spatial,8,0.05,ledger,max_balance_relative,1.22124532709e-15,1e-08,PASS,coupled-spatial-2d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+coupled,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,coupled-spatial-2d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+coupled,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,empty-label absolute tolerance
+coupled,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.33226762955e-15,1e-08,PASS,coupled-spatial-2d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,
+coupled,reference,2d,8,0.05,process-attribution,max_product_amol,0.234263724402,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,conversion enabled=True
+coupled,reference,2d,8,0.05,process-attribution,max_uptake_amol,0.434728546553,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,uptake enabled=True
+coupled,reference,2d,8,0.05,process-attribution,max_converted_amol,0.416438219388,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,conversion enabled=True
+coupled,reference,2d,8,0.05,process-attribution,max_converted_inventory_error_amol,7.21644966006e-16,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,"converted = retained product + discharged product, by label"
+coupled,reference,2d,8,0.05,process-attribution,boundary_exchange_amol,0.736047208306,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-reference,open flow requires inlet and outlet
+coupled,fipy,spatial,8,0.05,ledger,max_balance_relative,1.22124532709e-15,1e-08,PASS,coupled-spatial-2d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+coupled,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,coupled-spatial-2d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+coupled,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,empty-label absolute tolerance
+coupled,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,1.33226762955e-15,1e-08,PASS,coupled-spatial-2d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,
+coupled,fipy,2d,8,0.05,process-attribution,max_product_amol,0.234263724402,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,conversion enabled=True
+coupled,fipy,2d,8,0.05,process-attribution,max_uptake_amol,0.434728546553,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,uptake enabled=True
+coupled,fipy,2d,8,0.05,process-attribution,max_converted_amol,0.416438219388,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,conversion enabled=True
+coupled,fipy,2d,8,0.05,process-attribution,max_converted_inventory_error_amol,6.66133814775e-16,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,"converted = retained product + discharged product, by label"
+coupled,fipy,2d,8,0.05,process-attribution,boundary_exchange_amol,0.736047208306,1e-12,PASS,coupled-spatial-2d-n08-dt0p050-fipy,open flow requires inlet and outlet
+coupled,reference,spatial,8,0.05,ledger,max_balance_relative,1.22124532709e-15,1e-08,PASS,coupled-spatial-3d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,initial amount and cumulative inflow from scenario
+coupled,reference,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,coupled-spatial-3d-n08-dt0p050-reference,sum substrate/product/uptake concentrations by label
+coupled,reference,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,empty-label absolute tolerance
+coupled,reference,spatial,8,0.05,manifest-every-step,max_balance_relative,1.33226762955e-15,1e-08,PASS,coupled-spatial-3d-n08-dt0p050-reference,
+coupled,reference,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,
+coupled,reference,3d,8,0.05,process-attribution,max_product_amol,0.234263724402,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,conversion enabled=True
+coupled,reference,3d,8,0.05,process-attribution,max_uptake_amol,0.434728546553,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,uptake enabled=True
+coupled,reference,3d,8,0.05,process-attribution,max_converted_amol,0.416438219388,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,conversion enabled=True
+coupled,reference,3d,8,0.05,process-attribution,max_converted_inventory_error_amol,6.66133814775e-16,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,"converted = retained product + discharged product, by label"
+coupled,reference,3d,8,0.05,process-attribution,boundary_exchange_amol,0.736047208306,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-reference,open flow requires inlet and outlet
+coupled,fipy,spatial,8,0.05,ledger,max_balance_relative,9.99200722163e-16,1e-08,PASS,coupled-spatial-3d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,ledger,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,ledger,max_outflow_partition_error_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,schedule,max_dose_error_amol,6.66133814775e-16,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,initial amount and cumulative inflow from scenario
+coupled,fipy,spatial,8,0.05,saved-fields,max_inventory_relative,0,1e-08,PASS,coupled-spatial-3d-n08-dt0p050-fipy,sum substrate/product/uptake concentrations by label
+coupled,fipy,spatial,8,0.05,saved-fields,max_empty_inventory_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,empty-label absolute tolerance
+coupled,fipy,spatial,8,0.05,manifest-every-step,max_balance_relative,1.11022302463e-15,1e-08,PASS,coupled-spatial-3d-n08-dt0p050-fipy,
+coupled,fipy,spatial,8,0.05,manifest-every-step,max_empty_balance_amol,0,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,
+coupled,fipy,3d,8,0.05,process-attribution,max_product_amol,0.234263724402,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,conversion enabled=True
+coupled,fipy,3d,8,0.05,process-attribution,max_uptake_amol,0.434728546553,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,uptake enabled=True
+coupled,fipy,3d,8,0.05,process-attribution,max_converted_amol,0.416438219388,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,conversion enabled=True
+coupled,fipy,3d,8,0.05,process-attribution,max_converted_inventory_error_amol,7.21644966006e-16,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,"converted = retained product + discharged product, by label"
+coupled,fipy,3d,8,0.05,process-attribution,boundary_exchange_amol,0.736047208306,1e-12,PASS,coupled-spatial-3d-n08-dt0p050-fipy,open flow requires inlet and outlet
+depth-reduction,reference,2d-vs-3d-depth-mean,32,0.05,field-comparison,max_abs_uM,8.881784197e-16,0.01,PASS,spatial-spatial-2d-n32-dt0p050-reference vs depth mean of spatial-spatial-3d-n32-dt0p050-reference,"field=substrate; both labels, all observations/cells"
+depth-reduction,fipy,2d-vs-3d-depth-mean,32,0.05,field-comparison,max_abs_uM,9.99200722163e-16,0.01,PASS,spatial-spatial-2d-n32-dt0p050-fipy vs depth mean of spatial-spatial-3d-n32-dt0p050-fipy,"field=substrate; both labels, all observations/cells"
+backend-comparison,reference,spatial,32,0.05,field-comparison,max_abs_reference_vs_fipy_uM,5.55111512313e-16,0.01,PASS,spatial-spatial-2d-n32-dt0p050-reference vs spatial-spatial-2d-n32-dt0p050-fipy,field=substrate
+backend-comparison,reference,spatial,32,0.05,field-comparison,max_abs_reference_vs_fipy_uM,4.4408920985e-16,0.01,PASS,spatial-spatial-3d-n32-dt0p050-reference vs spatial-spatial-3d-n32-dt0p050-fipy,field=substrate
+mesh-sensitivity,reference,2d,8,0.05,block-average,max_abs_8_vs_16_uM,0.0969492584018,,INFO,spatial-spatial-2d-n08-dt0p050-reference vs averaged spatial-spatial-2d-n16-dt0p050-reference,field=substrate
+mesh-sensitivity,reference,2d,16,0.05,block-average,max_abs_16_vs_32_uM,0.0642191079755,,INFO,spatial-spatial-2d-n16-dt0p050-reference vs averaged spatial-spatial-2d-n32-dt0p050-reference,field=substrate
+mesh-sensitivity,fipy,2d,8,0.05,block-average,max_abs_8_vs_16_uM,0.0969492584018,,INFO,spatial-spatial-2d-n08-dt0p050-fipy vs averaged spatial-spatial-2d-n16-dt0p050-fipy,field=substrate
+mesh-sensitivity,fipy,2d,16,0.05,block-average,max_abs_16_vs_32_uM,0.0642191079755,,INFO,spatial-spatial-2d-n16-dt0p050-fipy vs averaged spatial-spatial-2d-n32-dt0p050-fipy,field=substrate
+mesh-sensitivity,reference,3d,8,0.05,block-average,max_abs_8_vs_16_uM,0.0969492584018,,INFO,spatial-spatial-3d-n08-dt0p050-reference vs averaged spatial-spatial-3d-n16-dt0p050-reference,field=substrate
+mesh-sensitivity,reference,3d,16,0.05,block-average,max_abs_16_vs_32_uM,0.0642191079755,,INFO,spatial-spatial-3d-n16-dt0p050-reference vs averaged spatial-spatial-3d-n32-dt0p050-reference,field=substrate
+mesh-sensitivity,fipy,3d,8,0.05,block-average,max_abs_8_vs_16_uM,0.0969492584018,,INFO,spatial-spatial-3d-n08-dt0p050-fipy vs averaged spatial-spatial-3d-n16-dt0p050-fipy,field=substrate
+mesh-sensitivity,fipy,3d,16,0.05,block-average,max_abs_16_vs_32_uM,0.0642191079755,,INFO,spatial-spatial-3d-n16-dt0p050-fipy vs averaged spatial-spatial-3d-n32-dt0p050-fipy,field=substrate

@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "units": {"length": "um", "time": "s", "concentration": "uM", "amount": "amol"},
+  "geometry": {"mode": "spatial", "dimension": 2, "cells_per_axis": 8, "side_um": 10, "depth_um": 10},
+  "transport": {"flow_um3_s": 100, "diffusion_um2_s": 0.1, "boundary": "x_feed_advective_outlet_reflecting_walls"},
+  "initial_uM": {"old": 1, "fresh": 0},
+  "inlet": [
+    {"until_s": 10, "old_uM": 0, "fresh_uM": 1},
+    {"until_s": 60, "old_uM": 0, "fresh_uM": 0}
+  ],
+  "processes": {},
+  "observations_s": [0, 10, 15, 20, 30, 60],
+  "numerics": {"max_dt_s": 0.05}
+}
