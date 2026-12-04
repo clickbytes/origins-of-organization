@@ -23,6 +23,7 @@ Paweł Potępa
 | [D-0003](../decisions/D-0003.md) | Keep the exchange comparison unresolved after source-coordinate audit | 2026-12-04 |
 | [D-0004](../decisions/D-0004.md) | Name the levels of the programme: core, scenario, working conjectures | 2026-12-04 |
 | [D-0005](../decisions/D-0005.md) | Require every working conjecture to name a refutation route beyond a human window of observation | 2026-12-04 |
+| [D-0006](../decisions/D-0006.md) | Adopt the shared vocabulary of likeness as this repository's definitions of the words of likeness and of the senses of general words | 2026-12-04 |
 
 ## 2. Claims and their evidence
 
