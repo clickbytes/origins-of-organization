@@ -44,7 +44,6 @@ None.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-03)**
+**0.2.0 (2026-12-04)**
 
-- [neutral] I-0001 establishes the first dimensional-reduction benchmarks and compares a public four-fraction concentration dataset. D-0002 prioritizes the simulation framework.
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] I-0002 establishes portable labelled pulse-and-wash measurements across two backends. Depth reduction passed for a uniform chamber, while mesh refinement changed local concentrations at matching times. The next test asks whether finite wall capacity makes uptake depend on exposure order.

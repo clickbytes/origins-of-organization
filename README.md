@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
+**Version 0.2.0**, released 2026-12-04.
 
 ## What is happening now
 
@@ -49,6 +49,7 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-04 | [I-0002](iterations/I-0002.md) | Q-0003 Can two transport backends conserve and recover the same labelled pulse after washout? | Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003. | no | neutral | [v0.2.0](https://github.com/clickbytes/origins-of-organization/tree/v0.2.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Which observables survive reduction of a reactive volume to a plane? | Retain the spatial direction that carries the reactant covariance when predicting mean product. | no | neutral | [v0.1.0](https://github.com/clickbytes/origins-of-organization/tree/v0.1.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.1.0) |
 
 ## What to read
