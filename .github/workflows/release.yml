@@ -45,6 +45,10 @@ jobs:
         if: startsWith(steps.decide.outputs.answer, 'release ')
         run: python build.py --check
 
+      - name: Pinned dependency for fresh-challenge and surface controls
+        if: startsWith(steps.decide.outputs.answer, 'release ')
+        run: python -m pip install numpy==2.2.4
+
       - name: Every test suite
         if: startsWith(steps.decide.outputs.answer, 'release ')
         run: python build.py --test

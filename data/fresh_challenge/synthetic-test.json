@@ -1,0 +1,172 @@
+{
+  "dataset_id": "synthetic-test",
+  "preparations": [
+    {
+      "dose_amol": {
+        "origin": "assumed",
+        "provenance_id": "synthetic-source",
+        "unit": "amol",
+        "value": 0.02
+      },
+      "flow_um3_s": {
+        "origin": "assumed",
+        "provenance_id": "synthetic-source",
+        "unit": "um3/s",
+        "value": 10.0
+      },
+      "history": "B_then_A",
+      "independent_group_id": "synthetic-BA-01",
+      "observation_s": {
+        "origin": "assumed",
+        "provenance_id": "synthetic-source",
+        "unit": "s",
+        "value": 15.0
+      },
+      "phases": [
+        {
+          "fresh_A": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "uM",
+            "value": 1.0
+          },
+          "old_A": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "uM",
+            "value": 0.0
+          },
+          "old_B": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "uM",
+            "value": 0.0
+          },
+          "role": "challenge",
+          "until_s": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "s",
+            "value": 2.0
+          }
+        },
+        {
+          "fresh_A": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "uM",
+            "value": 0.0
+          },
+          "old_A": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "uM",
+            "value": 0.0
+          },
+          "old_B": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "uM",
+            "value": 0.0
+          },
+          "role": "wash",
+          "until_s": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "s",
+            "value": 15.0
+          }
+        }
+      ],
+      "pre_state": {
+        "fresh_A": {
+          "bulk": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.0
+          },
+          "wall": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.0
+          }
+        },
+        "old_A": {
+          "bulk": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.004704023884400462
+          },
+          "wall": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.035279859433492544
+          }
+        },
+        "old_B": {
+          "bulk": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.012150384085469259
+          },
+          "wall": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.015541474613436702
+          }
+        }
+      },
+      "preparation_id": "synthetic-BA-01",
+      "technical_reads": [
+        {
+          "censoring": "none",
+          "read_id": "synthetic-BA-01-r1",
+          "time_s": {
+            "origin": "assumed",
+            "provenance_id": "synthetic-source",
+            "unit": "s",
+            "value": 15.0
+          },
+          "uncertainty": null,
+          "wall_amol": {
+            "origin": "derived",
+            "provenance_id": "synthetic-output",
+            "unit": "amol",
+            "value": 0.012783490038684836
+          }
+        }
+      ],
+      "volume_um3": {
+        "origin": "assumed",
+        "provenance_id": "synthetic-source",
+        "unit": "um3",
+        "value": 100.0
+      }
+    }
+  ],
+  "protocol_id": "fresh-challenge-c0009-v1",
+  "provenance": {
+    "synthetic-output": {
+      "locator": "simulations.surface deterministic integration of C-0009 full history and measured-state restart",
+      "origin": "derived"
+    },
+    "synthetic-source": {
+      "locator": "C-0009 fixed synthetic scenario in data/fresh_challenge/protocol.md",
+      "origin": "assumed"
+    }
+  },
+  "schema": "fresh-challenge-data/1",
+  "source": {
+    "reading_level": "not applicable",
+    "sha256": null,
+    "source_id": "synthetic-C0009",
+    "uri_or_citation": "claims/C-0009.md"
+  },
+  "split": "test"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "failed_incomplete",
+  "date": "2026-12-04",
+  "source_pin": "11f5596c7be5234f33663e60f12ae1826c1b1e57",
+  "command": "/tmp/origins-control-venv/bin/python -m analysis.fresh_challenge design --protocol data/fresh_challenge/synthetic-protocol.json --pilot analysis/results/fresh-challenge-0.6/controls --out analysis/results/fresh-challenge-0.6/design",
+  "error": "TypeError: Object of type bool is not JSON serializable",
+  "location": "analysis/fresh_challenge.py:701 checkpoint -> :634 _write_json -> :410 json.dumps",
+  "complete": false,
+  "completed_vectors_checkpoint": 0,
+  "raw_run_files": 6,
+  "completed_rows_checkpoint": 3,
+  "checkpoint_incomplete_flag_before_crash": false,
+  "note": "The checkpoint incomplete=false predates the unhandled serialization exception; it does not mean design complete. No final manifest or ranking was produced. Aggregate process CPU/wall time unavailable because no final manifest was written. Row totals cover completed solves only.",
+  "completed_rows_cpu_seconds": 2.16537224,
+  "completed_rows_elapsed_seconds": 1.1334256728878245,
+  "artifact_bytes_before_failure_record": 59427,
+  "artifacts_sha256": {
+    "ofat-progress.json": "d66f0afa0704ae55bd82c5dc713d3eaa3b81e111348fd51a702019188dfd0505",
+    "run-capacity_uM-0.5-A_then_B-0.005.json": "c26e907b9da60010fedb10a440de505195b32b298e67fc1fb943017fcb981ddd",
+    "run-capacity_uM-0.5-A_then_B-0.01.json": "7e89c9cf9e5f8387f9c3d5b0ed354a60cc08914947af9b0b79e2d9d4a42f0b77",
+    "run-capacity_uM-0.5-B_then_A-0.005.json": "9b4cc10af443397e5715d8486bb0b280c6d339d7670ea6c94ceb9e587e2381bf",
+    "run-capacity_uM-0.5-B_then_A-0.01.json": "421850a010a3c11f748d14e2d6b97e24b86a08f588ee8ad1253c6f15772dbacc",
+    "run-capacity_uM-0.5-simultaneous-0.005.json": "1ae83e26c7bb8d2ed57086bcc5cb37e542bb33283911576511124c8263b8b965",
+    "run-capacity_uM-0.5-simultaneous-0.01.json": "d341ed2d782093e6b5cb4ee00478efb65407ecf3f24ecc1210bc41484bad83f8"
+  }
+}

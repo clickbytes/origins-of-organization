@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "complete": true,
+  "rows": 45,
+  "labelled_vectors": 15,
+  "unique_vectors": 11,
+  "raw_runs": 90,
+  "baseline_repetitions": 5,
+  "independent_max_balance_amol": 1.700029006457271e-15,
+  "max_step_halving_change": 3.561595462997502e-13,
+  "resolved_pairs": 45,
+  "all_pairs": 45,
+  "total_steps_by_requested_dt_s": {
+    "0.005": 270000,
+    "0.01": 139320
+  },
+  "run_counts_by_actual_max_dt_s": {
+    "0.005": 45,
+    "0.01": 39,
+    "0.009259259259259259": 3,
+    "0.007142857142857143": 3
+  },
+  "baseline_retention": {
+    "A_then_B": 0.634608461724962,
+    "B_then_A": 0.6391745019342419,
+    "simultaneous": 0.6369010094365358
+  },
+  "ranking": [
+    {
+      "parameter": "capacity_uM",
+      "max_absolute_delta_retention": 0.23633446897501542
+    },
+    {
+      "parameter": "kon_A_uM_inv_s",
+      "max_absolute_delta_retention": 0.1241620721006812
+    },
+    {
+      "parameter": "koff_A_s",
+      "max_absolute_delta_retention": 0.0793822632220359
+    },
+    {
+      "parameter": "koff_B_s",
+      "max_absolute_delta_retention": 0.02713840996877792
+    },
+    {
+      "parameter": "kon_B_uM_inv_s",
+      "max_absolute_delta_retention": 0.025549564976808603
+    }
+  ],
+  "design_hashed_output_bytes": 918023,
+  "design_directory_bytes_including_manifest": 934705,
+  "controls_directory_bytes_including_manifest": 59205,
+  "method": "Raw ledger endpoint wall_amol / manual fresh dose 0.02; independent per-label/time inventory subtraction, pairwise absolute differences, step-change sums and baseline-relative maxima. Epsilon allocated exactly to pair step-change sum; not a rigorous bound.",
+  "independent_pilot_max_balance_amol": 1.4502288259166107e-15
+}
