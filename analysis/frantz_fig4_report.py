@@ -66,13 +66,13 @@ def report(mapping, locked, out):
         svg.append(f'<text x="{ox}" y="{oy+300}">Time after exchange (h); vertical: plotted log units</text>')
         for v in (0,-.5,-1,-1.5):svg.append(f'<text x="{ox-38}" y="{y(v)+4}">{v:g}</text>')
     svg.append('<text x="60" y="705">Blue: reading bounds; gray: historical extraction; red: fixed model; green: fixed reference; NA: missing interval.</text></svg>')
-    (out/'diagnostic.svg').write_text('\n'.join(svg)+'\n',encoding='utf-8')
+    (out/'diagnostic.svg').write_text('\n'.join(svg)+'\n',encoding='utf-8',newline='\n')
     (out/'limits.md').write_text('''# Diagnostic limits
 
 Retrospective source audit, not a new held-out prediction. Blue intervals describe raster reading uncertainty, not experimental variability or confidence intervals. Historical model and reference remain fixed. Missing source intervals stay missing.
 
 The comparison encloses admissible new readings over each historical time window ±0.05 h, and compares against the old ordinate window ±0.04 plotted log units. `possible_overlap` means those conservative rectangles can overlap; it does not prove the old reading correct. `disjoint` excludes overlap under this calculation. `unresolved_source` cannot support either conclusion. Unknown log base is retained; no conversion to physical fraction is made.
-''',encoding='utf-8')
+''',encoding='utf-8',newline='\n')
 
 
 if __name__=='__main__':
