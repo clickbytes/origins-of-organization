@@ -75,7 +75,7 @@ This is recorded as orientation, not as a commitment.
 
 1. **The definition of origin.** Does a precursor taken from existing life count? The sibling repositories differ. *Recurrent Abiogenesis* counts a host precursor as an origin, and *Fate of Carbon* counts anything traced to biological material as not shown.
 
-*Sense note: 'origin' at this point is ambiguous between `origin:chemical` and `origin:lineage`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note: 'origin' at this point is ambiguous between `origin:chemical` and `origin:lineage`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 2. **Whether H6 belongs to the formulation** or stays a later stage.
 3. **What I-0008 adopts:** the whole proposal, a part of it (the prediction there is H1, H2 and H5 as testable conjectures), or nothing.

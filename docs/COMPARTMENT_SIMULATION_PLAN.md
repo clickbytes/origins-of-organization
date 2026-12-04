@@ -35,9 +35,9 @@ The observables are:
 - divergence between replicate lineages,
 - separation of lineages after a change of environment.
 
-*Sense note: 'lineage' (divergence between replicate lineages) at this point is ambiguous between `lineage:genealogical` and `lineage:operational`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note: 'lineage' (divergence between replicate lineages) at this point is ambiguous between `lineage:genealogical` and `lineage:operational`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
-*Sense note: 'lineage' (separation of lineages after a change of environment) at this point is ambiguous between `lineage:genealogical` and `lineage:operational`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note: 'lineage' (separation of lineages after a change of environment) at this point is ambiguous between `lineage:genealogical` and `lineage:operational`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## Controls, before any result
 

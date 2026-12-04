@@ -32,7 +32,7 @@ Two meanings of *compartment* are kept apart:
 - a **reactor compartment** of the continuum framework, a region of a chamber that releases or consumes material;
 - a **lineage compartment** of the population level, a unit that grows, divides and fuses.
 
-**(vocabulary of likeness, 4 December 2026)** The words of likeness (homology, convergence, twin, new, arise) and the senses of the general words (origin, independent, heredity, lineage, alive, new, arise, twin) follow the shared vocabulary of likeness: https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md. In this repository "lineage compartment" is `lineage:unit`. "Origin" in the scenario is to be read with a stated sense (for example `origin:chemical` or `origin:lineage`); where a record does not state it, the sense is unresolved.
+**(vocabulary of likeness, 4 December 2026)** The words of likeness (homology, convergence, twin, new, arise) and the senses of the general words (origin, independent, heredity, lineage, alive, new, arise, twin) follow the shared vocabulary of likeness: https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md. In this repository "lineage compartment" is `lineage:unit`. "Origin" in the scenario is to be read with a stated sense (for example `origin:chemical` or `origin:lineage`); where a record does not state it, the sense is unresolved.
 
 ## What remains
 

@@ -28,7 +28,7 @@
 | **Compositional analogue of the neutral-site test** | Contingent but heritable features of composition (trace ratios, isotopes, chance chiral excess, sister-lineage drift) as a test of independent origin for lineages without sequence | Yes |
 | **Detection-limit calculator** | What a search of N sites over T years can exclude (rule of three) and which events are invisible because they take longer than the window to become detectable | Yes |
 
-*Sense note: 'inheritance' at this point is ambiguous between `heredity:sequence` and `heredity:material-carryover`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note: 'inheritance' at this point is ambiguous between `heredity:sequence` and `heredity:material-carryover`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## Data
 
@@ -46,7 +46,7 @@ Each can stand on its own result, without the scenario being true.
 4. **A null for heredity claims in non-living systems,** applied to published microgel, vesicle and droplet observations.
 5. **Detectability:** what fraction of an independent lineage a given pipeline would see (H5), linked to the tracking and preservation tests of *Project LIFE*.
 
-*Sense note: 'lineage' at this point is ambiguous between `lineage:genealogical` and `lineage:unit`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note: 'lineage' at this point is ambiguous between `lineage:genealogical` and `lineage:unit`; see the vocabulary of likeness (https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## Links to the sibling repositories
 
