@@ -17,3 +17,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0009](../claims/C-0009.md) | Preparation order changes fresh-A wall retention in the specified synthetic shared-site scenario | computation | computed | unknown | not compared |
 | [C-0010](../claims/C-0010.md) | Directional pulse-wash mesh refinement preserves finite-bin tracer observables | computation | computed | unknown | not compared |
 | [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | unknown | not compared |
+| [C-0012](../claims/C-0012.md) | Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge | computation | computed | unknown | not compared |

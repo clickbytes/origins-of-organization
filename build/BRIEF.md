@@ -8,7 +8,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 11: 2 assumed, 9 computed |
+| Claims | 12: 2 assumed, 10 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
 | Iterations | 6: 1 running, 5 closed |
@@ -33,6 +33,7 @@ Nothing yet.
 - [C-0009](../claims/C-0009.md) · computation, computed · In the synthetic shared-site scenario fixed in I-0004, the fresh-A wall fraction at 30 s was 0.634608 for A→B, 0.639175 for B→A, and 0.636901 for simultaneous preparation. Each preparation delivered 0.05 amol of old A and old B, then the same 0.02 amol fresh-…
 - [C-0010](../claims/C-0010.md) · computation, computed · For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, and 0.006129 µM at 12…
 - [C-0011](../claims/C-0011.md) · computation, computed · On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combination…
+- [C-0012](../claims/C-0012.md) · computation, computed · On 4 December 2026, restarting the C-0009 synthetic chamber at 15 s from the same complete A→B bulk and wall inventories, with the same fresh challenge and wash, gave the same fresh-A wall amount under all three history labels: 0.01269216923449924 amol, or 0.…
 
 ## Open questions
 
