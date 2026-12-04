@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 10: 2 assumed, 8 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 1 running, 4 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 4, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 6 neutral |
@@ -44,7 +44,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0005](../iterations/I-0005.md) · running · Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? · on Q-0005
 
 ## What waits for a decision or for someone outside
 

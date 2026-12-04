@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.4.0**, released 2026-12-04.
+**Version 0.5.0**, in progress, draft: this is not a release. The last released version is 0.4.0, on 2026-12-04.
 
 ## What is happening now
 
@@ -19,9 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Decision: Record the conditional result as C-0009.
   - Direction of its changes: neutral
+- Under way: [I-0005](iterations/I-0005.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? · running · on the branch `version/0.5`
 - Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
   - Needs: data
-  - To be worked on the branch `version/0.5`
+  - To be worked on the branch `version/0.6`
 
 ## What has been overturned
 
