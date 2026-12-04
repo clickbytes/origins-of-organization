@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 2: 2 computed |
 | Questions | 2 open or proposed, of 3 |
 | Decisions | 2 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 12: 5 abstract, 7 extract |
 | Open tasks | 4, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
@@ -34,7 +34,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Can two transport backends conserve and recover the same labelled pulse after washout? · on Q-0003
 
 ## What waits for a decision or for someone outside
 

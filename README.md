@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-03.
+**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
 
 ## What is happening now
 
@@ -19,9 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0002](questions/Q-0002.md) Which observables survive reduction of a reactive volume to a plane?
   - Decision: Retain the spatial direction that carries the reactant covariance when predicting mean product.
   - Direction of its changes: neutral
-- Recommended next: [Q-0003](questions/Q-0003.md) Can two transport backends conserve and recover the same labelled pulse after washout?
-  - Needs: data
-  - To be worked on the branch `version/0.2`
+- Under way: [I-0002](iterations/I-0002.md) Can two transport backends conserve and recover the same labelled pulse after washout? · running · on the branch `version/0.2`
+- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
+  - Needs: author
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
