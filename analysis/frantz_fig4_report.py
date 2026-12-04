@@ -2,7 +2,6 @@
 import argparse
 import csv
 from fractions import Fraction as F
-import html
 import json
 from pathlib import Path
 from analysis.frantz_fig4_audit import interpolation_envelope, _outward
@@ -26,20 +25,19 @@ def report(mapping, locked, out):
     for old in historical:
         age, time, value = (F(old[k]) for k in ('age_h','time_h','log_ratio'))
         pts=[]
-        unknown=False
         for m in markers:
             if age not in [F(a) for a in m['series'].split(';')]:
                 continue
-            if not m['x_low'] or not m['y_low']:
-                if not m['x_low'] or F(m['x_low']) <= time+F('.05') and F(m['x_high']) >= time-F('.05'):
-                    unknown=True
-                continue
-            pts.append({'id':m['id'], 'x':(F(m['x_low']),F(m['x_high'])), 'y':(F(m['y_low']),F(m['y_high'])), 'optional':len(m['series'].split(';'))>1})
-        envelope = None if unknown else interpolation_envelope(pts,time-F('.05'),time+F('.05'))
+            pts.append({'id':m['id'], 'x':None if not m['x_low'] else (F(m['x_low']),F(m['x_high'])), 'y':None if not m['y_low'] else (F(m['y_low']),F(m['y_high'])), 'optional':len(m['series'].split(';'))>1})
+        envelope = interpolation_envelope(pts,time-F('.05'),time+F('.05'))
         classification='unresolved_source'
         if envelope:
             classification = 'disjoint' if envelope[1]<value-F('.04') or envelope[0]>value+F('.04') else 'possible_overlap'
-        comparisons.append({'age_h':str(float(age)), 'time_h':str(float(time)), 'historical_log':str(float(value)), 'historical_time_low':str(float(time-F('.05'))), 'historical_time_high':str(float(time+F('.05'))), 'historical_log_low':str(float(value-F('.04'))), 'historical_log_high':str(float(value+F('.04'))), 'new_log_low_over_time_window':_outward(envelope[0]) if envelope else '', 'new_log_high_over_time_window':_outward(envelope[1],True) if envelope else '', 'comparison':classification})
+        direct = [p for p in pts if p['x'] is not None and p['x'][0] <= time+F('.05') and p['x'][1] >= time-F('.05')]
+        direct_state = 'unresolved_source'
+        if direct and all(p['y'] is not None for p in direct):
+            direct_state = 'disjoint_marker_regions' if all(p['y'][1]<value-F('.04') or p['y'][0]>value+F('.04') for p in direct) else 'possible_marker_overlap'
+        comparisons.append({'source_marker_ids':';'.join(p['id'] for p in direct),'source_marker_comparison':direct_state,'age_h':str(float(age)), 'time_h':str(float(time)), 'historical_log':str(float(value)), 'historical_time_low':str(float(time-F('.05'))), 'historical_time_high':str(float(time+F('.05'))), 'historical_log_low':str(float(value-F('.04'))), 'historical_log_high':str(float(value+F('.04'))), 'new_log_low_over_time_window':_outward(envelope[0]) if envelope else '', 'new_log_high_over_time_window':_outward(envelope[1],True) if envelope else '', 'comparison':classification})
     out.mkdir(parents=True)
     with (out/'historical-comparison.csv').open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(comparisons[0]),lineterminator='\n');w.writeheader();w.writerows(comparisons)
