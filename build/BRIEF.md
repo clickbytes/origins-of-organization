@@ -9,11 +9,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 13: 2 assumed, 11 computed |
-| Questions | 5 open or proposed, of 7 |
+| Questions | 6 open or proposed, of 8 |
 | Decisions | 3 in force, 0 superseded |
 | Iterations | 8: 1 running, 7 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 6, of which 4 wait for a decision or for someone outside |
+| Open tasks | 9, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 9 neutral |
 
 ## What has been overturned
@@ -45,6 +45,7 @@ Nothing yet.
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
 | [Q-0007](../questions/Q-0007.md) | Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | open | data | For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`,… |
+| [Q-0008](../questions/Q-0008.md) | In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer? | proposed | data | A map, with uncertainty, of the fraction of sampled networks that persist above the passive-transfer null as a function of the screened parameters, made with a simulation that has first passed four controls: the RAF eme… |
 
 ## Iterations under way
 

@@ -34,6 +34,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`, `new` (nothing found within the recorded search) or `unknown` with the reason the search could not be done. Closed when every such claim has a value and its search is cited.
 
+## Q-0008 · In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
+
+**What would close it.** A map, with uncertainty, of the fraction of sampled networks that persist above the passive-transfer null as a function of the screened parameters, made with a simulation that has first passed four controls: the RAF emergence threshold of Hordijk and Steel, weak compositional heredity as in Vasas, Szathmáry and Santos (2010), no persistence above the null without reactions, and agreement with the existing A + B → P continuum model in the large-number limit (C-0001). Closed either by a non-empty region with stated thresholds or by a recorded empty result over stated ranges. The prediction is written in the iteration that takes the question, before any run.
+
 ## Settled
 
 - [Q-0002](questions/Q-0002.md) · Which observables survive reduction of a reactive volume to a plane? · answered by I-0001, C-0001

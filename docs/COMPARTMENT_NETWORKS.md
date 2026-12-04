@@ -17,7 +17,7 @@ It widens the twelve points of T-0001 in two directions:
 - **The network:** the unit that meets is a set of reactions among N species A₁ … A_N, not a pair A + B. This repository's only reaction model is A + B → P (C-0001).
 - **The population:** many compartments, a wide range of conditions, and fusion and division over time.
 
-## Five separately testable sub-claims
+## Six separately testable sub-claims
 
 | # | Sub-claim | State of evidence |
 | --- | --- | --- |
@@ -26,6 +26,7 @@ It widens the twelve points of T-0001 in two directions:
 | H3 | Such a lineage persists beside existing life. | **Strongly constrained.** Existing life would consume it (Darwin's 1871 argument). The surface is oxidizing, and microbes scavenge feedstock. Abiotic organic synthesis at vents is chemistry, not networks. No evidence of present-day abiogenesis is known. |
 | H4 | Such lineages are already catalogued under other names. | **Precedents exist, but only for known life.** Mimivirus, CPR bacteria and obelisks were overlooked, and each proved to be ordinary life. Nanobacteria proved to be mineral–protein complexes. *Recurrent Abiogenesis* (case line 13) states this as an argument, not as evidence. |
 | H5 | We have the means to tell such a lineage apart. | **Not yet.** In *Project LIFE*, the camera saw 50% of arrivals against a required 80%, tracking identified 36% of events against a required 50%, and the mineral-inclusion false-call rate was 7% against a 5% limit. Assembly theory as a biosignature is disputed. |
+| H6 | Heredity passes from composition to sequence: one species of the network is a template whose sequence is copied and changes what the network does. | **Standard route, not closed.** Nucleotide synthesis (Powner, Gerland and Sutherland 2009), concentration in thermal gradients and wet–dry cycles, clay-catalysed polymerization (Ferris), and non-enzymatic template copying (Orgel; Szostak) are each shown apart. No RNA copies itself in full, and non-enzymatic copying is limited by Eigen's error threshold. A sequence would answer the weakness of H2: fusion recombines sequences where it dilutes compositions. |
 
 **Obelisks are not an example of independent origin.** They replicate in *Streptococcus sanguinis* SK36 and use its machinery (Zheludev et al. 2024, Cell 187:6101, doi:10.1016/j.cell.2024.09.008; Maddamsetti and You 2025, J Mol Evol, doi:10.1007/s00239-025-10250-y). They show only that whole classes of replicators can stay uncatalogued.
 
@@ -36,7 +37,8 @@ To be dated and fixed before any result they concern.
 1. **H1 ends** if every autocatalytic network found in a natural compartment traces its inputs to something a living thing made. This is the step rule of *Fate of Carbon*.
 2. **H2 ends** if, after optical error and transfer variability are calibrated, descendant compartments in an independent series do not exceed the passive-transfer and site null.
 3. **H3 ends** if replicated closed microcosms run for a year yield no replicon without a precursor, while a positive control shows the method would have found one. This is S2 of *Recurrent Abiogenesis*.
-4. **H4 ends** if every object examined has an ancestor that was already a replicator on the tree of life. This is H0a of *Recurrent Abiogenesis*.
+4. **H6 ends**, as a route for a given class of compartments, if in the region where H2 holds no template is copied with the accuracy its length requires, and its presence changes nothing that the lineage passes on.
+5. **H4 ends** if every object examined has an ancestor that was already a replicator on the tree of life. This is H0a of *Recurrent Abiogenesis*.
 
 Non-observation counts neither for nor against, as *Fate of Carbon* already holds.
 
@@ -45,6 +47,8 @@ Non-observation counts neither for nor against, as *Fate of Carbon* already hold
 The sibling repositories follow single objects: whether one microgel passes on a trait. This proposal asks a population-level question that can be answered by computation before any field search:
 
 > **In what region of parameter space does a network in a compartment exceed the passive-transfer null, and what signature would it leave there?**
+
+This is recorded as Q-0008. The plan is [COMPARTMENT_SIMULATION_PLAN.md](COMPARTMENT_SIMULATION_PLAN.md), and the line of thinking it belongs to is [DIRECTION.md](DIRECTION.md).
 
 A first model would generate many compartments, each with a random or chemically motivated network of N species (stoichiometric matrix S, mass-action rates with catalysis). It would integrate dx/dt = S·v(x) + inflow − outflow under sampled conditions, and apply fusion and division events in time. It would detect RAF sets (Hordijk and Steel 2004), and compare descendant composition against a passive-carry-over null.
 
@@ -73,3 +77,4 @@ The weakest points are H2 and H3: content exchange by fusion erodes lineage iden
 1. Whether this statement, or a version of it, is adopted as the answer to Q-0001. That needs a decision with `formulation: changed` and the author's approval of the pull request.
 2. Whether the next iteration builds the parameter-space simulation for H1 and H2 before any formulation is adopted.
 3. Which definition of *origin* the proposal uses.
+4. Whether H6 belongs to the formulation or stays a later stage.
