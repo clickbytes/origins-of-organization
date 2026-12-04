@@ -1,0 +1,9 @@
+{
+  "commit": "30e149bd053e8c4a11e379d99f880735a8bfb0ef",
+  "script_sha256": "6aae269f7e78ca7a2013af41d9761085fcbfca5a943bc9fadc2fa385b22492e5",
+  "question": "Q-0004",
+  "observable": "fresh_A wall amol / fresh_A delivered dose at 30 s",
+  "preparation_dose_each_amol": 0.05,
+  "fresh_A_dose_amol": 0.02,
+  "interpretation": "synthetic model computation, not a physical measurement"
+}

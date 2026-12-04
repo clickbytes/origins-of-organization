@@ -14,3 +14,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | unknown | not compared |
 | [C-0007](../claims/C-0007.md) | Restarting the shared-site model from the same liquid and wall inventories preserves the response to the next feed | computation | computed | unknown | not compared |
 | [C-0008](../claims/C-0008.md) | Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark | computation | computed | unknown | not compared |
+| [C-0009](../claims/C-0009.md) | Preparation order changes fresh-A wall retention in the specified synthetic shared-site scenario | computation | computed | unknown | not compared |
+| [C-0010](../claims/C-0010.md) | Directional pulse-wash mesh refinement preserves finite-bin tracer observables | computation | computed | unknown | not compared |

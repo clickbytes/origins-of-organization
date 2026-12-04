@@ -1,0 +1,10 @@
+{
+  "commit": "feae5520ca7cee45cd45ea7f652df9041cde7b68",
+  "scenario_sha256": "12c8243390436e55c6937bb137602bdc63d73ae78e67d5c2513976f7b9a3bd99",
+  "continuum_sha256": "e0c0465fb72bd47a899da92088a85d179f1077127f263cfaebd33959591a0050",
+  "metric": "maximum absolute difference in old/fresh concentrations averaged over 32 axial bins and six observation times",
+  "feed_dose_amol": 1.0,
+  "step_request_s": 0.01,
+  "continuum_method": "finite-bin Laplace transfer solution, Talbot inversion at degrees 56 and 80",
+  "rows": 22
+}

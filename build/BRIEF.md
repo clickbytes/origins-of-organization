@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 8: 2 assumed, 6 computed |
+| Claims | 10: 2 assumed, 8 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 4: 1 running, 3 closed |
+| Iterations | 4: 4 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 3, of which 1 wait for a decision or for someone outside |
+| Open tasks | 4, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 5 neutral |
 
 ## What has been overturned
@@ -30,6 +30,8 @@ Nothing yet.
 - [C-0006](../claims/C-0006.md) · assumption, assumed · For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-hour preparations. In…
 - [C-0007](../claims/C-0007.md) · computation, computed · In the synthetic shared-site restart control replayed on 4 December 2026, restarting at 1 s from the liquid and wall inventories of old A, old B and fresh A reproduced the uninterrupted run at 3 s. For each of the three labels, the final liquid amount, wall a…
 - [C-0008](../claims/C-0008.md) · computation, computed · In the laterally uniform synthetic benchmark of 3 December 2026, resolving depth alone with FiPy reproduced the 3D mean product at 0.2 s for both reactant arrangements on a 32-cell depth grid. The absolute differences were 0.000373 µM for aligned layers and 0…
+- [C-0009](../claims/C-0009.md) · computation, computed · In the synthetic shared-site scenario fixed in I-0004, the fresh-A wall fraction at 30 s was 0.634608 for A→B, 0.639175 for B→A, and 0.636901 for simultaneous preparation. Each preparation delivered 0.05 amol of old A and old B, then the same 0.02 amol fresh-…
+- [C-0010](../claims/C-0010.md) · computation, computed · For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, and 0.006129 µM at 12…
 
 ## Open questions
 
@@ -42,11 +44,13 @@ Nothing yet.
 
 ## Iterations under way
 
-- [I-0004](../iterations/I-0004.md) · running · Does exposure order change fresh uptake on a finite-capacity surface? · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
+- [T-0007](../tasks/T-0007.md) · work · needs laboratory · Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation
+- [T-0008](../tasks/T-0008.md) · work · needs laboratory · Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates
 
 ## Latest released changes
 

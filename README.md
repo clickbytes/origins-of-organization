@@ -15,13 +15,12 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0003](iterations/I-0003.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
-  - Question: [Q-0005](questions/Q-0005.md) Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?
-  - Decision: Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound.
-  - Direction of its changes: neutral
-- Under way: [I-0004](iterations/I-0004.md) Does exposure order change fresh uptake on a finite-capacity surface? · running · on the branch `version/0.4`
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
+- Last closed iteration: [I-0004](iterations/I-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Question: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Decision: Record the conditional result as C-0009.
+  - No changelog entry says which way it cut.
+- Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Needs: data
   - To be worked on the branch `version/0.5`
 
 ## What has been overturned
@@ -30,7 +29,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-8 claims stand: 2 assumed, 6 computed.
+10 claims stand: 2 assumed, 8 computed.
 
 No claim is derived yet.
 
@@ -42,12 +41,15 @@ No claim is derived yet.
 - [C-0006](claims/C-0006.md) · assumption, assumed · For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-ho…
 - [C-0007](claims/C-0007.md) · computation, computed · In the synthetic shared-site restart control replayed on 4 December 2026, restarting at 1 s from the liquid and wall inventories of old A, old B and fresh A reproduced the uninterrupted run at 3 s.
 - [C-0008](claims/C-0008.md) · computation, computed · In the laterally uniform synthetic benchmark of 3 December 2026, resolving depth alone with FiPy reproduced the 3D mean product at 0.2 s for both reactant arrangements on a 32-cell depth grid.
+- [C-0009](claims/C-0009.md) · computation, computed · In the synthetic shared-site scenario fixed in I-0004, the fresh-A wall fraction at 30 s was 0.634608 for A→B, 0.639175 for B→A, and 0.636901 for simultaneous preparation.
+- [C-0010](claims/C-0010.md) · computation, computed · For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, a…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>T-0005 Coordinate the blinded 0.3 exchange challenge and independent replay<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data |
+| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data |
+| laboratory | T-0007 Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation<br>T-0008 Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
