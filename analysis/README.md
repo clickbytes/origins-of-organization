@@ -1,0 +1,29 @@
+# Analysis guide
+
+How a reader reproduces each number. Every calculation the records or the manuscript quote has a row here: the claim, the script, its inputs, the command and what a run verifies. For a new or revised calculation, update its row in the same change.
+
+## Rules for a calculation
+
+- **Every random computation takes an explicit seed**, written in the script and in the iteration's method.
+- **A table is written by its script and never typed.** A test regenerates it and compares it with the saved file; where a second implementation can check the result, it checks the newly generated table, not the saved one.
+- **A figure that displays data is generated from the data**, not drawn.
+- **An input records where it came from**: its source, its version or access date, and a checksum. Inputs that are not committed are listed in [`data/inputs.tsv`](../data/inputs.tsv).
+- **A number is quoted with its denominator, its unit and its date.** A number with a time in it names what the time was.
+- **Examples and self-tests are labelled as such**, and a missing input is named, not worked around.
+
+## Guide
+
+One table row per calculation, with these columns: the claim, the script, its inputs, the command, and what a run verifies.
+
+
+## Simulations
+
+A simulation lives in `simulations/<model>/` with a README that states the question it answers, its parameters, the command and the check. Report what the model shows and how sensitive that is to its parameters separately from empirical support: a simulation changes the status of no observation.
+
+| Claim | Script and inputs | Reproduce | Check |
+| --- | --- | --- | --- |
+| [C-0001](../claims/C-0001.md) | [Reference sweep](../simulations/reaction-diffusion/benchmark.py), deterministic synthetic inputs from I-0001 | `python3 simulations/reaction-diffusion/benchmark.py` | `python3 research.py check C-0001` regenerates the 15 rows, compares the saved CSV and tests refinement, conservation, projection and ordering. |
+| Independent solver check in I-0001 | [FiPy profile](../simulations/reaction-diffusion/depth_profile.py), same depth profiles, half-step and saved 3D means | [Environment and command](../simulations/reaction-diffusion/README.md) | Compare output with `analysis/results/depth-profile.csv`; tolerance for 32-cell product differences was 0.002 µM. |
+| [C-0002](../claims/C-0002.md) | [Chamber analysis](chamber_profiles.py), pinned [Matreux workbook](../data/matreux/README.md) | `python3 analysis/chamber_profiles.py` | `python3 research.py check C-0002` checks the input digest, reproduces the per-cell CSV and compares mean absolute errors. |
+
+[Depth comparison figure](results/depth-comparison.svg) uses the prescribed cosine profiles and the finest-grid rows from the reference and FiPy CSV files. Run `python3 analysis/plot_depth.py` with Matplotlib 3.10 and NumPy 2.2 to regenerate the SVG.
