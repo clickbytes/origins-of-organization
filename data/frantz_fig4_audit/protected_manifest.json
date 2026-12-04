@@ -11,6 +11,9 @@
     "data/frantz_fig4_calibration_README.md": "27f6d3769a9a444c6ff3ffca04726d265c1a78a07d0999b7e67fcf6068cf6ba7",
     "data/frantz_fig4_coordinate_audit.csv": "1fa654fd7503a928c0fe47922df6865d8fc3c275525585c4e25a75fca50a15b5",
     "data/frantz_fig4_coordinate_audit.md": "980dfec11da0fb10a6643918509ad7607898ee34454b717569801f5a7a6788f5",
-    "data/frantz_fig4_heldout_24h.csv": "24f2a2b4ba0e886bf2e1f0bc4907faca935ee437bb19de6c884a00709c5f3b73"
+    "data/frantz_fig4_heldout_24h.csv": "24f2a2b4ba0e886bf2e1f0bc4907faca935ee437bb19de6c884a00709c5f3b73",
+    "analysis/results/surface-forecast/forecast.json": "a633179540207b95326cd9e31194e3f25e216f3341ff2c280f8f8e739d36be91",
+    "analysis/results/surface-forecast/forecast.csv": "3eecc05d11501931208959558f4d8457df353d885d21d13c0129f314145de6d1",
+    "analysis/results/surface-forecast/conditional_ledger.csv": "60098177803ebc7f05afd9bba189df60f02f9a988b6e372c1b09d9f7902c27c1"
   }
 }

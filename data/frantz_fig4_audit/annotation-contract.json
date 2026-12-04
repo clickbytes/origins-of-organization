@@ -1,0 +1,62 @@
+{
+  "schema": "frantz-annotations/1",
+  "reader": "READER_ID",
+  "sources": [
+    {
+      "path": "page3.png",
+      "sha256": "REQUIRED"
+    },
+    {
+      "path": "figure4.png",
+      "sha256": "REQUIRED"
+    }
+  ],
+  "coordinate_system": "figure4.png crop pixels; origin top left; x right; y down",
+  "series": {
+    "0.5": "caption symbol",
+    "6": "caption symbol",
+    "12": "caption symbol",
+    "24": "caption symbol"
+  },
+  "axes": {
+    "x": [
+      {
+        "value": "0",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      },
+      {
+        "value": "6",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      }
+    ],
+    "y": [
+      {
+        "value": "0",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      },
+      {
+        "value": "-1.6",
+        "low": "PIXEL",
+        "high": "PIXEL"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "READER-001",
+      "series": [
+        "0.5"
+      ],
+      "x_low": "PIXEL",
+      "x_high": "PIXEL",
+      "y_low": "PIXEL",
+      "y_high": "PIXEL",
+      "status": "visible",
+      "notes": "All candidates listed for overlap; no curve-based guessing.",
+      "patch": "patches/READER-001.png"
+    }
+  ]
+}
