@@ -55,6 +55,12 @@ def claim(c):
         "statement_check": f.get("statement_check", ""),
         "introduced": f.get("introduced", ""),
         "statement": G._plain(R.section(c["body"], "Statement"), STATEMENT_LIMIT),
+        "statement_full": R.section(c["body"], "Statement") or "",
+        "assumes": R.aslist(c, "assumes"),
+        "sources": R.aslist(c, "sources"),
+        "evidence": R.aslist(c, "evidence"),
+        "evidence_text": R.section(c["body"], "Evidence") or "",
+        "alternative_explanation": R.section(c["body"], "Alternative explanation") or "",
     }
 
 
@@ -107,8 +113,9 @@ def collect():
         "claims": [claim(c) for c in k["claim"]],
         "overturned": [c["id"] for c in k["claim"] if c["fields"].get("status") in ("refuted", "withdrawn")],
         "last_iteration": last_iteration(k),
-        "open_questions": [{"id": q["id"], "title": G._plain(q["fields"].get("title", "")),
-                            "needs": R.aslist(q, "needs")}
+        "open_questions": [{"id": q["id"], "path": q["path"], "title": G._plain(q["fields"].get("title", "")),
+                            "needs": R.aslist(q, "needs"),
+                            "measurement_gap": R.section(q["body"], "Measurement gap") or None}
                            for q in k["question"] if q["fields"].get("status") in ("proposed", "open")],
     }
 
