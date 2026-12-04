@@ -5,7 +5,7 @@ import unittest
 
 import numpy as np
 
-from .surface import ideal_replacement_retention, simulate
+from .surface import ideal_replacement, ideal_replacement_retention, simulate
 
 
 def case(**changes):
@@ -74,12 +74,16 @@ class SurfaceModel(unittest.TestCase):
         np.testing.assert_allclose(np.log(signal), -beta_per_hour*hours, rtol=0, atol=1e-14)
 
     def test_old_a_b_exchange_symmetry(self):
-        s = case(initial_uM={"old_A": .4, "old_B": .2, "fresh_A": 0.0},
-                 inlet=[dict(until_s=2., old_A=.1, old_B=.3, fresh_A=.4),
-                        dict(until_s=10., old_A=0., old_B=0., fresh_A=0.)])
+        s = case(flow_um3_s=5.,
+                 initial_uM={"old_A": 0., "old_B": 0., "fresh_A": 0.},
+                 inlet=[dict(until_s=1., old_A=1., old_B=0., fresh_A=0.),
+                        dict(until_s=2., old_A=0., old_B=1., fresh_A=0.),
+                        dict(until_s=3., old_A=0., old_B=0., fresh_A=1.),
+                        dict(until_s=5., old_A=0., old_B=0., fresh_A=0.)],
+                 observations_s=[0., 1., 2., 3., 5.])
         swapped = copy.deepcopy(s)
-        for obj in [swapped["initial_uM"], *swapped["inlet"]]:
-            obj["old_A"], obj["old_B"] = obj["old_B"], obj["old_A"]
+        swapped["inlet"][0]["old_A"], swapped["inlet"][0]["old_B"] = 0., 1.
+        swapped["inlet"][1]["old_A"], swapped["inlet"][1]["old_B"] = 1., 0.
         a, b = simulate(s), simulate(swapped)
         for t in s["observations_s"]:
             x, y = by_label(a, t), by_label(b, t)
@@ -89,15 +93,28 @@ class SurfaceModel(unittest.TestCase):
             self.assertAlmostEqual(x["fresh_A"]["wall_amol"], y["fresh_A"]["wall_amol"], delta=1e-10)
 
     def test_step_halving_converges_on_retention(self):
-        s = case(max_dt_s=.1, flow_um3_s=0.0, kon_A_uM_inv_s=.01,
-                 kon_B_uM_inv_s=.01, koff_A_s=.01, koff_B_s=.01)
+        s = case(max_dt_s=.1, flow_um3_s=1.0, kon_A_uM_inv_s=.01,
+                 kon_B_uM_inv_s=.01, koff_A_s=.01, koff_B_s=.01,
+                 initial_uM={"old_A": 0., "old_B": 0., "fresh_A": 0.},
+                 inlet=[dict(until_s=2., old_A=0., old_B=0., fresh_A=1.),
+                        dict(until_s=10., old_A=0., old_B=0., fresh_A=0.)])
         coarse = simulate(s)
         s["max_dt_s"] = .05
         fine = simulate(s)
         a = by_label(coarse, 10.)["fresh_A"]["wall_amol"]
         b = by_label(fine, 10.)["fresh_A"]["wall_amol"]
         self.assertNotEqual(coarse["manifest"]["intervals"][0]["steps"], fine["manifest"]["intervals"][0]["steps"])
+        self.assertAlmostEqual(by_label(fine, 10.)["fresh_A"]["delivered_dose_amol"], .002)
+        self.assertGreater(a, 0.)
+        self.assertGreater(b, 0.)
         self.assertLess(abs(a-b), 1e-8)
+
+    def test_ideal_replacement_returns_normalized_wall_and_effluent(self):
+        rows = ideal_replacement([0., 1800., 3600., 7200., 10800.], .2/3600, 2.)
+        self.assertEqual(rows[0]["old_A_wall_amol"], 2.)
+        for row, hour in zip(rows, [0., .5, 1., 2., 3.]):
+            self.assertAlmostEqual(row["normalized_wall_ratio"], math.exp(-.2*hour))
+            self.assertAlmostEqual(row["old_A_wall_amol"] + row["old_A_effluent_amol"], 2.)
 
 
 if __name__ == "__main__":

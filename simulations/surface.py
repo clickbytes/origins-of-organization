@@ -83,6 +83,26 @@ def ideal_replacement_retention(elapsed_s, koff_A_s):
     return math.exp(-koff_A_s * elapsed_s)
 
 
+def ideal_replacement(times_s, koff_A_s, initial_old_wall_amol=1.0):
+    """Return the geometry-free ideal replacement ledger at requested times.
+
+    Released old-A is counted as effluent immediately, so wall + effluent is
+    conserved. The wall ratio is normalized to its amount at time zero.
+    """
+    if koff_A_s < 0 or initial_old_wall_amol < 0:
+        raise ValueError("rate and initial wall amount must be nonnegative")
+    rows = []
+    for t in times_s:
+        if t < 0:
+            raise ValueError("times_s must be nonnegative")
+        fraction = ideal_replacement_retention(t, koff_A_s)
+        wall = initial_old_wall_amol * fraction
+        rows.append(dict(time_s=t, old_A_wall_amol=wall,
+                         old_A_effluent_amol=initial_old_wall_amol-wall,
+                         normalized_wall_ratio=fraction))
+    return rows
+
+
 def simulate(s):
     """Return observations and manifest-ready numerical metadata."""
     validate(s)
