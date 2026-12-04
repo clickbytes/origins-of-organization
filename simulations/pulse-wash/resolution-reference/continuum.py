@@ -33,7 +33,7 @@ def step(t, j, degree):
 
 
 with open(sys.argv[1], "x", newline="") as stream:
-    writer = csv.writer(stream)
+    writer = csv.writer(stream, lineterminator="\n")
     writer.writerow(["time_s", "bin", "old_uM", "fresh_uM"])
     for t in times:
         for j in range(N):
