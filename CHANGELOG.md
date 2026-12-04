@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.0 (2026-12-04)
+
 - [neutral] I-0003 overturns the initial Figure 4 digitization precision: an independent source-coordinate check found a calibration marker outside its declared reading bound. The locked single-rate old-label forecast numerically missed the first held-out extraction and underperformed a 12-hour trace reference, but the preregistered material comparison is unresolved. A reusable three-label finite-site ledger and clean replay are available; fresh-A uptake Q-0004 remains open.
 
 ## 0.2.0 (2026-12-04)
