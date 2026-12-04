@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.7.0** · a research programme, not peer reviewed
+**Version 0.8.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 13: 2 assumed, 11 computed |
-| Questions | 5 open or proposed, of 7 |
-| Decisions | 3 in force, 0 superseded |
-| Iterations | 7: 7 closed |
+| Claims | 16: 5 assumed, 11 computed |
+| Questions | 5 open or proposed, of 8 |
+| Decisions | 7 in force, 0 superseded |
+| Iterations | 8: 8 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 6, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 9 neutral |
+| Open tasks | 9, of which 3 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 10 neutral |
 
 ## What has been overturned
 
@@ -35,16 +35,19 @@ Nothing yet.
 - [C-0011](../claims/C-0011.md) · computation, computed · On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combination…
 - [C-0012](../claims/C-0012.md) · computation, computed · On 4 December 2026, restarting the C-0009 synthetic chamber at 15 s from the same complete A→B bulk and wall inventories, with the same fresh challenge and wash, gave the same fresh-A wall amount under all three history labels: 0.01269216923449924 amol, or 0.…
 - [C-0013](../claims/C-0013.md) · computation, computed · On 4 December 2026, the fixed C-0009 synthetic shared-site scenario varied capacity and four kinetic constants one at a time by 0.5, 1 and 2, across three preparation histories. At 30 s, maximum absolute changes from each history’s baseline in fresh wall amou…
+- [C-0014](../claims/C-0014.md) · assumption, assumed · Whatever meets in a compartment is treated as a network of N interacting species (A₁ + … + A_N), of which a reaction between two species, A + B → P, is the special case N = 2.
+- [C-0015](../claims/C-0015.md) · assumption, assumed · The sequence of conditions a compartment goes through (wetting and drying, temperature, light, flow, freezing) is part of the system studied, so two systems with the same final conditions but different histories are different systems.
+- [C-0016](../claims/C-0016.md) · assumption, assumed · A compartment lineage counts as organized only if it keeps or passes on a property better than the same material moved passively, without reactions, would.
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
 | [Q-0007](../questions/Q-0007.md) | Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | open | data | For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`,… |
+| [Q-0008](../questions/Q-0008.md) | In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer? | proposed | data | A map, with uncertainty, of the fraction of sampled networks that persist above the passive-transfer null as a function of the screened parameters, made with a simulation that has first passed four controls: the RAF eme… |
 
 ## Iterations under way
 
@@ -52,13 +55,12 @@ None.
 
 ## What waits for a decision or for someone outside
 
-- [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0007](../tasks/T-0007.md) · work · needs laboratory · Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation
 - [T-0008](../tasks/T-0008.md) · work · needs laboratory · Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether to send the prepared adsorption-data availability requests
 
 ## Latest released changes
 
-**0.7.0 (2026-12-04)**
+**0.8.0 (2026-12-05)**
 
-- [neutral] Consolidation: a logged novelty search set C-0006 `known` (single-rate exchange is Frantz and Granick's own description, and their aging result is against its age-independence), and C-0005, C-0011, C-0013 `new` within a bounded one-day search. Overturned: the prediction that most claims would be shown standard; eight stay `unknown` because their likely precedents were seen only as snippets (T-0011).
+- [neutral] First formulation, adopted in part (D-0007): H1 (autocatalytic networks in natural compartments), H2 (composition passed on beyond the passive null) and H5 (such a lineage can be told apart) become working conjectures, each stating which sense of origin it reaches; H3, H4 and H6 stay directions. Overturned: nothing; the prediction of I-0008 held. Also in this version: the vocabulary of likeness adopted (D-0006), the criterion of refutation beyond a lifetime (D-0005), the programme's levels named (D-0004), and H3 narrowed to isolated niches.
