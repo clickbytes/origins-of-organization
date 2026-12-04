@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.3.1** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 8: 2 assumed, 6 computed |
 | Questions | 4 open or proposed, of 6 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 3: 3 closed |
+| Iterations | 4: 1 running, 3 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
 | Open tasks | 3, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 5 neutral |
@@ -42,7 +42,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0004](../iterations/I-0004.md) · running · Does exposure order change fresh uptake on a finite-capacity surface? · on Q-0004
 
 ## What waits for a decision or for someone outside
 
