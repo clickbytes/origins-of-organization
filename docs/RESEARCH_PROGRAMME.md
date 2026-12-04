@@ -8,7 +8,7 @@ This project investigates the physical and chemical steps by which existing mate
 
 ## First engineering objective
 
-Develop a reusable simulation framework for physical transport, chemical reactions and biological source or response processes. Compare well-mixed, depth-resolved, planar and volumetric models on the same observable. With public data and analytical controls we can evaluate predictions without operating a laboratory. The [framework study](SIMULATION_FRAMEWORK.md) gives the implemented benchmarks, candidate engines and the order for adding processes.
+Develop a reusable simulation framework for physical transport, chemical reactions and biological source or response processes. Compare well-mixed, depth-resolved, planar and volumetric models on the same observable. With public data and analytical controls we can evaluate predictions without operating a laboratory. The [framework study](SIMULATION_FRAMEWORK.md) gives the implemented benchmarks, candidate engines and the order for adding processes. How the catalogue of interactions can be held as a loose model is a [proposal](LOOSE_MODEL.md) put to the author.
 
 ## What counts as an answer
 
