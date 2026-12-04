@@ -25,6 +25,8 @@
 | **Positive-control protocol** | Spiking a known replicator into a mixture to measure whether a pipeline would detect one | Yes |
 | **Contamination accounting** | How to bound a biological source for any "abiotic" positive (isotope labels, blanks, blind reads) | Yes |
 | **Record discipline** | Claims, questions, decisions and iterations with predictions fixed before results | Already shared across the sibling repositories |
+| **Compositional analogue of the neutral-site test** | Contingent but heritable features of composition (trace ratios, isotopes, chance chiral excess, sister-lineage drift) as a test of independent origin for lineages without sequence | Yes |
+| **Detection-limit calculator** | What a search of N sites over T years can exclude (rule of three) and which events are invisible because they take longer than the window to become detectable | Yes |
 
 ## Data
 
