@@ -11,6 +11,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0006](tasks/T-0006.md) · Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data · needs data · raised in 0.3.0
+- [T-0009](tasks/T-0009.md) · Complete the Q-0004 bounded search, analysis, independent replay and release · needs data · raised in 0.6.0
 
 ## Work that needs someone or something outside
 
