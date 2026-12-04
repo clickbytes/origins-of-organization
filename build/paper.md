@@ -38,6 +38,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0008](../claims/C-0008.md) | Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark | computation | computed | unknown | not compared |
 | [C-0009](../claims/C-0009.md) | Preparation order changes fresh-A wall retention in the specified synthetic shared-site scenario | computation | computed | unknown | not compared |
 | [C-0010](../claims/C-0010.md) | Directional pulse-wash mesh refinement preserves finite-bin tracer observables | computation | computed | unknown | not compared |
+| [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
