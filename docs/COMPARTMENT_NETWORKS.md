@@ -10,11 +10,11 @@
 
 ## Statement
 
-> **Compartmentalized-network hypothesis (working name).** In present-day natural settings, many compartments form: microgels, vesicles, coacervates and mineral pores. Some of them host multi-component reaction networks (A + B + … + N), and some of those networks are autocatalytic. Compartments fuse and divide, so a network's composition is passed on to the compartments that descend from it. Such a lineage can persist longer than passive carry-over of material would explain. Because it may resemble known aggregates, particles or host-dependent elements in form and chemistry, such lineages may already be catalogued under other names, without anyone having asked where they came from.
+> **Compartmentalized-network hypothesis (working name).** In present-day natural settings, many compartments form: microgels, vesicles, coacervates and mineral pores. Some of them host multi-component reaction networks (A₁ + A₂ + … + A_N), and some of those networks are autocatalytic. Compartments fuse and divide, so a network's composition is passed on to the compartments that descend from it. Such a lineage can persist longer than passive carry-over of material would explain. Because it may resemble known aggregates, particles or host-dependent elements in form and chemistry, such lineages may already be catalogued under other names, without anyone having asked where they came from.
 
 It widens the twelve points of T-0001 in two directions:
 
-- **The network:** the unit that meets is a set of reactions among N species, not a pair. This repository's only reaction model is A + B → P (C-0001).
+- **The network:** the unit that meets is a set of reactions among N species A₁ … A_N, not a pair A + B. This repository's only reaction model is A + B → P (C-0001).
 - **The population:** many compartments, a wide range of conditions, and fusion and division over time.
 
 ## Five separately testable sub-claims
