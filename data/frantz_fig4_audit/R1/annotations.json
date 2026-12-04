@@ -1,0 +1,731 @@
+{
+  "schema": "frantz-annotations/1",
+  "reader": "R1",
+  "sources": [
+    {
+      "path": "page3-300dpi.png",
+      "sha256": "e3218eb3ceaf0f6855f10b9d8b5451a1abb5b3f294e13070d6c2984c354dfeb5"
+    },
+    {
+      "path": "figure4-crop.png",
+      "sha256": "03d531d931229638002fdb15cb4f8b69b820d4471a15f0397a7b886eaf3de5e1"
+    }
+  ],
+  "coordinate_system": "figure4-crop.png pixels, origin top left, x right y down",
+  "series": {
+    "0.5": "squares, 30 min aging",
+    "6": "circles, 6 h aging",
+    "12": "triangles, 12 h aging",
+    "24": "diamonds, 24 h aging"
+  },
+  "axes": {
+    "x": [
+      {
+        "value": "0",
+        "low": 345,
+        "high": 347
+      },
+      {
+        "value": "2",
+        "low": 504,
+        "high": 506
+      },
+      {
+        "value": "4",
+        "low": 663,
+        "high": 665
+      },
+      {
+        "value": "6",
+        "low": 822,
+        "high": 824
+      }
+    ],
+    "y": [
+      {
+        "value": "0.0",
+        "low": 49,
+        "high": 51
+      },
+      {
+        "value": "-0.5",
+        "low": 178,
+        "high": 180
+      },
+      {
+        "value": "-1.0",
+        "low": 306,
+        "high": 308
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "R1-001",
+      "series": [
+        "0.5",
+        "6",
+        "12",
+        "24"
+      ],
+      "x_low": 340,
+      "x_high": 394,
+      "y_low": 32,
+      "y_high": 86,
+      "status": "unreadable",
+      "notes": "Dense overprinted early-time region; count and individual assignments cannot be resolved. Bounds cover visible cluster approximately x=340\u2013394, y=32\u201386.",
+      "patch": "patches/R1-001.png"
+    },
+    {
+      "id": "R1-002",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 350,
+      "x_high": 368,
+      "y_low": 74,
+      "y_high": 92,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-002.png"
+    },
+    {
+      "id": "R1-003",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 354,
+      "x_high": 372,
+      "y_low": 100,
+      "y_high": 118,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-003.png"
+    },
+    {
+      "id": "R1-004",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 358,
+      "x_high": 376,
+      "y_low": 118,
+      "y_high": 136,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-004.png"
+    },
+    {
+      "id": "R1-005",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 362,
+      "x_high": 380,
+      "y_low": 146,
+      "y_high": 164,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-005.png"
+    },
+    {
+      "id": "R1-006",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 366,
+      "x_high": 384,
+      "y_low": 174,
+      "y_high": 192,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-006.png"
+    },
+    {
+      "id": "R1-007",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 377,
+      "x_high": 395,
+      "y_low": 275,
+      "y_high": 293,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-007.png"
+    },
+    {
+      "id": "R1-008",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 397,
+      "x_high": 415,
+      "y_low": 293,
+      "y_high": 311,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-008.png"
+    },
+    {
+      "id": "R1-009",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 457,
+      "x_high": 475,
+      "y_low": 328,
+      "y_high": 346,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-009.png"
+    },
+    {
+      "id": "R1-010",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 537,
+      "x_high": 555,
+      "y_low": 329,
+      "y_high": 347,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-010.png"
+    },
+    {
+      "id": "R1-011",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 575,
+      "x_high": 593,
+      "y_low": 387,
+      "y_high": 405,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-011.png"
+    },
+    {
+      "id": "R1-012",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 370,
+      "x_high": 388,
+      "y_low": 208,
+      "y_high": 226,
+      "status": "overlap",
+      "notes": "Square overlaps adjacent square; bounds include shared outline.",
+      "patch": "patches/R1-012.png"
+    },
+    {
+      "id": "R1-013",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 374,
+      "x_high": 392,
+      "y_low": 217,
+      "y_high": 235,
+      "status": "overlap",
+      "notes": "Square overlaps adjacent square; bounds include shared outline.",
+      "patch": "patches/R1-013.png"
+    },
+    {
+      "id": "R1-014",
+      "series": [
+        "6"
+      ],
+      "x_low": 397,
+      "x_high": 417,
+      "y_low": 85,
+      "y_high": 105,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-014.png"
+    },
+    {
+      "id": "R1-015",
+      "series": [
+        "6"
+      ],
+      "x_low": 416,
+      "x_high": 436,
+      "y_low": 105,
+      "y_high": 125,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-015.png"
+    },
+    {
+      "id": "R1-016",
+      "series": [
+        "6"
+      ],
+      "x_low": 436,
+      "x_high": 456,
+      "y_low": 129,
+      "y_high": 149,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-016.png"
+    },
+    {
+      "id": "R1-017",
+      "series": [
+        "6"
+      ],
+      "x_low": 456,
+      "x_high": 476,
+      "y_low": 170,
+      "y_high": 190,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-017.png"
+    },
+    {
+      "id": "R1-018",
+      "series": [
+        "6"
+      ],
+      "x_low": 476,
+      "x_high": 496,
+      "y_low": 172,
+      "y_high": 192,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-018.png"
+    },
+    {
+      "id": "R1-019",
+      "series": [
+        "6"
+      ],
+      "x_low": 496,
+      "x_high": 516,
+      "y_low": 207,
+      "y_high": 227,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-019.png"
+    },
+    {
+      "id": "R1-020",
+      "series": [
+        "6"
+      ],
+      "x_low": 536,
+      "x_high": 556,
+      "y_low": 240,
+      "y_high": 260,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-020.png"
+    },
+    {
+      "id": "R1-021",
+      "series": [
+        "6"
+      ],
+      "x_low": 575,
+      "x_high": 595,
+      "y_low": 251,
+      "y_high": 271,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-021.png"
+    },
+    {
+      "id": "R1-022",
+      "series": [
+        "6"
+      ],
+      "x_low": 615,
+      "x_high": 635,
+      "y_low": 256,
+      "y_high": 276,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-022.png"
+    },
+    {
+      "id": "R1-023",
+      "series": [
+        "6"
+      ],
+      "x_low": 655,
+      "x_high": 675,
+      "y_low": 270,
+      "y_high": 290,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-023.png"
+    },
+    {
+      "id": "R1-024",
+      "series": [
+        "6"
+      ],
+      "x_low": 695,
+      "x_high": 715,
+      "y_low": 296,
+      "y_high": 316,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-024.png"
+    },
+    {
+      "id": "R1-025",
+      "series": [
+        "6"
+      ],
+      "x_low": 734,
+      "x_high": 754,
+      "y_low": 292,
+      "y_high": 312,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-025.png"
+    },
+    {
+      "id": "R1-026",
+      "series": [
+        "6"
+      ],
+      "x_low": 774,
+      "x_high": 794,
+      "y_low": 316,
+      "y_high": 336,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-026.png"
+    },
+    {
+      "id": "R1-027",
+      "series": [
+        "6"
+      ],
+      "x_low": 813,
+      "x_high": 833,
+      "y_low": 329,
+      "y_high": 349,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-027.png"
+    },
+    {
+      "id": "R1-028",
+      "series": [
+        "12"
+      ],
+      "x_low": 397,
+      "x_high": 415,
+      "y_low": 66,
+      "y_high": 84,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-028.png"
+    },
+    {
+      "id": "R1-029",
+      "series": [
+        "12"
+      ],
+      "x_low": 457,
+      "x_high": 475,
+      "y_low": 103,
+      "y_high": 121,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-029.png"
+    },
+    {
+      "id": "R1-030",
+      "series": [
+        "12"
+      ],
+      "x_low": 497,
+      "x_high": 515,
+      "y_low": 132,
+      "y_high": 150,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-030.png"
+    },
+    {
+      "id": "R1-031",
+      "series": [
+        "12"
+      ],
+      "x_low": 537,
+      "x_high": 555,
+      "y_low": 152,
+      "y_high": 170,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-031.png"
+    },
+    {
+      "id": "R1-032",
+      "series": [
+        "12"
+      ],
+      "x_low": 576,
+      "x_high": 594,
+      "y_low": 183,
+      "y_high": 201,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-032.png"
+    },
+    {
+      "id": "R1-033",
+      "series": [
+        "12"
+      ],
+      "x_low": 616,
+      "x_high": 634,
+      "y_low": 192,
+      "y_high": 210,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-033.png"
+    },
+    {
+      "id": "R1-034",
+      "series": [
+        "12"
+      ],
+      "x_low": 656,
+      "x_high": 674,
+      "y_low": 196,
+      "y_high": 214,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-034.png"
+    },
+    {
+      "id": "R1-035",
+      "series": [
+        "12"
+      ],
+      "x_low": 696,
+      "x_high": 714,
+      "y_low": 216,
+      "y_high": 234,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-035.png"
+    },
+    {
+      "id": "R1-036",
+      "series": [
+        "12"
+      ],
+      "x_low": 735,
+      "x_high": 753,
+      "y_low": 224,
+      "y_high": 242,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-036.png"
+    },
+    {
+      "id": "R1-037",
+      "series": [
+        "12"
+      ],
+      "x_low": 775,
+      "x_high": 793,
+      "y_low": 228,
+      "y_high": 246,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-037.png"
+    },
+    {
+      "id": "R1-038",
+      "series": [
+        "12"
+      ],
+      "x_low": 814,
+      "x_high": 832,
+      "y_low": 238,
+      "y_high": 256,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-038.png"
+    },
+    {
+      "id": "R1-039",
+      "series": [
+        "12",
+        "24"
+      ],
+      "x_low": 415,
+      "x_high": 437,
+      "y_low": 69,
+      "y_high": 91,
+      "status": "overlap",
+      "notes": "Triangle and diamond outlines overlap; region includes both, individual extent uncertain; no unique assignment to centers is asserted.",
+      "patch": "patches/R1-039.png"
+    },
+    {
+      "id": "R1-040",
+      "series": [
+        "24"
+      ],
+      "x_low": 397,
+      "x_high": 415,
+      "y_low": 51,
+      "y_high": 69,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-040.png"
+    },
+    {
+      "id": "R1-041",
+      "series": [
+        "24"
+      ],
+      "x_low": 437,
+      "x_high": 455,
+      "y_low": 67,
+      "y_high": 85,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-041.png"
+    },
+    {
+      "id": "R1-042",
+      "series": [
+        "24"
+      ],
+      "x_low": 457,
+      "x_high": 475,
+      "y_low": 82,
+      "y_high": 100,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-042.png"
+    },
+    {
+      "id": "R1-043",
+      "series": [
+        "24"
+      ],
+      "x_low": 477,
+      "x_high": 495,
+      "y_low": 84,
+      "y_high": 102,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-043.png"
+    },
+    {
+      "id": "R1-044",
+      "series": [
+        "24"
+      ],
+      "x_low": 497,
+      "x_high": 515,
+      "y_low": 98,
+      "y_high": 116,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-044.png"
+    },
+    {
+      "id": "R1-045",
+      "series": [
+        "24"
+      ],
+      "x_low": 537,
+      "x_high": 555,
+      "y_low": 120,
+      "y_high": 138,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-045.png"
+    },
+    {
+      "id": "R1-046",
+      "series": [
+        "24"
+      ],
+      "x_low": 576,
+      "x_high": 594,
+      "y_low": 137,
+      "y_high": 155,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-046.png"
+    },
+    {
+      "id": "R1-047",
+      "series": [
+        "24"
+      ],
+      "x_low": 616,
+      "x_high": 634,
+      "y_low": 143,
+      "y_high": 161,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-047.png"
+    },
+    {
+      "id": "R1-048",
+      "series": [
+        "24"
+      ],
+      "x_low": 656,
+      "x_high": 674,
+      "y_low": 155,
+      "y_high": 173,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-048.png"
+    },
+    {
+      "id": "R1-049",
+      "series": [
+        "24"
+      ],
+      "x_low": 696,
+      "x_high": 714,
+      "y_low": 176,
+      "y_high": 194,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-049.png"
+    },
+    {
+      "id": "R1-050",
+      "series": [
+        "24"
+      ],
+      "x_low": 735,
+      "x_high": 753,
+      "y_low": 178,
+      "y_high": 196,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-050.png"
+    },
+    {
+      "id": "R1-051",
+      "series": [
+        "24"
+      ],
+      "x_low": 775,
+      "x_high": 793,
+      "y_low": 186,
+      "y_high": 204,
+      "status": "visible",
+      "notes": "Symbol outline with one-pixel margin.",
+      "patch": "patches/R1-051.png"
+    }
+  ]
+}

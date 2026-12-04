@@ -1,0 +1,99 @@
+{
+  "status": "needs_review",
+  "search_date": "2026-12-04",
+  "scope": [
+    "ACS publisher article record and DOI-specific supplement search",
+    "University of Illinois Granick group publication archive",
+    "public web-indexed searches for title, DOI, Figure 4 data, and repositories"
+  ],
+  "article": {
+    "title": "Exchange Kinetics of Adsorbed Polymer and the Achievement of Conformational Equilibrium",
+    "authors": [
+      "Peter Frantz",
+      "Steve Granick"
+    ],
+    "journal": "Macromolecules",
+    "volume": 27,
+    "issue": 9,
+    "pages": "2553-2558",
+    "year": 1994,
+    "doi": "10.1021/ma00087a025",
+    "publisher_record": "https://pubs.acs.org/doi/10.1021/ma00087a025",
+    "article_pdf_url": "https://groups.mrl.illinois.edu/granick/Publications/PDF%20files/1994/Granick%20group%20-%2061%20-%20exchange%20kinetics%20-%20ma00087a025.pdf"
+  },
+  "inputs": [
+    {
+      "file": "article.pdf",
+      "source_url": "https://groups.mrl.illinois.edu/granick/Publications/PDF%20files/1994/Granick%20group%20-%2061%20-%20exchange%20kinetics%20-%20ma00087a025.pdf",
+      "sha256": "ff0217183b5c7bb21aa446b2e80914ef9e57afc236d9b734fd7ebfdf7059a6c8",
+      "pages": 6,
+      "figure4_location": "PDF page 3; printed page 2555"
+    }
+  ],
+  "figure4_mapping": {
+    "association": "Explicit Figure 4 caption in article.pdf",
+    "series": {
+      "square": "30 min aging",
+      "circle": "6 h aging",
+      "triangle": "12 h aging",
+      "diamond": "24 h aging"
+    },
+    "x_axis": "Time after exchange, hours (linear)",
+    "y_axis": "Logarithmically plotted normalized surface excess of PS-h; normalized by pre-exchange surface excess",
+    "log_base": "not specified in caption/axis",
+    "qualifying_raw_numerical_candidate_found": false,
+    "candidate_reason": "Only the plotted article figure surfaced; its log base is unspecified. No dataset or table with Figure 4 point values surfaced in the bounded public search."
+  },
+  "artifacts": [
+    {
+      "file": "article.pdf",
+      "role": "archived primary article PDF",
+      "sha256": "ff0217183b5c7bb21aa446b2e80914ef9e57afc236d9b734fd7ebfdf7059a6c8"
+    },
+    {
+      "file": "page3-300dpi.png",
+      "role": "full PDF page 3 render at 300 dpi",
+      "dimensions_px": [
+        2566,
+        3340
+      ],
+      "sha256": "e3218eb3ceaf0f6855f10b9d8b5451a1abb5b3f294e13070d6c2984c354dfeb5"
+    },
+    {
+      "file": "figure4-crop.png",
+      "role": "Figure 4 graph and caption crop from page3-300dpi.png",
+      "crop_pixels": {
+        "x": 1300,
+        "y": 150,
+        "width": 1200,
+        "height": 760
+      },
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "03d531d931229638002fdb15cb4f8b69b820d4471a15f0397a7b886eaf3de5e1"
+    },
+    {
+      "file": "search-log.md",
+      "role": "queries, URLs, date, and candidate rationale"
+    }
+  ],
+  "render": {
+    "command": "pdftoppm -f 3 -l 3 -r 300 -png -singlefile article.pdf page3-300dpi",
+    "renderer": "Poppler pdftoppm 25.03.0",
+    "crop_command": "magick page3-300dpi.png -crop 1200x760+1300+150 +repage figure4-crop.png",
+    "crop_tool": "ImageMagick 7.1.1-43 Q16 x86_64"
+  },
+  "checks": {
+    "article_pdf_sha256_matches_expected": true,
+    "render_dimensions_verified": true,
+    "figure4_caption_and_axes_visually_inspected": true,
+    "search_log_written": true,
+    "full_caption_in_crop_verified": true
+  },
+  "unresolved": [
+    "No public raw numerical Figure 4 point data found within the stated search scope.",
+    "Figure 4 log base is not specified, preventing an assumption-free conversion from plotted ordinate to normalized surface excess."
+  ]
+}

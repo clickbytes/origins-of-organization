@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.5.0 (2026-12-04)
+
+- [neutral] Audit the Frantz–Granick Figure 4 raster without refitting the historical forecast. Preserve two independent reading procedures, source-coordinate uncertainty and immutable historical inputs. Seven of sixteen required intervals are finite; missing early-time intervals force `incomplete_source` rather than a reduced-denominator MAE. Retain the marker-level extraction discrepancy and keep T-0006/Q-0005 open.
+
 ## 0.4.0 (2026-12-04)
 
 - [neutral] Add anisotropic meshes and a low-Péclet centered advection option, with mesh and time refinement against an independently computed continuum reference. Record the synthetic shared-site order response and the laboratory measurements still missing for Q-0004 and Q-0006. The physical questions remain open.
