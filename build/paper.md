@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -32,15 +32,15 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0002](../claims/C-0002.md) | Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison | computation | computed | unknown | not compared |
 | [C-0003](../claims/C-0003.md) | The open-chamber transport inputs are uniform through depth | assumption | assumed | unknown | not compared |
 | [C-0004](../claims/C-0004.md) | Two tracer solvers agreed within 5.56e-16 µM on the finest grid while mesh refinement changed local concentrations by up to 0.06422 µM | computation | computed | unknown | not compared |
-| [C-0005](../claims/C-0005.md) | Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | computation | computed | unknown | not compared |
-| [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | computation | computed | new | not compared |
+| [C-0006](../claims/C-0006.md) | The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate | assumption | assumed | known | not compared |
 | [C-0007](../claims/C-0007.md) | Restarting the shared-site model from the same liquid and wall inventories preserves the response to the next feed | computation | computed | unknown | not compared |
 | [C-0008](../claims/C-0008.md) | Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark | computation | computed | unknown | not compared |
 | [C-0009](../claims/C-0009.md) | Preparation order changes fresh-A wall retention in the specified synthetic shared-site scenario | computation | computed | unknown | not compared |
 | [C-0010](../claims/C-0010.md) | Directional pulse-wash mesh refinement preserves finite-bin tracer observables | computation | computed | unknown | not compared |
-| [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | unknown | not compared |
+| [C-0011](../claims/C-0011.md) | Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable | computation | computed | new | not compared |
 | [C-0012](../claims/C-0012.md) | Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge | computation | computed | unknown | not compared |
-| [C-0013](../claims/C-0013.md) | Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid | computation | computed | unknown | not compared |
+| [C-0013](../claims/C-0013.md) | Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid | computation | computed | new | not compared |
 
 ## 3. What is open
 
@@ -52,3 +52,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
+| [Q-0007](../questions/Q-0007.md) | Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | open | data | For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`,… |

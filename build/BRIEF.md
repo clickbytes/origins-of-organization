@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 13: 2 assumed, 11 computed |
-| Questions | 4 open or proposed, of 6 |
+| Questions | 5 open or proposed, of 7 |
 | Decisions | 3 in force, 0 superseded |
-| Iterations | 6: 6 closed |
+| Iterations | 7: 7 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 5, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 8 neutral |
+| Open tasks | 6, of which 4 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 9 neutral |
 
 ## What has been overturned
 
@@ -44,6 +44,7 @@ Nothing yet.
 | [Q-0004](../questions/Q-0004.md) | Does exposure order change fresh uptake on a finite-capacity surface? | open | data | Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, clo… |
 | [Q-0005](../questions/Q-0005.md) | Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | open | data | Fit only the 30-minute, 6-hour and 12-hour preparation series of Frantz and Granick (1994), Figure 4. Before reading the 24-hour series, commit the source-to-signal mapping, fit parameters, observation times, error budg… |
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
+| [Q-0007](../questions/Q-0007.md) | Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | open | data | For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`,… |
 
 ## Iterations under way
 
@@ -58,6 +59,6 @@ None.
 
 ## Latest released changes
 
-**0.6.0 (2026-12-04)**
+**0.7.0 (2026-12-04)**
 
-- [neutral] Complete the bounded Q-0004 source qualification without finding an eligible empirical test, preserve the search limits and historical artifacts, and add an independently replayed measured-state analysis interface and synthetic sensitivity design. Identical states erase history-label differences; capacity gives the largest retention change within the fixed local grid. Keep the physical questions open, specify the missing measurements, and leave the verified-recipient data requests unsent.
+- [neutral] Consolidation: a logged novelty search set C-0006 `known` (single-rate exchange is Frantz and Granick's own description, and their aging result is against its age-independence), and C-0005, C-0011, C-0013 `new` within a bounded one-day search. Overturned: the prediction that most claims would be shown standard; eight stay `unknown` because their likely precedents were seen only as snippets (T-0011).

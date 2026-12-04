@@ -11,17 +11,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, released 2026-12-04.
+**Version 0.7.0**, released 2026-12-04.
 
 ## What is happening now
 
-- Last closed iteration: [I-0006](iterations/I-0006.md) Does exposure order change fresh uptake on a finite-capacity surface?
-  - Question: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
-  - Decision: Record only the synthetic computations as C-0012 and C-0013.
+- Last closed iteration: [I-0007](iterations/I-0007.md) Which computed claims of this repository restate published results, and which have no precedent in a recorded search?
+  - Question: [Q-0007](questions/Q-0007.md) Which computed claims of this repository restate published results, and which have no precedent in a recorded search?
+  - Decision: No claim's statement or status changes; four novelty values change and C-0006 cites S-0013.
   - Direction of its changes: neutral
-- Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
-  - Needs: data
-  - To be worked on the branch `version/0.7`
+- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
+  - Needs: author
+  - To be worked on the branch `version/0.8`
 
 ## What has been overturned
 
@@ -51,7 +51,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data |
+| data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>Q-0007 Which computed claims of this repository restate published results, and which have no precedent in a recorded search?<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data<br>T-0011 Read at abstract level the snippet hits of the I-0007 search and set novelty for the eight claims left unknown |
 | laboratory | T-0007 Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation<br>T-0008 Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0010 Decide whether to send the prepared adsorption-data availability requests |
 
@@ -59,13 +59,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.7.0 | 2026-12-04 | [I-0007](iterations/I-0007.md) | Q-0007 Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | No claim's statement or status changes; four novelty values change and C-0006 cites S-0013. | no | neutral | [v0.7.0](https://github.com/clickbytes/origins-of-organization/tree/v0.7.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-04 | [I-0006](iterations/I-0006.md) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface? | Record only the synthetic computations as C-0012 and C-0013. | no | neutral | [v0.6.0](https://github.com/clickbytes/origins-of-organization/tree/v0.6.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-04 | [I-0005](iterations/I-0005.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Record C-0011; keep T-0006 open because nine required intervals remain missing. | no | neutral | [v0.5.0](https://github.com/clickbytes/origins-of-organization/tree/v0.5.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-04 | [I-0004](iterations/I-0004.md) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface? | Record the conditional result as C-0009. | no | neutral | [v0.4.0](https://github.com/clickbytes/origins-of-organization/tree/v0.4.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.4.0) |
 | 0.3.1 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.1](https://github.com/clickbytes/origins-of-organization/tree/v0.3.1) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.1) |
-| 0.3.0 | 2026-12-04 | [I-0003](iterations/I-0003.md) | Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange? | Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound. | no | neutral | [v0.3.0](https://github.com/clickbytes/origins-of-organization/tree/v0.3.0) | [notes](https://github.com/clickbytes/origins-of-organization/releases/tag/v0.3.0) |
 
-The 5 newest of 7. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 8. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
