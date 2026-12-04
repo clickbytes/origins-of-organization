@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.7.0 (2026-12-04)
+
 - [neutral] Consolidation: a logged novelty search set C-0006 `known` (single-rate exchange is Frantz and Granick's own description, and their aging result is against its age-independence), and C-0005, C-0011, C-0013 `new` within a bounded one-day search. Overturned: the prediction that most claims would be shown standard; eight stay `unknown` because their likely precedents were seen only as snippets (T-0011).
 
 ## 0.6.0 (2026-12-04)
