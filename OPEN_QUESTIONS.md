@@ -10,12 +10,13 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
-## Q-0003 · Can two transport backends conserve and recover the same labelled pulse after washout?
+## Q-0004 · Does exposure order change fresh uptake on a finite-capacity surface?
 
-**Status:** open · **Needs:** data · [record](questions/Q-0003.md)
+**Status:** open · **Needs:** data · [record](questions/Q-0004.md)
 
-**What would close it.** Prespecify a balance tolerance for each label and an error tolerance on the washout curve. Compare the analytic well-mixed limit and a spatially resolved limit under two backends using a shared input. Record the first unsupported boundary condition or quantity if the same experiment cannot be expressed. The implementation is T-0003.
+**What would close it.** Fix site capacity, inlet histories, the observation time and an error budget before the runs. Compare A then B, B then A and simultaneous exposure under matched doses and final conditions. Test the no-binding limit, closed-system equilibrium and the surface plus fluid mass balance. Compare the order effect with numerical sensitivity.
 
 ## Settled
 
 - [Q-0002](questions/Q-0002.md) · Which observables survive reduction of a reactive volume to a plane? · answered by I-0001, C-0001
+- [Q-0003](questions/Q-0003.md) · Can two transport backends conserve and recover the same labelled pulse after washout? · answered by I-0002, C-0004

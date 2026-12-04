@@ -11,6 +11,8 @@ Whoever you are, a person or an agent, read this before changing anything. Why e
 3. Inspect `git status --short --branch` and compare it with what you were told. If the branch has moved, read the intervening commits before repeating work. Preserve other contributors' edits.
 4. Open only the records of the task in hand: `python research.py context ID` prints one record and what it rests on.
 
+For a simulation task, use the project [verify-simulation skill](.claude/skills/verify-simulation/SKILL.md) and its replay guide.
+
 ## The rule that matters most
 
 **When a new thread opens while something is unresolved, write the unresolved thing down before going further.** A thing owed is a task (`python research.py new task "TITLE"`); a fork in the thinking is a question. Record it even when it looks trivially resumable.

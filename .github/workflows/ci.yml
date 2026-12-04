@@ -70,3 +70,23 @@ jobs:
             build/paper.html
             build/paper.md
             build/BRIEF.md
+
+  pulse-wash:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: simulations/pulse-wash/requirements.txt
+      - name: Replay both open-chamber solvers and their observers
+        run: bash simulations/pulse-wash/replay.sh "$RUNNER_TEMP/chamber"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pulse-wash
+          path: |
+            ${{ runner.temp }}/chamber/comparison
+            ${{ runner.temp }}/chamber/images
