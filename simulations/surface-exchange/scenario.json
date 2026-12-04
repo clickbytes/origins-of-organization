@@ -1,0 +1,17 @@
+{
+  "volume_um3": 1000.0,
+  "flow_um3_s": 10.0,
+  "capacity_uM": 1.0,
+  "kon_A_uM_inv_s": 0.8,
+  "kon_B_uM_inv_s": 0.8,
+  "koff_A_s": 0.2,
+  "koff_B_s": 0.2,
+  "initial_uM": {"old_A": 1.0, "old_B": 0.0, "fresh_A": 0.0},
+  "initial_wall_uM": {"old_A": 0.0, "old_B": 0.0, "fresh_A": 0.0},
+  "inlet": [
+    {"until_s": 2.0, "old_A": 0.0, "old_B": 0.0, "fresh_A": 1.0},
+    {"until_s": 10.0, "old_A": 0.0, "old_B": 0.0, "fresh_A": 0.0}
+  ],
+  "observations_s": [0.0, 2.0, 5.0, 10.0],
+  "max_dt_s": 0.05
+}
