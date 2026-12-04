@@ -1,0 +1,747 @@
+{
+  "schema": "frantz-annotations/1",
+  "reader": "R2",
+  "sources": [
+    {
+      "path": "page3-300dpi.png",
+      "sha256": "e3218eb3ceaf0f6855f10b9d8b5451a1abb5b3f294e13070d6c2984c354dfeb5"
+    },
+    {
+      "path": "figure4-crop.png",
+      "sha256": "03d531d931229638002fdb15cb4f8b69b820d4471a15f0397a7b886eaf3de5e1"
+    }
+  ],
+  "coordinate_system": "figure4-crop.png pixels, origin top left, x right y down",
+  "series": {
+    "0.5": "square, 30-min aging",
+    "6": "circle, 6-h aging",
+    "12": "triangle, 12-h aging",
+    "24": "diamond, 24-h aging"
+  },
+  "axes": {
+    "x": [
+      {
+        "value": "0",
+        "low": 346,
+        "high": 348
+      },
+      {
+        "value": "2",
+        "low": 505,
+        "high": 507
+      },
+      {
+        "value": "4",
+        "low": 664,
+        "high": 666
+      },
+      {
+        "value": "6",
+        "low": 822,
+        "high": 824
+      }
+    ],
+    "y": [
+      {
+        "value": "0.0",
+        "low": 50,
+        "high": 52
+      },
+      {
+        "value": "-0.5",
+        "low": 178,
+        "high": 180
+      },
+      {
+        "value": "-1.0",
+        "low": 305,
+        "high": 307
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "R2-001",
+      "series": [
+        "0.5",
+        "6",
+        "12",
+        "24"
+      ],
+      "x_low": 339,
+      "x_high": 399,
+      "y_low": 34,
+      "y_high": 81,
+      "status": "unreadable",
+      "notes": "Dense overprinted early-time region; count and assignments cannot be resolved. Extent also touches the zero-axis vicinity. No individual points inferred.",
+      "patch": "patches/R2-001.png"
+    },
+    {
+      "id": "R2-002",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 351,
+      "x_high": 367,
+      "y_low": 76,
+      "y_high": 92,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-002.png"
+    },
+    {
+      "id": "R2-003",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 355,
+      "x_high": 371,
+      "y_low": 101,
+      "y_high": 117,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-003.png"
+    },
+    {
+      "id": "R2-004",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 359,
+      "x_high": 375,
+      "y_low": 119,
+      "y_high": 135,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-004.png"
+    },
+    {
+      "id": "R2-005",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 363,
+      "x_high": 379,
+      "y_low": 147,
+      "y_high": 163,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-005.png"
+    },
+    {
+      "id": "R2-006",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 367,
+      "x_high": 383,
+      "y_low": 175,
+      "y_high": 191,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-006.png"
+    },
+    {
+      "id": "R2-007",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 371,
+      "x_high": 387,
+      "y_low": 209,
+      "y_high": 225,
+      "status": "overlap",
+      "notes": "Adjacent outlines overlap; shape assignment is uncertain.",
+      "patch": "patches/R2-007.png"
+    },
+    {
+      "id": "R2-008",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 375,
+      "x_high": 391,
+      "y_low": 219,
+      "y_high": 235,
+      "status": "overlap",
+      "notes": "Adjacent outlines overlap; shape assignment is uncertain.",
+      "patch": "patches/R2-008.png"
+    },
+    {
+      "id": "R2-009",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 378,
+      "x_high": 394,
+      "y_low": 276,
+      "y_high": 292,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-009.png"
+    },
+    {
+      "id": "R2-010",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 398,
+      "x_high": 414,
+      "y_low": 294,
+      "y_high": 310,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-010.png"
+    },
+    {
+      "id": "R2-011",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 458,
+      "x_high": 474,
+      "y_low": 329,
+      "y_high": 345,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-011.png"
+    },
+    {
+      "id": "R2-012",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 538,
+      "x_high": 554,
+      "y_low": 330,
+      "y_high": 346,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-012.png"
+    },
+    {
+      "id": "R2-013",
+      "series": [
+        "0.5"
+      ],
+      "x_low": 577,
+      "x_high": 593,
+      "y_low": 388,
+      "y_high": 404,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-013.png"
+    },
+    {
+      "id": "R2-014",
+      "series": [
+        "6"
+      ],
+      "x_low": 398,
+      "x_high": 416,
+      "y_low": 86,
+      "y_high": 104,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-014.png"
+    },
+    {
+      "id": "R2-015",
+      "series": [
+        "6"
+      ],
+      "x_low": 418,
+      "x_high": 436,
+      "y_low": 106,
+      "y_high": 124,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-015.png"
+    },
+    {
+      "id": "R2-016",
+      "series": [
+        "6"
+      ],
+      "x_low": 438,
+      "x_high": 456,
+      "y_low": 130,
+      "y_high": 148,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-016.png"
+    },
+    {
+      "id": "R2-017",
+      "series": [
+        "6"
+      ],
+      "x_low": 457,
+      "x_high": 475,
+      "y_low": 171,
+      "y_high": 189,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-017.png"
+    },
+    {
+      "id": "R2-018",
+      "series": [
+        "6"
+      ],
+      "x_low": 477,
+      "x_high": 495,
+      "y_low": 173,
+      "y_high": 191,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-018.png"
+    },
+    {
+      "id": "R2-019",
+      "series": [
+        "6"
+      ],
+      "x_low": 497,
+      "x_high": 515,
+      "y_low": 208,
+      "y_high": 226,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-019.png"
+    },
+    {
+      "id": "R2-020",
+      "series": [
+        "6"
+      ],
+      "x_low": 537,
+      "x_high": 555,
+      "y_low": 241,
+      "y_high": 259,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-020.png"
+    },
+    {
+      "id": "R2-021",
+      "series": [
+        "6"
+      ],
+      "x_low": 576,
+      "x_high": 594,
+      "y_low": 252,
+      "y_high": 270,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-021.png"
+    },
+    {
+      "id": "R2-022",
+      "series": [
+        "6"
+      ],
+      "x_low": 616,
+      "x_high": 634,
+      "y_low": 257,
+      "y_high": 275,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-022.png"
+    },
+    {
+      "id": "R2-023",
+      "series": [
+        "6"
+      ],
+      "x_low": 656,
+      "x_high": 674,
+      "y_low": 271,
+      "y_high": 289,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-023.png"
+    },
+    {
+      "id": "R2-024",
+      "series": [
+        "6"
+      ],
+      "x_low": 696,
+      "x_high": 714,
+      "y_low": 297,
+      "y_high": 315,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-024.png"
+    },
+    {
+      "id": "R2-025",
+      "series": [
+        "6"
+      ],
+      "x_low": 734,
+      "x_high": 752,
+      "y_low": 293,
+      "y_high": 311,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-025.png"
+    },
+    {
+      "id": "R2-026",
+      "series": [
+        "6"
+      ],
+      "x_low": 774,
+      "x_high": 792,
+      "y_low": 317,
+      "y_high": 335,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-026.png"
+    },
+    {
+      "id": "R2-027",
+      "series": [
+        "6"
+      ],
+      "x_low": 814,
+      "x_high": 832,
+      "y_low": 330,
+      "y_high": 348,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-027.png"
+    },
+    {
+      "id": "R2-028",
+      "series": [
+        "12",
+        "24"
+      ],
+      "x_low": 398,
+      "x_high": 414,
+      "y_low": 67,
+      "y_high": 83,
+      "status": "overlap",
+      "notes": "Adjacent outlines overlap; shape assignment is uncertain.",
+      "patch": "patches/R2-028.png"
+    },
+    {
+      "id": "R2-029",
+      "series": [
+        "12",
+        "24"
+      ],
+      "x_low": 419,
+      "x_high": 435,
+      "y_low": 78,
+      "y_high": 94,
+      "status": "overlap",
+      "notes": "Adjacent outlines overlap; shape assignment is uncertain.",
+      "patch": "patches/R2-029.png"
+    },
+    {
+      "id": "R2-030",
+      "series": [
+        "12"
+      ],
+      "x_low": 458,
+      "x_high": 474,
+      "y_low": 103,
+      "y_high": 119,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-030.png"
+    },
+    {
+      "id": "R2-031",
+      "series": [
+        "12"
+      ],
+      "x_low": 498,
+      "x_high": 514,
+      "y_low": 132,
+      "y_high": 148,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-031.png"
+    },
+    {
+      "id": "R2-032",
+      "series": [
+        "12"
+      ],
+      "x_low": 538,
+      "x_high": 554,
+      "y_low": 153,
+      "y_high": 169,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-032.png"
+    },
+    {
+      "id": "R2-033",
+      "series": [
+        "12"
+      ],
+      "x_low": 577,
+      "x_high": 593,
+      "y_low": 184,
+      "y_high": 200,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-033.png"
+    },
+    {
+      "id": "R2-034",
+      "series": [
+        "12"
+      ],
+      "x_low": 617,
+      "x_high": 633,
+      "y_low": 193,
+      "y_high": 209,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-034.png"
+    },
+    {
+      "id": "R2-035",
+      "series": [
+        "12"
+      ],
+      "x_low": 657,
+      "x_high": 673,
+      "y_low": 197,
+      "y_high": 213,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-035.png"
+    },
+    {
+      "id": "R2-036",
+      "series": [
+        "12"
+      ],
+      "x_low": 697,
+      "x_high": 713,
+      "y_low": 217,
+      "y_high": 233,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-036.png"
+    },
+    {
+      "id": "R2-037",
+      "series": [
+        "12"
+      ],
+      "x_low": 735,
+      "x_high": 751,
+      "y_low": 225,
+      "y_high": 241,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-037.png"
+    },
+    {
+      "id": "R2-038",
+      "series": [
+        "12"
+      ],
+      "x_low": 775,
+      "x_high": 791,
+      "y_low": 229,
+      "y_high": 245,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-038.png"
+    },
+    {
+      "id": "R2-039",
+      "series": [
+        "12"
+      ],
+      "x_low": 815,
+      "x_high": 831,
+      "y_low": 239,
+      "y_high": 255,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-039.png"
+    },
+    {
+      "id": "R2-040",
+      "series": [
+        "12",
+        "24"
+      ],
+      "x_low": 397,
+      "x_high": 415,
+      "y_low": 52,
+      "y_high": 68,
+      "status": "overlap",
+      "notes": "Adjacent outlines overlap; shape assignment is uncertain.",
+      "patch": "patches/R2-040.png"
+    },
+    {
+      "id": "R2-041",
+      "series": [
+        "12",
+        "24"
+      ],
+      "x_low": 418,
+      "x_high": 436,
+      "y_low": 66,
+      "y_high": 82,
+      "status": "overlap",
+      "notes": "Adjacent outlines overlap; shape assignment is uncertain.",
+      "patch": "patches/R2-041.png"
+    },
+    {
+      "id": "R2-042",
+      "series": [
+        "24"
+      ],
+      "x_low": 437,
+      "x_high": 455,
+      "y_low": 68,
+      "y_high": 84,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-042.png"
+    },
+    {
+      "id": "R2-043",
+      "series": [
+        "24"
+      ],
+      "x_low": 457,
+      "x_high": 475,
+      "y_low": 83,
+      "y_high": 99,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-043.png"
+    },
+    {
+      "id": "R2-044",
+      "series": [
+        "24"
+      ],
+      "x_low": 477,
+      "x_high": 495,
+      "y_low": 85,
+      "y_high": 101,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-044.png"
+    },
+    {
+      "id": "R2-045",
+      "series": [
+        "24"
+      ],
+      "x_low": 497,
+      "x_high": 515,
+      "y_low": 99,
+      "y_high": 115,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-045.png"
+    },
+    {
+      "id": "R2-046",
+      "series": [
+        "24"
+      ],
+      "x_low": 537,
+      "x_high": 555,
+      "y_low": 121,
+      "y_high": 137,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-046.png"
+    },
+    {
+      "id": "R2-047",
+      "series": [
+        "24"
+      ],
+      "x_low": 576,
+      "x_high": 594,
+      "y_low": 138,
+      "y_high": 154,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-047.png"
+    },
+    {
+      "id": "R2-048",
+      "series": [
+        "24"
+      ],
+      "x_low": 616,
+      "x_high": 634,
+      "y_low": 144,
+      "y_high": 160,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-048.png"
+    },
+    {
+      "id": "R2-049",
+      "series": [
+        "24"
+      ],
+      "x_low": 656,
+      "x_high": 674,
+      "y_low": 156,
+      "y_high": 172,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-049.png"
+    },
+    {
+      "id": "R2-050",
+      "series": [
+        "24"
+      ],
+      "x_low": 696,
+      "x_high": 714,
+      "y_low": 178,
+      "y_high": 194,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-050.png"
+    },
+    {
+      "id": "R2-051",
+      "series": [
+        "24"
+      ],
+      "x_low": 734,
+      "x_high": 752,
+      "y_low": 179,
+      "y_high": 195,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-051.png"
+    },
+    {
+      "id": "R2-052",
+      "series": [
+        "24"
+      ],
+      "x_low": 774,
+      "x_high": 792,
+      "y_low": 187,
+      "y_high": 203,
+      "status": "visible",
+      "notes": "Bounds enclose visible outline with approximately one-pixel margin; dotted guide may touch outline.",
+      "patch": "patches/R2-052.png"
+    }
+  ]
+}
