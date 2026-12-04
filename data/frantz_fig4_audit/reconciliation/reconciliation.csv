@@ -1,0 +1,59 @@
+kind,reader1,reader2,accepted,resolution,evidence
+axis x,0: 345..347,0: 346..348,345..348,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+axis x,2: 504..506,2: 505..507,504..507,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+axis x,4: 663..665,4: 664..666,663..666,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+axis x,6: 822..824,6: 822..824,822..824,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+axis y,0.0: 49..51,0.0: 50..52,49..52,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+axis y,-0.5: 178..180,-0.5: 178..180,178..180,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+axis y,-1.0: 306..308,-1.0: 305..307,305..308,union of labeled tick intervals; small pixel shift retained,../source/figure4-crop.png
+marker,"R1-001 0.5,6,12,24 unreadable [340,394,32,86]","R2-001 0.5,6,12,24 unreadable [339,399,34,81]","V-001 0.5,6,12,24 unreadable [339,399,32,86]",union; retain uncertain assignments,../R1/patches/R1-001.png; ../R2/patches/R2-001.png
+marker,"R1-002 0.5 visible [350,368,74,92]","R2-002 0.5 visible [351,367,76,92]","V-002 0.5 visible [350,368,74,92]",union; boundary union; no variant rejected,../R1/patches/R1-002.png; ../R2/patches/R2-002.png
+marker,"R1-003 0.5 visible [354,372,100,118]","R2-003 0.5 visible [355,371,101,117]","V-003 0.5 visible [354,372,100,118]",union; boundary union; no variant rejected,../R1/patches/R1-003.png; ../R2/patches/R2-003.png
+marker,"R1-004 0.5 visible [358,376,118,136]","R2-004 0.5 visible [359,375,119,135]","V-004 0.5 visible [358,376,118,136]",union; boundary union; no variant rejected,../R1/patches/R1-004.png; ../R2/patches/R2-004.png
+marker,"R1-005 0.5 visible [362,380,146,164]","R2-005 0.5 visible [363,379,147,163]","V-005 0.5 visible [362,380,146,164]",union; boundary union; no variant rejected,../R1/patches/R1-005.png; ../R2/patches/R2-005.png
+marker,"R1-006 0.5 visible [366,384,174,192]","R2-006 0.5 visible [367,383,175,191]","V-006 0.5 visible [366,384,174,192]",union; boundary union; no variant rejected,../R1/patches/R1-006.png; ../R2/patches/R2-006.png
+marker,"R1-007 0.5 visible [377,395,275,293]","R2-009 0.5 visible [378,394,276,292]","V-007 0.5 visible [377,395,275,293]",union; boundary union; no variant rejected,../R1/patches/R1-007.png; ../R2/patches/R2-009.png
+marker,"R1-008 0.5 visible [397,415,293,311]","R2-010 0.5 visible [398,414,294,310]","V-008 0.5 visible [397,415,293,311]",union; boundary union; no variant rejected,../R1/patches/R1-008.png; ../R2/patches/R2-010.png
+marker,"R1-009 0.5 visible [457,475,328,346]","R2-011 0.5 visible [458,474,329,345]","V-009 0.5 visible [457,475,328,346]",union; boundary union; no variant rejected,../R1/patches/R1-009.png; ../R2/patches/R2-011.png
+marker,"R1-010 0.5 visible [537,555,329,347]","R2-012 0.5 visible [538,554,330,346]","V-010 0.5 visible [537,555,329,347]",union; boundary union; no variant rejected,../R1/patches/R1-010.png; ../R2/patches/R2-012.png
+marker,"R1-011 0.5 visible [575,593,387,405]","R2-013 0.5 visible [577,593,388,404]","V-011 0.5 visible [575,593,387,405]",union; boundary union; no variant rejected,../R1/patches/R1-011.png; ../R2/patches/R2-013.png
+marker,"R1-012 0.5 overlap [370,388,208,226]","R2-007 0.5 overlap [371,387,209,225]","V-012 0.5 overlap [370,388,208,226]",union; retain uncertain assignments,../R1/patches/R1-012.png; ../R2/patches/R2-007.png
+marker,"R1-013 0.5 overlap [374,392,217,235]","R2-008 0.5 overlap [375,391,219,235]","V-013 0.5 overlap [374,392,217,235]",union; retain uncertain assignments,../R1/patches/R1-013.png; ../R2/patches/R2-008.png
+marker,"R1-014 6 visible [397,417,85,105]","R2-014 6 visible [398,416,86,104]","V-014 6 visible [397,417,85,105]",union; boundary union; no variant rejected,../R1/patches/R1-014.png; ../R2/patches/R2-014.png
+marker,"R1-015 6 visible [416,436,105,125]","R2-015 6 visible [418,436,106,124]","V-015 6 visible [416,436,105,125]",union; boundary union; no variant rejected,../R1/patches/R1-015.png; ../R2/patches/R2-015.png
+marker,"R1-016 6 visible [436,456,129,149]","R2-016 6 visible [438,456,130,148]","V-016 6 visible [436,456,129,149]",union; boundary union; no variant rejected,../R1/patches/R1-016.png; ../R2/patches/R2-016.png
+marker,"R1-017 6 visible [456,476,170,190]","R2-017 6 visible [457,475,171,189]","V-017 6 visible [456,476,170,190]",union; boundary union; no variant rejected,../R1/patches/R1-017.png; ../R2/patches/R2-017.png
+marker,"R1-018 6 visible [476,496,172,192]","R2-018 6 visible [477,495,173,191]","V-018 6 visible [476,496,172,192]",union; boundary union; no variant rejected,../R1/patches/R1-018.png; ../R2/patches/R2-018.png
+marker,"R1-019 6 visible [496,516,207,227]","R2-019 6 visible [497,515,208,226]","V-019 6 visible [496,516,207,227]",union; boundary union; no variant rejected,../R1/patches/R1-019.png; ../R2/patches/R2-019.png
+marker,"R1-020 6 visible [536,556,240,260]","R2-020 6 visible [537,555,241,259]","V-020 6 visible [536,556,240,260]",union; boundary union; no variant rejected,../R1/patches/R1-020.png; ../R2/patches/R2-020.png
+marker,"R1-021 6 visible [575,595,251,271]","R2-021 6 visible [576,594,252,270]","V-021 6 visible [575,595,251,271]",union; boundary union; no variant rejected,../R1/patches/R1-021.png; ../R2/patches/R2-021.png
+marker,"R1-022 6 visible [615,635,256,276]","R2-022 6 visible [616,634,257,275]","V-022 6 visible [615,635,256,276]",union; boundary union; no variant rejected,../R1/patches/R1-022.png; ../R2/patches/R2-022.png
+marker,"R1-023 6 visible [655,675,270,290]","R2-023 6 visible [656,674,271,289]","V-023 6 visible [655,675,270,290]",union; boundary union; no variant rejected,../R1/patches/R1-023.png; ../R2/patches/R2-023.png
+marker,"R1-024 6 visible [695,715,296,316]","R2-024 6 visible [696,714,297,315]","V-024 6 visible [695,715,296,316]",union; boundary union; no variant rejected,../R1/patches/R1-024.png; ../R2/patches/R2-024.png
+marker,"R1-025 6 visible [734,754,292,312]","R2-025 6 visible [734,752,293,311]","V-025 6 visible [734,754,292,312]",union; boundary union; no variant rejected,../R1/patches/R1-025.png; ../R2/patches/R2-025.png
+marker,"R1-026 6 visible [774,794,316,336]","R2-026 6 visible [774,792,317,335]","V-026 6 visible [774,794,316,336]",union; boundary union; no variant rejected,../R1/patches/R1-026.png; ../R2/patches/R2-026.png
+marker,"R1-027 6 visible [813,833,329,349]","R2-027 6 visible [814,832,330,348]","V-027 6 visible [813,833,329,349]",union; boundary union; no variant rejected,../R1/patches/R1-027.png; ../R2/patches/R2-027.png
+marker,"R1-028 12 visible [397,415,66,84]","R2-028 12,24 overlap [398,414,67,83]","V-028 12,24 overlap [397,415,66,84]",union; retain uncertain assignments,../R1/patches/R1-028.png; ../R2/patches/R2-028.png
+marker,"R1-029 12 visible [457,475,103,121]","R2-030 12 visible [458,474,103,119]","V-029 12 visible [457,475,103,121]",union; boundary union; no variant rejected,../R1/patches/R1-029.png; ../R2/patches/R2-030.png
+marker,"R1-030 12 visible [497,515,132,150]","R2-031 12 visible [498,514,132,148]","V-030 12 visible [497,515,132,150]",union; boundary union; no variant rejected,../R1/patches/R1-030.png; ../R2/patches/R2-031.png
+marker,"R1-031 12 visible [537,555,152,170]","R2-032 12 visible [538,554,153,169]","V-031 12 visible [537,555,152,170]",union; boundary union; no variant rejected,../R1/patches/R1-031.png; ../R2/patches/R2-032.png
+marker,"R1-032 12 visible [576,594,183,201]","R2-033 12 visible [577,593,184,200]","V-032 12 visible [576,594,183,201]",union; boundary union; no variant rejected,../R1/patches/R1-032.png; ../R2/patches/R2-033.png
+marker,"R1-033 12 visible [616,634,192,210]","R2-034 12 visible [617,633,193,209]","V-033 12 visible [616,634,192,210]",union; boundary union; no variant rejected,../R1/patches/R1-033.png; ../R2/patches/R2-034.png
+marker,"R1-034 12 visible [656,674,196,214]","R2-035 12 visible [657,673,197,213]","V-034 12 visible [656,674,196,214]",union; boundary union; no variant rejected,../R1/patches/R1-034.png; ../R2/patches/R2-035.png
+marker,"R1-035 12 visible [696,714,216,234]","R2-036 12 visible [697,713,217,233]","V-035 12 visible [696,714,216,234]",union; boundary union; no variant rejected,../R1/patches/R1-035.png; ../R2/patches/R2-036.png
+marker,"R1-036 12 visible [735,753,224,242]","R2-037 12 visible [735,751,225,241]","V-036 12 visible [735,753,224,242]",union; boundary union; no variant rejected,../R1/patches/R1-036.png; ../R2/patches/R2-037.png
+marker,"R1-037 12 visible [775,793,228,246]","R2-038 12 visible [775,791,229,245]","V-037 12 visible [775,793,228,246]",union; boundary union; no variant rejected,../R1/patches/R1-037.png; ../R2/patches/R2-038.png
+marker,"R1-038 12 visible [814,832,238,256]","R2-039 12 visible [815,831,239,255]","V-038 12 visible [814,832,238,256]",union; boundary union; no variant rejected,../R1/patches/R1-038.png; ../R2/patches/R2-039.png
+marker,"R1-039 12,24 overlap [415,437,69,91]","R2-029 12,24 overlap [419,435,78,94]; R2-041 12,24 overlap [418,436,66,82]","V-039 12,24 overlap [415,437,66,94]","union; contact unresolved; one region, not a counted observation",../R1/patches/R1-039.png; ../R2/patches/R2-029.png; ../R2/patches/R2-041.png
+marker,"R1-040 24 visible [397,415,51,69]","R2-040 12,24 overlap [397,415,52,68]","V-040 24,12 overlap [397,415,51,69]",union; retain uncertain assignments,../R1/patches/R1-040.png; ../R2/patches/R2-040.png
+marker,"R1-041 24 visible [437,455,67,85]","R2-042 24 visible [437,455,68,84]","V-041 24 visible [437,455,67,85]",union; boundary union; no variant rejected,../R1/patches/R1-041.png; ../R2/patches/R2-042.png
+marker,"R1-042 24 visible [457,475,82,100]","R2-043 24 visible [457,475,83,99]","V-042 24 visible [457,475,82,100]",union; boundary union; no variant rejected,../R1/patches/R1-042.png; ../R2/patches/R2-043.png
+marker,"R1-043 24 visible [477,495,84,102]","R2-044 24 visible [477,495,85,101]","V-043 24 visible [477,495,84,102]",union; boundary union; no variant rejected,../R1/patches/R1-043.png; ../R2/patches/R2-044.png
+marker,"R1-044 24 visible [497,515,98,116]","R2-045 24 visible [497,515,99,115]","V-044 24 visible [497,515,98,116]",union; boundary union; no variant rejected,../R1/patches/R1-044.png; ../R2/patches/R2-045.png
+marker,"R1-045 24 visible [537,555,120,138]","R2-046 24 visible [537,555,121,137]","V-045 24 visible [537,555,120,138]",union; boundary union; no variant rejected,../R1/patches/R1-045.png; ../R2/patches/R2-046.png
+marker,"R1-046 24 visible [576,594,137,155]","R2-047 24 visible [576,594,138,154]","V-046 24 visible [576,594,137,155]",union; boundary union; no variant rejected,../R1/patches/R1-046.png; ../R2/patches/R2-047.png
+marker,"R1-047 24 visible [616,634,143,161]","R2-048 24 visible [616,634,144,160]","V-047 24 visible [616,634,143,161]",union; boundary union; no variant rejected,../R1/patches/R1-047.png; ../R2/patches/R2-048.png
+marker,"R1-048 24 visible [656,674,155,173]","R2-049 24 visible [656,674,156,172]","V-048 24 visible [656,674,155,173]",union; boundary union; no variant rejected,../R1/patches/R1-048.png; ../R2/patches/R2-049.png
+marker,"R1-049 24 visible [696,714,176,194]","R2-050 24 visible [696,714,178,194]","V-049 24 visible [696,714,176,194]",union; boundary union; no variant rejected,../R1/patches/R1-049.png; ../R2/patches/R2-050.png
+marker,"R1-050 24 visible [735,753,178,196]","R2-051 24 visible [734,752,179,195]","V-050 24 visible [734,753,178,196]",union; boundary union; no variant rejected,../R1/patches/R1-050.png; ../R2/patches/R2-051.png
+marker,"R1-051 24 visible [775,793,186,204]","R2-052 24 visible [774,792,187,203]","V-051 24 visible [774,793,186,204]",union; boundary union; no variant rejected,../R1/patches/R1-051.png; ../R2/patches/R2-052.png

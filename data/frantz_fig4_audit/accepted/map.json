@@ -1,0 +1,9 @@
+{
+  "schema": "frantz-fig4-map/1",
+  "reading": "data/frantz_fig4_audit/reconciliation/accepted-annotations.json",
+  "rows": 16,
+  "axis_orientation": {
+    "x": "increases rightward",
+    "y": "increases upward; pixel y downward"
+  }
+}
