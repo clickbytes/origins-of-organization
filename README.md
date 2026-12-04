@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.7.0**, released 2026-12-04.
+**Version 0.8.0**, in progress, draft: this is not a release. The last released version is 0.7.0, on 2026-12-04.
 
 ## What is happening now
 
@@ -19,9 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0007](questions/Q-0007.md) Which computed claims of this repository restate published results, and which have no precedent in a recorded search?
   - Decision: No claim's statement or status changes; four novelty values change and C-0006 cites S-0013.
   - Direction of its changes: neutral
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
-  - To be worked on the branch `version/0.8`
+- Under way: [I-0008](iterations/I-0008.md) What is the hypothesis, stated so that an observation could refute it? · running · on the branch `version/0.8`
+- Recommended next: [Q-0004](questions/Q-0004.md) Does exposure order change fresh uptake on a finite-capacity surface?
+  - Needs: data
+  - To be worked on the branch `version/0.9`
 
 ## What has been overturned
 
