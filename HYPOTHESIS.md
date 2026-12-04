@@ -8,15 +8,22 @@ This file holds the current formulation and nothing else: no number that a recor
 
 ## Statement
 
-Adopted by D-0007 (4 December 2026), in part.
+Adopted by D-0007 (4 December 2026), in part; revised on review before release (5 December 2026).
 
-In present-day natural settings, compartments such as microgels, vesicles, coacervates and mineral pores host networks of many interacting species. The programme proposes two working conjectures and one of method:
+Natural compartments such as microgels, vesicles, coacervates and mineral pores can hold many chemical species at once; whether these interact as networks is part of H1. Two senses of a new start are kept apart, in the words of the shared vocabulary (D-0006):
 
-- **H1.** In some natural compartments, such networks become autocatalytic.
-- **H2.** When compartments fuse and divide, the composition of such a network is passed on to descendant compartments better than the same material moved passively would be.
-- **H5.** A lineage of this kind can be told apart from a lineage of living cells, from abiotic look-alikes and from passive carry-over, by a stated twin vector and its rivals.
+- **Sense A**: `new:to-nature` with non-biological `origin:provenance`, that is, nothing in the system was made by a living thing.
+- **Sense B**: `new:unit-from-existing`, "a new unit of propagation formed from pre-existing, possibly biological, material". (`new:unit-from-existing` is a sense of *new*, not of *origin*.)
 
-Each conjecture names the sense of *origin* it reaches: `origin:chemical`, with no material made by living things, or `new:unit-from-existing`, a new unit from pre-existing and possibly biological material. A result in the second sense does not count for the first. The wider [compartmentalized-network scenario](docs/COMPARTMENT_NETWORKS.md) keeps H3, H4 and H6 as directions of search, outside this formulation.
+A result in sense B does not count for sense A.
+
+The working conjectures:
+
+- **H1** [senses A and B]. In some natural compartments, such networks become autocatalytic.
+- **H2** [senses A and B, stated separately]. When compartments fuse and divide, the composition of such a network is passed on to descendant compartments better than the same material moved passively would be. H2 is adopted at risk: the carry-over and heredity tests of Project LIFE so far came out against it.
+- **H5** [method; sense-neutral]. A lineage of this kind is proposed to be distinguishable from a lineage of living cells, from abiotic look-alikes and from passive carry-over, by a stated twin vector and its rivals.
+
+The wider [compartmentalized-network scenario](docs/COMPARTMENT_NETWORKS.md) keeps H3, H4 and H6 as directions of search, outside this formulation. Its H1 wording ("arise spontaneously") is narrowed here to "become autocatalytic". Where the scenario's lists of what would end a conjecture differ from the section below, the section below governs.
 
 ## What is assumed
 
@@ -31,12 +38,14 @@ Each assumption is a claim of type `assumption` with status `assumed`, kept apar
 
 The observations that would end the hypothesis, as distinct from the ones that would end a single claim. Written before the results they concern, dated, and never reworded after a result without a decision saying so.
 
-Written 4 December 2026, before any result:
+Written 4 December 2026, before any result; revised on review on 5 December 2026, before any result. Each criterion names its route beyond a human window of observation, as D-0005 requires.
 
-1. **H1 ends**, in a given sense of origin, if every autocatalytic network found in a natural compartment traces its inputs to something a living thing made (for `origin:chemical`), or if none is found where a calibrated search could have found one (for both senses).
-2. **H2 ends** if, after optical error and transfer variability are calibrated, descendant compartments in an independent series do not exceed the passive-transfer and site null; and, by computation, if no region of physically sensible parameters lets a network in a lineage compartment exceed that null (Q-0008).
-3. **H5 ends** if the twin vector, applied to simulated lineages of known history, does not recover their causes better than chance; or if no observable separates such a lineage from passive carry-over within the limits of detection.
-4. **The formulation ends** when H1 and H2 are both refuted in both senses of origin.
+1. **H1, sense A, ends** if every autocatalytic network found in a natural compartment traces its inputs to something a living thing made.
+2. **H1, rate, in both senses.** H1 is refuted for a stated class of compartments if a calibrated search, with a positive control, excludes a rate above R per compartment per unit time. R and the class are fixed before the search. This is the only clause that ends sense B. Its route beyond a lifetime is space for time across many sites, or acceleration in cycled reactors. A search that finds nothing without a stated R counts neither way.
+3. **H2 ends**, by observation, if descendant compartments in an independent series do not exceed the passive-transfer and site null, after optical error and transfer variability are calibrated.
+4. **H2 ends**, by computation (the route beyond a lifetime, Q-0008), if no region within the parameter bounds fixed and dated in T-0013 before any run lets a network in a lineage compartment exceed that null.
+5. **H5 ends**, by computation (its route beyond a lifetime), if the twin vector, applied to simulated lineages of known history, does not recover their causes with an accuracy fixed before the run. It also ends if no observable separates such a lineage from passive carry-over within the limits of detection.
+6. **The formulation ends** when H1 and H2 are both refuted in both senses.
 
 ## What is meant by the words
 

@@ -5,15 +5,22 @@ We are building a [multiresolution simulation framework](docs/SIMULATION_FRAMEWO
 
 ## What the project proposes
 
-Adopted by D-0007 (4 December 2026), in part.
+Adopted by D-0007 (4 December 2026), in part; revised on review before release (5 December 2026).
 
-In present-day natural settings, compartments such as microgels, vesicles, coacervates and mineral pores host networks of many interacting species. The programme proposes two working conjectures and one of method:
+Natural compartments such as microgels, vesicles, coacervates and mineral pores can hold many chemical species at once; whether these interact as networks is part of H1. Two senses of a new start are kept apart, in the words of the shared vocabulary (D-0006):
 
-- **H1.** In some natural compartments, such networks become autocatalytic.
-- **H2.** When compartments fuse and divide, the composition of such a network is passed on to descendant compartments better than the same material moved passively would be.
-- **H5.** A lineage of this kind can be told apart from a lineage of living cells, from abiotic look-alikes and from passive carry-over, by a stated twin vector and its rivals.
+- **Sense A**: `new:to-nature` with non-biological `origin:provenance`, that is, nothing in the system was made by a living thing.
+- **Sense B**: `new:unit-from-existing`, "a new unit of propagation formed from pre-existing, possibly biological, material". (`new:unit-from-existing` is a sense of *new*, not of *origin*.)
 
-Each conjecture names the sense of *origin* it reaches: `origin:chemical`, with no material made by living things, or `new:unit-from-existing`, a new unit from pre-existing and possibly biological material. A result in the second sense does not count for the first. The wider [compartmentalized-network scenario](docs/COMPARTMENT_NETWORKS.md) keeps H3, H4 and H6 as directions of search, outside this formulation.
+A result in sense B does not count for sense A.
+
+The working conjectures:
+
+- **H1** [senses A and B]. In some natural compartments, such networks become autocatalytic.
+- **H2** [senses A and B, stated separately]. When compartments fuse and divide, the composition of such a network is passed on to descendant compartments better than the same material moved passively would be. H2 is adopted at risk: the carry-over and heredity tests of Project LIFE so far came out against it.
+- **H5** [method; sense-neutral]. A lineage of this kind is proposed to be distinguishable from a lineage of living cells, from abiotic look-alikes and from passive carry-over, by a stated twin vector and its rivals.
+
+The wider [compartmentalized-network scenario](docs/COMPARTMENT_NETWORKS.md) keeps H3, H4 and H6 as directions of search, outside this formulation. Its H1 wording ("arise spontaneously") is narrowed here to "become autocatalytic". Where the scenario's lists of what would end a conjecture differ from the section below, the section below governs.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
