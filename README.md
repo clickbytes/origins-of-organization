@@ -52,7 +52,7 @@ No claim is derived yet.
 | --- | --- |
 | data (the project can do these unaided) | Q-0004 Does exposure order change fresh uptake on a finite-capacity surface?<br>Q-0005 Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?<br>Q-0006 Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange?<br>T-0006 Resolve the Frantz Figure 4 extraction discrepancy with raw or independently digitized data<br>T-0009 Complete the Q-0004 bounded search, analysis, independent replay and release |
 | laboratory | T-0007 Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation<br>T-0008 Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
+| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0010 Decide whether to send the prepared adsorption-data availability requests |
 
 ## Recent versions
 

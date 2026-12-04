@@ -7,6 +7,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Needs a decision
 
 - [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
+- [T-0010](tasks/T-0010.md) · Decide whether to send the prepared adsorption-data availability requests · needs author · raised in 0.6.0
 
 ## Work the project can do unaided
 

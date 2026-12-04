@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-04",
+  "artifacts": [
+    {
+      "file": "oxford-sequential-adsorption-thesis.pdf",
+      "title": "Interfacial Adsorption of Proteins: A Neutron Reflectivity Study",
+      "author": "Edward Latter",
+      "year": 2012,
+      "source_url": "https://ora.ox.ac.uk/objects/uuid%3A7e4f1611-82f5-4923-a7cb-e6bd2289fbd5/files/mf2d284d5cc4917834ec82d9fcf539157",
+      "source_type": "University of Oxford institutional repository PDF",
+      "reading_level": "extract",
+      "sha256": "231800645c132ee034281b191f93064d5c4fccb36e59b0bfce52163e928c38cc",
+      "read_scope": "Chapter 4, printed pp. 160\u2013161 (figs. 4.26\u20134.27 and adjacent discussion); downloaded thesis not read end-to-end."
+    },
+    {
+      "file": "dijt-polymer-adsorption-thesis.pdf",
+      "title": "Kinetics of Polymer Adsorption, Desorption and Exchange",
+      "author": "J.C. Dijt",
+      "year": 1993,
+      "source_url": "https://edepot.wur.nl/201639",
+      "catalog_url": "https://research.wur.nl/en/publications/kinetics-of-polymer-adsorption-desorption-and-exchange/",
+      "doi": "10.18174/201639",
+      "source_type": "Wageningen University institutional repository PDF",
+      "reading_level": "extract",
+      "sha256": "9b11d9a8faf95726d9fe883c65f54b910e751444a517bff472b08d46f309d6e7",
+      "read_scope": "Targeted text search and selected passages concerning polymer exchange / Frantz\u2013Granick; not read end-to-end."
+    },
+    {
+      "file": "nonequilibrium-adsorbed-polymer-layers-2004.pdf",
+      "title": "Non-Equilibrium in Adsorbed Polymer Layers",
+      "year": 2004,
+      "source_url": "https://arxiv.org/abs/cond-mat/0407246",
+      "pdf_url": "https://arxiv.org/pdf/cond-mat/0407246",
+      "source_type": "arXiv review/preprint PDF; secondary re-rendering of Frantz & Granick 1994 Figure 4 as Fig. 7(i)",
+      "reading_level": "extract",
+      "read_scope": "PDF p. 11 (printed review page corresponding to Fig. 7 caption and surrounding discussion), Fig. 7(i) only.",
+      "sha256": "252fc47bd368c344692551baf8c051e1b906ef3d3b981675c2ed660083873c77",
+      "independence": "Same underlying 1994 observation, not independent data.",
+      "arxiv_id": "cond-mat/0407246v2"
+    }
+  ]
+}

@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 3 in force, 0 superseded |
 | Iterations | 6: 1 running, 5 closed |
 | Sources | 18: 1 fulltext, 6 abstract, 11 extract |
-| Open tasks | 5, of which 3 wait for a decision or for someone outside |
+| Open tasks | 6, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 7 neutral |
 
 ## What has been overturned
@@ -52,6 +52,7 @@ Nothing yet.
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0007](../tasks/T-0007.md) · work · needs laboratory · Obtain matched fresh-A challenge measurements after A→B, B→A and simultaneous preparation
 - [T-0008](../tasks/T-0008.md) · work · needs laboratory · Measure polymer wall release, bulk old label and effluent across preparation ages and flow rates
+- [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether to send the prepared adsorption-data availability requests
 
 ## Latest released changes
 
