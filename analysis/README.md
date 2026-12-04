@@ -47,3 +47,29 @@ python3 -m unittest tests.test_frantz_fig4_audit tests.test_frantz_fig4_replay -
 ```
 
 The replay compares accepted and mapped CSVs, score CSV and semantic JSON fields, historical comparison, SVG and limits; it verifies every protected historical SHA-256. Synthetic tests exercise inverted axes, uncertain coordinates, missing endpoints, prohibited extrapolation, mandatory adjacency and threshold strictness. The original `lock/replay` interface is unchanged. Seven finite intervals and nine explicit gaps produce `incomplete_source`, not a changed four-time denominator. The old-reading diagnostic checks both ±0.05 h and ±0.04 plotted log units; direct marker-region comparisons are separate from interpolation comparisons. No random seed is used. Reading uncertainty is not experimental variability, and no logarithm base is inferred.
+
+## Fresh-A challenge and conditional sensitivity (I-0006)
+
+[Protocol](../data/fresh_challenge/protocol.md), [qualification](../data/fresh_challenge/qualification/selection.md),
+[interface](../docs/FRESH_CHALLENGE_INTERFACE.md) and [measurement design](../docs/MEASUREMENT_PLAN_06.md).
+No eligible empirical dataset was established in the bounded search. The JSON calibration/test fixtures are explicitly synthetic interface tests, not an unused material experiment.
+
+From a clean checkout, run the accepted controls and conditional sensitivity in a new pinned environment:
+
+```sh
+bash simulations/surface-exchange/replay-fresh.sh NEW_DIRECTORY
+```
+
+Or with NumPy 2.2.4 installed:
+
+```sh
+python3 -m analysis.fresh_challenge controls --protocol data/fresh_challenge/synthetic-protocol.json --out NEW_CONTROLS
+python3 -m analysis.fresh_challenge design --protocol data/fresh_challenge/synthetic-protocol.json --pilot NEW_CONTROLS --out NEW_DESIGN
+python3 -m unittest tests.test_fresh_challenge tests.test_fresh_challenge_fit tests.test_fresh_challenge_replay -v
+```
+
+[C-0012](../claims/C-0012.md) records the identical-state control; its fresh wall amount is divided by the actual 0.02 amol synthetic dose. The final [results](results/fresh-challenge-0.6/) retain all run scenarios, per-label ledgers, actual intervals, pilot gates, the finite OFAT table and its ranking. The [result report](../docs/FRESH_CHALLENGE_RESULT_06.md) supplies scope and interpretation. Replay compares scientific values separately from newly measured runtime metadata and also checks raw UTF-8/LF output bytes. Repeated multiplier-one rows are repeated baselines, not independent observations. Runtime and artifact sizes describe the recorded machine/run, not performance guarantees.
+
+The first failed sweep is retained in [its own package](results/fresh-challenge-0.6-first-failure/), including the exact serialization failure and raw computed cases. The fix converts a NumPy comparison to a JSON Boolean; it changes no scientific criterion. The [control acceptance](../data/fresh_challenge/control-acceptance.md) records independent replays before either attempted full sweep. Budget enforcement checks CPU before and after each solve; a running solve is not preempted. Incomplete explorations preserve completed points and issue no full ranking or predictive lock.
+
+The future-data interface also supports `validate --data DATA --protocol PROTOCOL`, `lock --calibration DATA --protocol PROTOCOL --out NEW_DIRECTORY`, and `score --locked LOCK_DIRECTORY/lock.json --test DATA --out NEW_DIRECTORY`, all under `python3 -m analysis.fresh_challenge`. Calibration/test independent groups cannot overlap, complete response-free covariates and input hashes are frozen, technical reads are averaged within preparations, and the baseline gives equal weights to histories and then preparations. No measurement threshold is inferred from synthetic numerical tolerances. Empirical eligibility, sourced parameter ranges and measured pre-challenge state are required before empirical calibration.

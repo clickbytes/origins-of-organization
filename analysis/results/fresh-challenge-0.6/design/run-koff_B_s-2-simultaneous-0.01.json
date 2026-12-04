@@ -1,0 +1,346 @@
+{
+  "result": {
+    "ledger": [
+      {
+        "balance_amol": 0.0,
+        "bulk_amol": 0.0,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.0,
+        "in_amol": 0.0,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_A",
+        "time_s": 0.0,
+        "total_retained_amol": 0.0,
+        "wall_amol": 0.0,
+        "wall_fraction_of_dose": 0.0,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 0.0,
+        "bulk_amol": 0.0,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.0,
+        "in_amol": 0.0,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_B",
+        "time_s": 0.0,
+        "total_retained_amol": 0.0,
+        "wall_amol": 0.0,
+        "wall_fraction_of_dose": 0.0,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 0.0,
+        "bulk_amol": 0.0,
+        "delivered_dose_amol": 0.02,
+        "effluent_amol": 0.0,
+        "in_amol": 0.0,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "fresh_A",
+        "time_s": 0.0,
+        "total_retained_amol": 0.0,
+        "wall_amol": 0.0,
+        "wall_fraction_of_dose": 0.0,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 2.242130092700023e-16,
+        "bulk_amol": 0.007126677436545532,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.002436811710786258,
+        "in_amol": 0.025000000000000203,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_A",
+        "time_s": 5.0,
+        "total_retained_amol": 0.02256318828921372,
+        "wall_amol": 0.015436510852668187,
+        "wall_fraction_of_dose": 0.30873021705336373,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 1.8735013540549517e-16,
+        "bulk_amol": 0.013896569404122778,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.003928448933619988,
+        "in_amol": 0.025000000000000203,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_B",
+        "time_s": 5.0,
+        "total_retained_amol": 0.021071551066380027,
+        "wall_amol": 0.007174981662257254,
+        "wall_fraction_of_dose": 0.14349963324514506,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 0.0,
+        "bulk_amol": 0.0,
+        "delivered_dose_amol": 0.02,
+        "effluent_amol": 0.0,
+        "in_amol": 0.0,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "fresh_A",
+        "time_s": 5.0,
+        "total_retained_amol": 0.0,
+        "wall_amol": 0.0,
+        "wall_fraction_of_dose": 0.0,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 9.645062526431047e-16,
+        "bulk_amol": 0.003958788728359723,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.009829647482852748,
+        "in_amol": 0.05000000000000092,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_A",
+        "time_s": 15.0,
+        "total_retained_amol": 0.040170352517147206,
+        "wall_amol": 0.03621156378878748,
+        "wall_fraction_of_dose": 0.7242312757757496,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 9.159339953157541e-16,
+        "bulk_amol": 0.016419679655216943,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.023411509440337253,
+        "in_amol": 0.05000000000000092,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_B",
+        "time_s": 15.0,
+        "total_retained_amol": 0.02658849055966275,
+        "wall_amol": 0.010168810904445803,
+        "wall_fraction_of_dose": 0.20337621808891607,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 0.0,
+        "bulk_amol": 0.0,
+        "delivered_dose_amol": 0.02,
+        "effluent_amol": 0.0,
+        "in_amol": 0.0,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "fresh_A",
+        "time_s": 15.0,
+        "total_retained_amol": 0.0,
+        "wall_amol": 0.0,
+        "wall_fraction_of_dose": 0.0,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 8.864436962241484e-16,
+        "bulk_amol": 0.0036594131413469574,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.010582688252588292,
+        "in_amol": 0.05000000000000092,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_A",
+        "time_s": 17.0,
+        "total_retained_amol": 0.03941731174741174,
+        "wall_amol": 0.03575789860606478,
+        "wall_fraction_of_dose": 0.7151579721212955,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 9.08995101411847e-16,
+        "bulk_amol": 0.014553086603539251,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.026496741704855723,
+        "in_amol": 0.05000000000000092,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_B",
+        "time_s": 17.0,
+        "total_retained_amol": 0.023503258295144287,
+        "wall_amol": 0.008950171691605033,
+        "wall_fraction_of_dose": 0.17900343383210066,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": -6.331740687315346e-17,
+        "bulk_amol": 0.012696882863571393,
+        "delivered_dose_amol": 0.02,
+        "effluent_amol": 0.0014652265646622033,
+        "in_amol": 0.019999999999999934,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "fresh_A",
+        "time_s": 17.0,
+        "total_retained_amol": 0.018534773435337795,
+        "wall_amol": 0.005837890571766403,
+        "wall_fraction_of_dose": 0.29189452858832016,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 8.760353553682876e-16,
+        "bulk_amol": 0.0032054743781124045,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.015180538908534191,
+        "in_amol": 0.05000000000000092,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_A",
+        "time_s": 30.0,
+        "total_retained_amol": 0.03481946109146585,
+        "wall_amol": 0.03161398671335345,
+        "wall_fraction_of_dose": 0.632279734267069,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": 9.08995101411847e-16,
+        "bulk_amol": 0.006441276693598219,
+        "delivered_dose_amol": 0.05,
+        "effluent_amol": 0.039711524261432124,
+        "in_amol": 0.05000000000000092,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "old_B",
+        "time_s": 30.0,
+        "total_retained_amol": 0.010288475738567887,
+        "wall_amol": 0.0038471990449696672,
+        "wall_fraction_of_dose": 0.07694398089939335,
+        "wall_fraction_of_initial": null
+      },
+      {
+        "balance_amol": -7.45931094670027e-17,
+        "bulk_amol": 0.0013436981364269682,
+        "delivered_dose_amol": 0.02,
+        "effluent_amol": 0.005533796764317684,
+        "in_amol": 0.019999999999999934,
+        "initial_amol": 0.0,
+        "initial_wall_amol": 0.0,
+        "label": "fresh_A",
+        "time_s": 30.0,
+        "total_retained_amol": 0.014466203235682325,
+        "wall_amol": 0.013122505099255355,
+        "wall_fraction_of_dose": 0.6561252549627677,
+        "wall_fraction_of_initial": null
+      }
+    ],
+    "manifest": {
+      "capacity_uM": 1.0,
+      "commit": "3199a7173540e0856e71948ed5f176ebba308ab1",
+      "dt_limit_s": 0.01,
+      "intervals": [
+        {
+          "dt_s": 0.01,
+          "end_s": 5.0,
+          "start_s": 0.0,
+          "steps": 500
+        },
+        {
+          "dt_s": 0.01,
+          "end_s": 10,
+          "start_s": 5.0,
+          "steps": 500
+        },
+        {
+          "dt_s": 0.01,
+          "end_s": 15.0,
+          "start_s": 10,
+          "steps": 500
+        },
+        {
+          "dt_s": 0.01,
+          "end_s": 17.0,
+          "start_s": 15.0,
+          "steps": 200
+        },
+        {
+          "dt_s": 0.01,
+          "end_s": 30.0,
+          "start_s": 17.0,
+          "steps": 1300
+        }
+      ],
+      "labels": [
+        "old_A",
+        "old_B",
+        "fresh_A"
+      ],
+      "max_balance_amol": 9.645062526431047e-16,
+      "numpy": "2.2.4",
+      "observable": "wall-bound amount (amol); fresh_A amount / delivered fresh_A dose when requested",
+      "python": "3.13.5",
+      "seed": null,
+      "volume_um3": 100.0
+    },
+    "times_s": [
+      0.0,
+      5.0,
+      15.0,
+      17.0,
+      30.0
+    ]
+  },
+  "scenario": {
+    "capacity_uM": 1.0,
+    "flow_um3_s": 10.0,
+    "initial_uM": {
+      "fresh_A": 0.0,
+      "old_A": 0.0,
+      "old_B": 0.0
+    },
+    "initial_wall_uM": {
+      "fresh_A": 0.0,
+      "old_A": 0.0,
+      "old_B": 0.0
+    },
+    "inlet": [
+      {
+        "fresh_A": 0.0,
+        "old_A": 0.5,
+        "old_B": 0.5,
+        "until_s": 5
+      },
+      {
+        "fresh_A": 0.0,
+        "old_A": 0.5,
+        "old_B": 0.5,
+        "until_s": 10
+      },
+      {
+        "fresh_A": 0.0,
+        "old_A": 0.0,
+        "old_B": 0.0,
+        "until_s": 15.0
+      },
+      {
+        "fresh_A": 1.0,
+        "old_A": 0.0,
+        "old_B": 0.0,
+        "until_s": 17.0
+      },
+      {
+        "fresh_A": 0.0,
+        "old_A": 0.0,
+        "old_B": 0.0,
+        "until_s": 30.0
+      }
+    ],
+    "koff_A_s": 0.05,
+    "koff_B_s": 0.4,
+    "kon_A_uM_inv_s": 0.8,
+    "kon_B_uM_inv_s": 0.4,
+    "max_dt_s": 0.01,
+    "observations_s": [
+      0.0,
+      5.0,
+      15.0,
+      17.0,
+      30.0
+    ],
+    "volume_um3": 100.0
+  },
+  "status": "computed"
+}

@@ -1,0 +1,4 @@
+history_a,history_b,fractional_contrast,largest_step_halving_change,resolution_threshold,resolved
+A_then_B,B_then_A,0.004566040209279865,2.0761170560490427e-13,2.0761170560490427e-12,True
+A_then_B,simultaneous,0.0022925477115738335,2.0761170560490427e-13,2.0761170560490427e-12,True
+B_then_A,simultaneous,0.002273492497706031,2.0761170560490427e-13,2.0761170560490427e-12,True

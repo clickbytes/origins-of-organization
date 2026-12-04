@@ -1,0 +1,6 @@
+parameter,max_absolute_delta_retention
+capacity_uM,0.23633446897501542
+kon_A_uM_inv_s,0.1241620721006812
+koff_A_s,0.0793822632220359
+koff_B_s,0.02713840996877792
+kon_B_uM_inv_s,0.025549564976808603

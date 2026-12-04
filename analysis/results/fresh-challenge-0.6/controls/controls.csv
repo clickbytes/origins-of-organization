@@ -1,0 +1,4 @@
+control,max_wall_amol,max_balance_amol,wall_uM,bulk_uM,flux_gap
+zero_association,0.0,1.0477729794899915e-15,,,
+zero_capacity,0.0,1.0477729794899915e-15,,,
+closed_equilibrium,,,0.7793044453656552,0.2206955546343183,1.4085954624931674e-15
