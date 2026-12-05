@@ -150,7 +150,7 @@ Mirrors `simulations/scenario.py` and its exact key sets. `checksum(s)` is the s
  "kinetics": {"drive": 1.0, "enhancement": 1000, "food_exchange": 10, "food_conc": 0.1, "leak": 0.01,
               "scaffold_fraction": 0.05, "Ea_lig_kJ_mol": 50, "Ea_cleave_kJ_mol": 80, "T_ref_K": 298.15},
  "compartment": {"division_mass": 1000, "partition": "binomial"},
- "population": {"size": 100, "founders": 8, "burn_in_generations": 5, "fusion_rate": 0.01, "transfer_interval": 5.0},
+ "population": {"size": 96, "founders": 8, "burn_in_generations": 5, "fusion_rate": 0.01, "transfer_interval": 5.0},
  "history": {"cycle": true, "phases": [{"duration": 5.0, "T_K": 298.15, "drive_mult": 1.0, "fusion_mult": 1.0}]},
  "numerics": {"method": "tau_leap", "epsilon": 0.03, "sync_dt": 0.05, "test_generation": 10, "replicates": 8},
  "seed": 12345}
@@ -294,7 +294,7 @@ Any failure rejects the implementation for Q-0008. Expected outcomes are [H] unt
 - food_max = 2 and T_ref = 298.15 K.
 - Ea_lig = 50 and Ea_cleave = 80 kJ mol⁻¹ [H].
 - Ω₀ = 0.05·m_div.
-- M = 100, K = 8, R = 8, g = 10, B = 5.
+- M = 96, K = 8, R = 8, g = 10, B = 5 (M must be a multiple of K; 100 in the first draft was corrected).
 - ε = 0.03 and sync_dt ≤ T_gen/20. sync_dt is checked after each run; if the check fails, the run is repeated at half the step.
 
 **Screen size.** 13 parameters are screened, not the plan's twenty, to save cost. A Saltelli design with n = 64 gives 960 points. Each point runs the reacting population, its shadow and the fresh null, with 8 replicates each.
