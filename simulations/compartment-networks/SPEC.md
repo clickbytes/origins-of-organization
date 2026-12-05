@@ -188,6 +188,11 @@ main(argv)                                      # screen | scan PARAM | twin
   - S_cross is computed over other founders' compartments.
   - d_pass, d_fresh and d_spec are S_obs minus each of these, averaged over k. Each is tested by an exact one-sided sign-flip over the replicates.
   - **persists** requires p_pass ≤ 0.05, p_fresh ≤ 0.05, and both mean differences ≥ 0.05. This is an intersection–union test, so no correction is needed.
+  - **Two verdicts, reported separately until the author rules** (a review of 5 December 2026). This repository's ending condition 4 for H2 uses the passive-transfer null alone. The fresh-structure null comes from half-life-3 D-0008 and has not been adopted here. Every result therefore states:
+    - *persists against the passive null*: p_pass ≤ 0.05 and d_pass ≥ 0.05;
+    - *persists against both nulls*: as above, and p_fresh ≤ 0.05 and d_fresh ≥ 0.05.
+
+    Which one ends or keeps H2 is the author's decision.
   - Δ_spec is reported, not required. Requiring it for H2 would be a decision.
 - **Divergence.**
   - D_rep: Bray–Curtis distance between replicates of the same founder.
@@ -303,12 +308,12 @@ Any failure rejects the implementation for Q-0008. Expected outcomes are [H] unt
 Written into the iteration on Q-0008 before the screen. They apply to this model class within these bounds only.
 
 - **P0.** All four controls pass at the committed revision before any row is read.
-- **H2 is refuted for this model class** if no point persists in the screen, nor in drive scans at the centre of the bounds and at the screen's top three points by Δ_fresh.
+- **H2 is refuted for this model class** (against the null the author adopts; both verdicts are reported) if no point persists in the screen, nor in drive scans at the centre of the bounds and at the screen's top three points by Δ_fresh.
   - The record then states that the persisting region is smaller than 3/960 of the box, at 95%.
-  - A point that passes the passive null but fails the fresh null does not persist (D-0008).
+  - A point that passes the passive null but fails the fresh null is reported as "attractor-type: passes ending condition 4 only". Whether it keeps H2 alive is the author's decision (the fresh null is half-life-3 D-0008, not adopted here).
 - **H2 survives in the model** if a point persists and does so again with 16 new replicates at ε = 0.01. The smaller ε guards against leap bias.
 - **Threshold.**
-  - **Supported** if a scan from a persisting point gives a sharp D*, and the 90% upper bound of the logistic width is ≤ 1.5 decades.
+  - **Supported** if a scan from a persisting point shows a breakpoint (segmented) model of persistence against log drive beating the best smooth monotone model (logistic, log-linear, power, saturating) by ΔAIC ≥ 10, across at least two decades of drive. This is the rule of the shared vocabulary (recurrent-abiogenesis docs/VOCABULARY.md, section 4a) and of half-life-3's claim B. A narrow logistic alone is a smooth model and is reported, not counted as a threshold.
   - **Refuted in the model** if persistence does not change across four decades of drive (the slope's CI includes 0).
 - **History opens a region** if, among twin pairs, cycled-only persistence outnumbers constant-only persistence by an exact binomial test on the discordant pairs (p < 0.05). This is the in-model weak rung.
 - **House expectations, which are not tests:**
