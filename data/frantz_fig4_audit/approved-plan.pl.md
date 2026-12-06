@@ -6,7 +6,7 @@ Odtworzyć dane z Figure 4, wyjaśnić rozbieżności wcześniejszego odczytu i 
 
 Zgodnie z wybranym zakresem nie dopasowujemy ponownie parametrów modelu. Pierwotna prognoza, jej odniesienie do serii 12-godzinnej oraz historyczny wynik pozostają zachowane. Seria 24-godzinna jest już znana; cały nowy wynik będzie oznaczony jako analiza retrospektywna.
 
-Punktem startowym jest wydanie `v0.4.0`, commit `c2adb9c`. Zadanie jest już zapisane jako [T-0006](/home/ppotepa/git/lab/origins-of-organization/tasks/T-0006.md). Dostępny jest [źródłowy PDF artykułu](https://groups.mrl.illinois.edu/granick/Publications/PDF%20files/1994/Granick%20group%20-%2061%20-%20exchange%20kinetics%20-%20ma00087a025.pdf).
+Punktem startowym jest wydanie `v0.4.0`, commit `c2adb9c`. Zadanie jest już zapisane jako [T-0006](/home/ppotepa/git/lab/projects/quantitative-models/origins-of-organization/tasks/T-0006.md). Dostępny jest [źródłowy PDF artykułu](https://groups.mrl.illinois.edu/granick/Publications/PDF%20files/1994/Granick%20group%20-%2061%20-%20exchange%20kinetics%20-%20ma00087a025.pdf).
 
 **Sukcesem jest odtwarzalna ocena danych — również wtedy, gdy uczciwym wynikiem pozostanie nierozstrzygnięcie.** Niepewność odczytu wykresu nie będzie przedstawiana jako zmienność eksperymentalna.
 
