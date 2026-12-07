@@ -34,6 +34,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A map, with uncertainty, of the fraction of sampled networks that persist above the passive-transfer null as a function of the screened parameters, made with a simulation that has first passed four controls: the RAF emergence threshold of Hordijk and Steel, weak compositional heredity as in Vasas, Szathmáry and Santos (2010), no persistence above the null without reactions, and agreement with the existing A + B → P continuum model in the large-number limit (C-0001). Closed either by a non-empty region with stated thresholds or by a recorded empty result over stated ranges. The prediction is written in the iteration that takes the question, before any run.
 
+## Q-0009 · Does a measured instance of scheduled fusion and division calibrate the binomial-partition assumption of the planned compartment-networks scenario?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
+
+**What would close it.** A computation, in two steps, with no new simulation needed for the first. Read Table S8 and Figure 3o of S-0019 as values: the copy number per plasmid per compartment, and the distribution of how many of the seven each compartment held. Then compute what independent binomial splitting over five divisions predicts for the share holding all seven at that copy number, with replication restoring copies between divisions and without it, and compare with the reported 30 percent and with the distribution. Agreement fixes the partition rule of the plan, with a measured copy number, and the question closes with the number written into `scenario.py` before it is coded. Disagreement names which way: a share higher than binomial says something sorts the contents even with no mechanism for it, perhaps the geometry of extrusion itself, and the plan needs a partition rule with a correlation parameter and a statement of what it is measured against; a share lower says loss is doing work that partition alone does not describe. Either way the result is a rule for the simulation, not a claim about natural compartments: the compartment of S-0019 is built, so it bears on the mechanism and not on H1.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0007

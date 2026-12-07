@@ -9,10 +9,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 16: 5 assumed, 11 computed |
-| Questions | 5 open or proposed, of 8 |
+| Questions | 6 open or proposed, of 9 |
 | Decisions | 7 in force, 0 superseded |
 | Iterations | 8: 8 closed |
-| Sources | 18: 1 fulltext, 6 abstract, 11 extract |
+| Sources | 19: 2 fulltext, 6 abstract, 11 extract |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 10 neutral |
 
@@ -48,6 +48,7 @@ Nothing yet.
 | [Q-0006](../questions/Q-0006.md) | Which measurement distinguishes aging-dependent release from transport and rebinding in polymer exchange? | proposed | data | Measure or recover a series with specified chamber volume and flow, absolute old and new polymer surface excess and old polymer in the liquid during exchange, at two flow rates and at least two preparation ages. Fix a f… |
 | [Q-0007](../questions/Q-0007.md) | Which computed claims of this repository restate published results, and which have no precedent in a recorded search? | open | data | For each claim with `novelty: unknown`, a recorded search (queries, databases, date, hits read and their reading level) and a novelty value set by the rule fixed in the iteration's prediction: `known`, `reformulation`,… |
 | [Q-0008](../questions/Q-0008.md) | In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer? | proposed | data | A map, with uncertainty, of the fraction of sampled networks that persist above the passive-transfer null as a function of the screened parameters, made with a simulation that has first passed four controls: the RAF eme… |
+| [Q-0009](../questions/Q-0009.md) | Does a measured instance of scheduled fusion and division calibrate the binomial-partition assumption of the planned compartment-networks scenario? | open | data | A computation, in two steps, with no new simulation needed for the first. Read Table S8 and Figure 3o of S-0019 as values: the copy number per plasmid per compartment, and the distribution of how many of the seven each… |
 
 ## Iterations under way
 
