@@ -3,6 +3,7 @@
   "artifacts": [
     {
       "file": "oxford-sequential-adsorption-thesis.pdf",
+      "note": "not redistributed; fetch from source",
       "title": "Interfacial Adsorption of Proteins: A Neutron Reflectivity Study",
       "author": "Edward Latter",
       "year": 2012,
@@ -14,6 +15,7 @@
     },
     {
       "file": "dijt-polymer-adsorption-thesis.pdf",
+      "note": "not redistributed; fetch from source",
       "title": "Kinetics of Polymer Adsorption, Desorption and Exchange",
       "author": "J.C. Dijt",
       "year": 1993,
@@ -27,6 +29,7 @@
     },
     {
       "file": "nonequilibrium-adsorbed-polymer-layers-2004.pdf",
+      "note": "not redistributed; fetch from source",
       "title": "Non-Equilibrium in Adsorbed Polymer Layers",
       "year": 2004,
       "source_url": "https://arxiv.org/abs/cond-mat/0407246",

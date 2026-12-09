@@ -83,6 +83,9 @@ class FreshChallengeReplay(unittest.TestCase):
                     self.assertNotIn(b"\r", p.read_bytes(), str(p))
         historical = json.loads((DATA / "historical-sha256.json").read_text())
         for name, digest in historical.items():
+            if not (ROOT / name).is_file() and (ROOT / name).parent.joinpath("REMOVED.md").is_file():
+                print("skipped, not redistributed (see REMOVED.md):", name)
+                continue
             self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), digest, name)
 
 

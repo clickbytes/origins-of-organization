@@ -1,3 +1,4 @@
+# Not redistributed: these three PDFs were removed (see REMOVED.md here); fetch them from their source and check with sha256sum -c.
 231800645c132ee034281b191f93064d5c4fccb36e59b0bfce52163e928c38cc  data/fresh_challenge/search/oxford-sequential-adsorption-thesis.pdf
 9b11d9a8faf95726d9fe883c65f54b910e751444a517bff472b08d46f309d6e7  data/fresh_challenge/search/dijt-polymer-adsorption-thesis.pdf
 252fc47bd368c344692551baf8c051e1b906ef3d3b981675c2ed660083873c77  data/fresh_challenge/search/nonequilibrium-adsorbed-polymer-layers-2004.pdf
