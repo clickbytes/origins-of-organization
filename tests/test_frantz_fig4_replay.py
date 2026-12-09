@@ -17,6 +17,8 @@ class FrozenAuditReplay(unittest.TestCase):
         manifest=json.loads((DATA/'protected_manifest.json').read_text())
         for name,digest in manifest['sha256'].items():
             self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)
+        if not (DATA/'source/page3-300dpi.png').is_file():
+            self.skipTest('source PNGs are not redistributed (see source/REMOVED.md); fetch them from source to replay the audit')
         with tempfile.TemporaryDirectory() as td:
             path=Path(td)
             map_reading(DATA/'reconciliation/accepted-annotations.json',path/'map')
